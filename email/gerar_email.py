@@ -68,6 +68,8 @@ def main():
     sur = ''.join(f'<div style="border-top:1px solid {LINE};padding:10px 0;font-size:15px"><b style="color:{ {"red":RED,"amb":AMB}.get(s.get("classe"),"#2f7d4f") }">Risco {e(str(s["risco"]).lower())}</b> · {e(s["titulo"])}<br><span style="font-size:13px;color:{MUT}">{e(s["motivo"])}</span></div>' for s in B['surtos'][:3])
 
     aviso = f'<tr><td style="padding:10px 20px;background:#fff4d6;font-size:14px;color:{INK}">Boletim de exemplo para teste: o conteúdo não é real.</td></tr>' if B.get('exemplo') else ''
+    if B.get('nota'):
+        aviso += f'<tr><td style="padding:14px 20px;background:{SOFT};font-size:15px;color:{INK}">{e(B["nota"])}</td></tr>'
     out = f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Boletim Infecto</title></head>
 <body style="margin:0;background:{SOFT};{FONT}">
 <div style="display:none;max-height:0;overflow:hidden">{e(" ".join(d["titulo"]+" "+d["texto"] for d in B["destaques"][:2]))}</div>
