@@ -1,0 +1,294 @@
+{
+ "data": "2026-12-04",
+ "dataExtenso": "Sexta, 4 de dezembro de 2026",
+ "se": 48,
+ "destaques": [
+  {
+   "nivel": "a",
+   "titulo": "SRAG por COVID-19 segue em alta",
+   "texto": "no Centro-Sul, incluindo SP (InfoGripe, SE 47). Rinovírus e SARS-CoV-2 dominam os positivos."
+  },
+  {
+   "nivel": "a",
+   "titulo": "MS amplia vacina HPV",
+   "texto": "para pessoas vivendo com HIV e usuários de PrEP acima de 45 anos (NT Conjunta 10/2026)."
+  },
+  {
+   "nivel": "i",
+   "titulo": "Carga global de dengue (Lancet ID):",
+   "texto": "Brasil lidera em infecções, cerca de 17 milhões estimadas em 2023."
+  }
+ ],
+ "artigos": [
+  {
+   "id": "a1",
+   "dia": true,
+   "semana": false,
+   "tema": "Arboviroses",
+   "fonte": "Lancet Infect Dis",
+   "tipo": "Estudo de carga de doença (GBD)",
+   "titulo": "Carga global da dengue de 1990 a 2023: análise do Global Burden of Disease",
+   "resumo": "37,5 milhões de infecções sintomáticas e 52.700 mortes em 2023, alta de quase 13 vezes desde 1990. América Latina e Caribe somam 71,6% dos casos; Brasil tem o maior número de infecções (cerca de 17 milhões). Publicado em 1/12.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00528-1/abstract",
+   "porque": "tema Arboviroses; dado de carga com o Brasil no centro"
+  },
+  {
+   "id": "a2",
+   "dia": true,
+   "semana": false,
+   "tema": "Arboviroses",
+   "fonte": "medRxiv",
+   "tipo": "Coorte longitudinal",
+   "titulo": "Manejo integrado de fluidos na dengue pediátrica e menos choque e sobrecarga hídrica: 20 anos na Nicarágua",
+   "resumo": "Crianças hospitalizadas com dengue confirmada, 2004 a 2025. Choque incidente caiu de 8,1% para 1,1% (HR ajustado 0,06) e sobrecarga hídrica de 26,7% para 2,1%, com o ajuste diário de fluidos explicando parte do efeito.",
+   "relevancia": 2,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.12.01.26369316",
+   "porque": "tema Arboviroses; manejo de fluidos aplicável ao pronto-atendimento"
+  },
+  {
+   "id": "a3",
+   "dia": true,
+   "semana": false,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "medRxiv",
+   "tipo": "Coorte (metagenômica)",
+   "titulo": "Estados sucessivos do microbioma intestinal explicam a descolonização de Enterobacterales produtoras de carbapenemase",
+   "resumo": "Quase 800 amostras de fezes seriadas de portadores de CPE. Só os estados finais estáveis do microbioma tiveram alta taxa de descolonização; estados intermediários predominam em portadores prolongados. Guilda associada a Blautia ligada à perda de K. pneumoniae.",
+   "relevancia": 2,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.12.02.26369364",
+   "porque": "tema Resistência antimicrobiana; conversa com tempo de isolamento de portadores de CPE"
+  },
+  {
+   "id": "a4",
+   "dia": true,
+   "semana": false,
+   "tema": "HIV e IST",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Carta",
+   "titulo": "Classificando falha virológica e nova resistência com cabotegravir mais rilpivirina de ação prolongada",
+   "resumo": "Carta (com réplica dos autores) sobre como definir falha virológica no esquema injetável, ponto que muda o seguimento de quem usa CAB+RPV.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag761",
+   "porque": "tema HIV e IST"
+  },
+  {
+   "id": "a5",
+   "dia": true,
+   "semana": false,
+   "tema": "Imunossuprimidos",
+   "fonte": "medRxiv",
+   "tipo": "Coorte retrospectiva",
+   "titulo": "Hospitalizações e mortalidade por Listeria monocytogenes na Espanha, 2016 a 2024",
+   "resumo": "Base nacional com 3.893 internações; mortalidade hospitalar de cerca de 18%, com pico de admissões em 2019 e retomada após 2020.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.11.28.26369178",
+   "porque": "tema Imunossuprimidos (grupo de maior risco para listeriose)"
+  },
+  {
+   "id": "a6",
+   "dia": true,
+   "semana": false,
+   "tema": "Arboviroses",
+   "fonte": "medRxiv",
+   "tipo": "Estudo diagnóstico",
+   "titulo": "Sorologia confirmatória de febre amarela: microneutralização comparada ao PRNT",
+   "resumo": "Soros de infectados, doadores e pré e pós-vacina, com painel de reatividade cruzada. Microneutralização foi alternativa válida ao PRNT; gota de sangue seco promissora.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.12.02.26369391",
+   "porque": "tema Arboviroses; febre amarela é endêmica no Brasil"
+  },
+  {
+   "id": "a7",
+   "dia": true,
+   "semana": false,
+   "tema": "Outros",
+   "fonte": "medRxiv",
+   "tipo": "Série de casos retrospectiva",
+   "titulo": "Hanseníase histoide: evolução clínica e laboratorial em centro de referência da Amazônia brasileira (1990 a 2010)",
+   "resumo": "32 pacientes em Manaus. Reações hansênicas em 53,1%; poliquimioterapia multibacilar resolveu quase todos, com resistência confirmada em um caso.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.12.01.26369425",
+   "porque": "item de exploração: tema fora dos seus preferidos, dado brasileiro"
+  }
+ ],
+ "resumoSemanal": null,
+ "diretrizes": [
+  {
+   "id": "d1",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "1 dez",
+   "titulo": "NT Conjunta nº 10/2026 DATHI/DPNI/SVSA: ampliação da vacina HPV quadrivalente",
+   "mudancas": [
+    "Pessoas vivendo com HIV/aids e usuários de PrEP acima de 45 anos passam a poder receber a vacina HPV no SUS",
+    "Esquema e data de início estão no PDF da nota"
+   ],
+   "impacto": "Ambulatório de HIV e PrEP",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "id": "d2",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "17 nov",
+   "titulo": "NT Conjunta nº 405/2026: alerta de sarampo para viajantes aos eventos da visita do Papa ao Peru",
+   "mudancas": [
+    "Recomendações de prevenção, vigilância e resposta para quem viajou ao Peru entre 11 e 17 de novembro"
+   ],
+   "impacto": "Atenção a exantema febril com viagem recente ao Peru",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4052026-cgvdi-cgici-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "id": "d3",
+   "orgao": "Ministério da Saúde",
+   "status": "Atualizada",
+   "classe": "ok",
+   "data": "5 nov",
+   "titulo": "NT Conjunta nº 403/2026 DPNI/SVSA: atualizações na estratégia de vacinação contra mpox",
+   "mudancas": [
+    "Revisa a estratégia com base em novas evidências e no cenário epidemiológico; detalhes no PDF"
+   ],
+   "impacto": "Para acompanhar",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf/view"
+  }
+ ],
+ "painel": {
+  "lead": "Município e estado de SP, última semana epidemiológica fechada (SE 47, 22 a 28 nov). Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue em nível verde; SE 46 e 47 ainda incompletas (estimativa)",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 27 a 47. As últimas semanas são nowcast e devem subir com atraso de notificação. Fonte: InfoDengue (Fiocruz/FGV).",
+  "serie": {
+   "inicioSE": 27,
+   "limiar": null,
+   "valores": [
+    8.5,
+    8.9,
+    9.2,
+    9.4,
+    9.8,
+    9.0,
+    10.4,
+    8.9,
+    8.5,
+    7.9,
+    8.1,
+    9.5,
+    10.8,
+    10.4,
+    11.6,
+    12.2,
+    10.6,
+    13.2,
+    9.6,
+    3.8,
+    3.6
+   ]
+  },
+  "cards": [
+   {
+    "nome": "Dengue",
+    "valor": "3,6",
+    "unidade": "/100 mil",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "SE 47 estimada (IC 86 a 1.794 casos) · InfoDengue"
+   },
+   {
+    "nome": "Chikungunya",
+    "valor": "0,1",
+    "unidade": "/100 mil",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "12 casos estimados · InfoDengue"
+   },
+   {
+    "nome": "SRAG por COVID-19",
+    "valor": "Em alta",
+    "unidade": "",
+    "nivel": "Atenção",
+    "classe": "amb",
+    "nota": "crescimento no Centro-Sul, inclui SP · InfoGripe SE 47"
+   },
+   {
+    "nome": "SRAG por influenza",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "5,7% (A) e 2,9% (B) dos positivos no país em 4 semanas · InfoGripe"
+   },
+   {
+    "nome": "SRAG por VSR",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "queda ou estabilidade; 6,2% dos positivos · InfoGripe"
+   },
+   {
+    "nome": "Sarampo",
+    "valor": "41",
+    "unidade": "casos no estado em 2026",
+    "nivel": "Surto encerrado",
+    "classe": "ok",
+    "nota": "encerrado em 24/11 após 12 semanas sem casos · SES-SP"
+   }
+  ]
+ },
+ "surtos": [
+  {
+   "id": "s1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Sarampo: alerta do MS para viajantes que foram ao Peru na visita do Papa",
+   "fontes": "Ministério da Saúde, SES-SP",
+   "motivo": "Grande fluxo de brasileiros no evento, SP acabou de encerrar surto com 41 casos e viagens de fim de ano aumentam a chance de reintrodução.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4052026-cgvdi-cgici-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "id": "s2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Mpox clado Ia: 5 casos ligados com transmissão local na Alemanha",
+   "fontes": "ECDC, NaTHNaC",
+   "motivo": "Clado Ia fora da África com transmissão local; conexão aérea direta SP–Europa e transmissão sexual não depende de vetor.",
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01#section-assessment"
+  },
+  {
+   "id": "s3",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: 12.366 casos confirmados e 6.082 óbitos",
+   "fontes": "INSP-RDC, ECDC",
+   "motivo": "Oito províncias afetadas e casos exportados só por evacuação médica; sem voo direto para SP. Atenção a febre em quem volta de missão humanitária.",
+   "url": "https://insp.cd/sitrep-n199-mve-bdbv-29-11-2026/"
+  },
+  {
+   "id": "s4",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Febre hemorrágica de Chapare na Bolívia: 13 casos e 6 óbitos em La Paz",
+   "fontes": "SEDES La Paz, NaTHNaC",
+   "motivo": "País vizinho, mas transmissão por roedor e restrita ao departamento de La Paz.",
+   "url": "https://www.sedeslapaz.gob.bo/boletin-epidemiologico-semana-45/"
+  },
+  {
+   "id": "s5",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Arboviroses no mundo: OMS avalia risco global moderado (DON631)",
+   "fontes": "OMS",
+   "motivo": "2,5 milhões de casos de dengue no mundo até setembro, abaixo de 2024 e 2025; El Niño pode ampliar transmissão no verão.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+  }
+ ]
+}
