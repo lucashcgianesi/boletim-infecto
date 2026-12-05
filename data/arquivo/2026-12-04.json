@@ -2,28 +2,29 @@
  "data": "2026-12-04",
  "dataExtenso": "Sexta, 4 de dezembro de 2026",
  "se": 48,
+ "nota": "Bárbara, esta é a primeira edição do seu boletim diário. Ele chega todo dia útil às 7h. Esta primeira edição reúne as novidades da última semana. Use os botões Útil e Não útil: o boletim aprende com eles e prioriza os temas que você mais usa.",
  "destaques": [
   {
-   "nivel": "a",
-   "titulo": "SRAG por COVID-19 segue em alta",
-   "texto": "no Centro-Sul, incluindo SP (InfoGripe, SE 47). Rinovírus e SARS-CoV-2 dominam os positivos."
+   "nivel": "r",
+   "titulo": "Mpox clado Ib já circula no Brasil:",
+   "texto": "43 casos, a maioria no Rio. A OPAS pede PCR genérico e sequenciamento, porque o PCR antigo de clado I não detecta o Ib."
+  },
+  {
+   "nivel": "r",
+   "titulo": "OPAS alerta para Enterobacterales com múltiplas carbapenemases",
+   "texto": "(KPC + NDM já estabelecida na região). Para NDM: aztreonam-avibactam, cefiderocol ou ceftazidima-avibactam + aztreonam."
   },
   {
    "nivel": "a",
-   "titulo": "MS amplia vacina HPV",
-   "texto": "para pessoas vivendo com HIV e usuários de PrEP acima de 45 anos (NT Conjunta 10/2026)."
-  },
-  {
-   "nivel": "i",
-   "titulo": "Carga global de dengue (Lancet ID):",
-   "texto": "Brasil lidera em infecções, cerca de 17 milhões estimadas em 2023."
+   "titulo": "COVID-19 responde por metade das mortes por SRAG",
+   "texto": "com vírus identificado nas últimas 4 semanas e está em alta em SP (InfoGripe SE 47)."
   }
  ],
  "artigos": [
   {
    "id": "a1",
    "dia": true,
-   "semana": false,
+   "semana": true,
    "tema": "Arboviroses",
    "fonte": "Lancet Infect Dis",
    "tipo": "Estudo de carga de doença (GBD)",
@@ -37,19 +38,33 @@
   {
    "id": "a2",
    "dia": true,
-   "semana": false,
-   "tema": "Arboviroses",
-   "fonte": "medRxiv",
-   "tipo": "Coorte longitudinal",
-   "titulo": "Manejo integrado de fluidos na dengue pediátrica e menos choque e sobrecarga hídrica: 20 anos na Nicarágua",
-   "resumo": "Crianças hospitalizadas com dengue confirmada, 2004 a 2025. Choque incidente caiu de 8,1% para 1,1% (HR ajustado 0,06) e sobrecarga hídrica de 26,7% para 2,1%, com o ajuste diário de fluidos explicando parte do efeito.",
-   "relevancia": 2,
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.12.01.26369316",
-   "porque": "tema Arboviroses; manejo de fluidos aplicável ao pronto-atendimento"
+   "semana": true,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte retrospectiva nacional (25 anos)",
+   "titulo": "Menos fluoroquinolona, mais Pseudomonas: o pé diabético infectado em veteranos dos EUA",
+   "resumo": "75.007 pacientes (127.201 episódios) em 129 hospitais do VA, 2000 a 2025. O uso de fluoroquinolona caiu de 22,6% para 5,5% dos episódios, trocada por drogas sem ação antipseudomonas, e a positividade de P. aeruginosa em biópsia óssea voltou a subir desde 2014, com cepas sensíveis. Sinal exploratório de maior mortalidade em 1 ano (OR 1,48). Publicado em 30/11.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag763",
+   "porque": "tema Resistência antimicrobiana; mexe na escolha empírica do pé diabético"
   },
   {
    "id": "a3",
+   "dia": true,
+   "semana": true,
+   "tema": "IRAS",
+   "fonte": "Infect Control Hosp Epidemiol",
+   "tipo": "Estudo teste-negativo",
+   "titulo": "Triagem de colegas de quarto de pacientes com VRE guiada pelo uso de antibiótico",
+   "resumo": "Entre contatos de quarto, exposição recente a antibiótico de alto risco (OR ajustado 3,55) e transmissão de VRE na unidade (OR 1,68) previram a aquisição. Os dois fatores juntos estavam presentes em 86,7% dos contatos positivos. Publicado em 30/11.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1017/ice.2026.10608",
+   "porque": "tema IRAS; pode enxugar a triagem de contatos na CCIH"
+  },
+  {
+   "id": "a4",
    "dia": true,
    "semana": false,
    "tema": "Resistência antimicrobiana",
@@ -63,7 +78,49 @@
    "porque": "tema Resistência antimicrobiana; conversa com tempo de isolamento de portadores de CPE"
   },
   {
-   "id": "a4",
+   "id": "a5",
+   "dia": true,
+   "semana": true,
+   "tema": "Arboviroses",
+   "fonte": "medRxiv",
+   "tipo": "Coorte longitudinal",
+   "titulo": "Manejo integrado de fluidos na dengue pediátrica e menos choque e sobrecarga hídrica: 20 anos na Nicarágua",
+   "resumo": "Crianças hospitalizadas com dengue confirmada, 2004 a 2025. Choque incidente caiu de 8,1% para 1,1% (HR ajustado 0,06) e sobrecarga hídrica de 26,7% para 2,1%, com o ajuste diário de fluidos explicando parte do efeito.",
+   "relevancia": 2,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.12.01.26369316",
+   "porque": "tema Arboviroses; manejo de fluidos aplicável ao pronto-atendimento"
+  },
+  {
+   "id": "a6",
+   "dia": true,
+   "semana": false,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Ponto de vista",
+   "titulo": "Stenotrophomonas maltophilia: autores contestam a orientação da IDSA de cefiderocol em monoterapia",
+   "resumo": "A atualização de 2026 da IDSA trocou a terapia combinada por cefiderocol de primeira linha, com base em modelo animal e sensibilidade in vitro. Os autores lembram que o único ensaio controlado de combinação não mostrou benefício e que os grandes ensaios de cefiderocol tiveram sinal de mortalidade, com subgrupos de S. maltophilia pequenos demais. Publicado em 30/11, com editorial.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag765",
+   "porque": "tema Resistência antimicrobiana; discussão direta sobre esquema de tratamento"
+  },
+  {
+   "id": "a7",
+   "dia": true,
+   "semana": true,
+   "tema": "Micoses",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Análise secundária de ensaio randomizado (IVAP)",
+   "titulo": "Antígeno Mp1p como marcador de resposta no tratamento da talaromicose",
+   "resumo": "411 adultos com HIV avançado e talaromicose (1.532 amostras seriadas, Vietnã). Anfotericina B derrubou o Mp1p e a carga fúngica mais rápido que itraconazol nas primeiras 2 semanas; em 24 semanas não houve diferença. Mp1p pode servir como marcador precoce de resposta. Publicado em 30/11.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag768",
+   "porque": "tema Micoses; reforça indução com anfotericina na micose endêmica do HIV avançado"
+  },
+  {
+   "id": "a8",
    "dia": true,
    "semana": false,
    "tema": "HIV e IST",
@@ -77,21 +134,63 @@
    "porque": "tema HIV e IST"
   },
   {
-   "id": "a5",
+   "id": "a9",
    "dia": true,
    "semana": false,
-   "tema": "Imunossuprimidos",
+   "tema": "HIV e IST",
    "fonte": "medRxiv",
-   "tipo": "Coorte retrospectiva",
-   "titulo": "Hospitalizações e mortalidade por Listeria monocytogenes na Espanha, 2016 a 2024",
-   "resumo": "Base nacional com 3.893 internações; mortalidade hospitalar de cerca de 18%, com pico de admissões em 2019 e retomada após 2020.",
-   "relevancia": 1,
+   "tipo": "Estudo ecológico (GBD e registros de óbito)",
+   "titulo": "HIV na Guiana Francesa, no Escudo das Guianas e na Amazônia: prevalência alta, mortalidade em queda",
+   "resumo": "A mortalidade padronizada por aids na Guiana Francesa caiu de 22,7 para 4,0 por 100 mil entre 2001-2005 e 2019-2023 (queda de cerca de 9,7% ao ano), mas segue cerca de 19 vezes a da França continental. O estudo compara com regiões amazônicas vizinhas. Postado em 29/11.",
+   "relevancia": 2,
    "preprint": true,
-   "url": "https://doi.org/10.64898/2026.11.28.26369178",
-   "porque": "tema Imunossuprimidos (grupo de maior risco para listeriose)"
+   "url": "https://doi.org/10.64898/2026.11.26.26369050",
+   "porque": "tema HIV e IST; região de fronteira com o Brasil"
   },
   {
-   "id": "a6",
+   "id": "a10",
+   "dia": true,
+   "semana": false,
+   "tema": "HIV e IST",
+   "fonte": "medRxiv",
+   "tipo": "Caso-controle aninhado em coorte",
+   "titulo": "IL-18 e TGF-β2 associados a evento cardiovascular em pessoas com HIV em TARV",
+   "resumo": "837 pessoas com HIV suprimidas (135 com evento vascular). IL-18 alta associou-se a doença aterosclerótica (HR 1,89) e TGF-β2 baixo também (HR 0,74); cerca de dois terços do efeito da IL-18 passaram pela IL-6. Postado em 1/12.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.08.05.26359809",
+   "porque": "tema HIV e IST; risco cardiovascular no ambulatório de HIV"
+  },
+  {
+   "id": "a11",
+   "dia": true,
+   "semana": false,
+   "tema": "Tuberculose",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Comunicação breve (coorte)",
+   "titulo": "Coinfecção por helmintos de solo em pessoas com tuberculose no sul da Índia",
+   "resumo": "367 participantes com PCR multiplex nas fezes: helmintos em 43% dos adultos com TB pulmonar e 34% dos contatos domiciliares. Insegurança alimentar previu a coinfecção; os autores pedem ensaio de vermifugação. Publicado em 1/12.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag685",
+   "porque": "tema Tuberculose"
+  },
+  {
+   "id": "a12",
+   "dia": true,
+   "semana": false,
+   "tema": "Micoses",
+   "fonte": "Infect Control Hosp Epidemiol",
+   "tipo": "Estudo de base hospitalar",
+   "titulo": "Candida (Candidozyma) auris em internações neonatais e pediátricas nos EUA, 2009 a 2024",
+   "resumo": "Em cerca de 3 milhões de internações, só 2 identificações, ambas pediátricas em 2024 e em sítio não estéril; nenhuma neonatal. Serve de linha de base, com possível subnotificação. Publicado em 27/11.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1017/ice.2026.10618",
+   "porque": "tema Micoses; C. auris na pediatria ainda rara"
+  },
+  {
+   "id": "a13",
    "dia": true,
    "semana": false,
    "tema": "Arboviroses",
@@ -105,7 +204,21 @@
    "porque": "tema Arboviroses; febre amarela é endêmica no Brasil"
   },
   {
-   "id": "a7",
+   "id": "a14",
+   "dia": true,
+   "semana": false,
+   "tema": "Imunossuprimidos",
+   "fonte": "medRxiv",
+   "tipo": "Coorte retrospectiva",
+   "titulo": "Hospitalizações e mortalidade por Listeria monocytogenes na Espanha, 2016 a 2024",
+   "resumo": "Base nacional com 3.893 internações; mortalidade hospitalar de cerca de 18%, com pico de admissões em 2019 e retomada após 2020.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.11.28.26369178",
+   "porque": "tema Imunossuprimidos (grupo de maior risco para listeriose)"
+  },
+  {
+   "id": "a15",
    "dia": true,
    "semana": false,
    "tema": "Outros",
@@ -119,10 +232,112 @@
    "porque": "item de exploração: tema fora dos seus preferidos, dado brasileiro"
   }
  ],
- "resumoSemanal": null,
+ "resumoSemanal": {
+  "periodo": "Semana de 27 de novembro a 4 de dezembro",
+  "texto": "Os cinco destaques da semana: carga global da dengue com o Brasil no topo, a volta da Pseudomonas no pé diabético com menos fluoroquinolona, triagem de contatos de VRE guiada por antibiótico, manejo de fluidos na dengue pediátrica e o Mp1p como marcador de resposta na talaromicose."
+ },
  "diretrizes": [
   {
    "id": "d1",
+   "orgao": "OPAS/OMS",
+   "status": "Nova",
+   "classe": "red",
+   "data": "30 nov",
+   "titulo": "Alerta epidemiológico: Enterobacterales com múltiplas carbapenemases na América Latina e Caribe",
+   "mudancas": [
+    "KPC + NDM já estabelecida em K. pneumoniae na região; Equador achou cepa XDR com KPC-3, NDM-1, OXA-181 e mcr-8 (colonização)",
+    "Laboratório: testes fenotípicos podem perder enzimas; caracterizar por imunocromatografia multiplex ou PCR, liberar CIM e testar aztreonam-avibactam, cefiderocol, fosfomicina IV e tigeciclina",
+    "Metalo (NDM): aztreonam-avibactam ou cefiderocol; na falta, ceftazidima-avibactam + aztreonam. Polimixina como último recurso; não tratar colonização"
+   ],
+   "impacto": "CCIH, laboratório e UTI: precaução de contato até cultura, swab retal de contatos e aviso na transferência",
+   "url": "https://www.paho.org/en/documents/epidemiological-alert-emergence-multiple-carbapenemase-producing-enterobacterales-latin"
+  },
+  {
+   "id": "d2",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "30 nov",
+   "titulo": "Consenso IDSA 2026: tratamento antifúngico inicial da histoplasmose grave em adultos, crianças e gestantes",
+   "mudancas": [
+    "Documento de consenso publicado no Clin Infect Dis; doses e duração da indução estão no texto"
+   ],
+   "impacto": "Histoplasmose disseminada no HIV avançado e no imunossuprimido",
+   "url": "https://doi.org/10.1093/cid/ciag632"
+  },
+  {
+   "id": "d3",
+   "orgao": "OMS",
+   "status": "Atualizada",
+   "classe": "amb",
+   "data": "25 nov",
+   "titulo": "OMS recomenda zoliflodacina oral como opção para gonorreia",
+   "mudancas": [
+    "Zoliflodacina 3 g VO dose única: recomendação condicional para gonorreia genital e urinária não complicada; não cobre faringe, reto nem gestante",
+    "Ceftriaxona 1 g IM segue como primeira linha; gepotidacina não recomendada para uso geral",
+    "Vigilância EGASP: resistência a ceftriaxona em 4 de 10 países, até 16% dos isolados num país"
+   ],
+   "impacto": "Ambulatório de IST",
+   "url": "https://www.who.int/news/item/25-11-2026-who-recommends-new-oral-treatment-option-for-gonorrhoea-and-reports-new-data-on-antimicrobial-resistance"
+  },
+  {
+   "id": "d4",
+   "orgao": "OPAS/OMS",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "24 nov",
+   "titulo": "Alerta epidemiológico: mpox nas Américas, com clado Ib",
+   "mudancas": [
+    "Brasil: 1.325 casos confirmados em 2026 (SE 1 a 46), alta desde a SE 39 puxada pelo Rio de Janeiro; 43 casos de clado Ib",
+    "Fazer PCR genérico e sequenciar quando o PCR específico de clado I der negativo: o teste antigo não detecta o Ib",
+    "Oferecer teste de HIV a todo suspeito; 97% das mortes da região foram em pessoas com HIV"
+   ],
+   "impacto": "Pronto-atendimento, ambulatório de IST e laboratório",
+   "url": "https://www.paho.org/en/documents/epidemiological-alert-mpox-americas-region-24-november-2026"
+  },
+  {
+   "id": "d5",
+   "orgao": "OPAS/OMS",
+   "status": "Nova",
+   "classe": "ok",
+   "data": "24 nov",
+   "titulo": "Alerta epidemiológico: influenza aviária A(H5N1) nas Américas",
+   "mudancas": [
+    "Começa o período de maior risco, com a migração de aves do Hemisfério Norte para a América Latina",
+    "Casos humanos em trabalhadores de laticínios já passam o total de 2025; menos surtos em aves e mamíferos"
+   ],
+   "impacto": "Perguntar exposição a aves e animais em síndrome gripal grave",
+   "url": "https://www.paho.org/en/documents/epiemiological-alert-epidemiological-alert-avian-influenza-ah5n1-americas-region-24"
+  },
+  {
+   "id": "d6",
+   "orgao": "OMS",
+   "status": "Atualizada",
+   "classe": "ok",
+   "data": "25 nov",
+   "titulo": "Ebola (Bundibugyo) na RDC: recomendações temporárias atualizadas; segue como emergência internacional",
+   "mudancas": [
+    "Identificar e avaliar viajantes possivelmente expostos, sem restringir voos",
+    "Acelerar ensaios de vacinas e tratamentos; reforçar prevenção de transmissão em serviços de saúde"
+   ],
+   "impacto": "Triagem de febre em quem volta da RDC e países vizinhos",
+   "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
+  },
+  {
+   "id": "d7",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "2 dez",
+   "titulo": "NT nº 87/2026: áreas prioritárias para vigilância e vacinação de febre amarela, julho de 2026 a junho de 2027",
+   "mudancas": [
+    "Classificação feita pelo grupo de modelagem de febre amarela (GRUMFA); a lista de áreas está no PDF"
+   ],
+   "impacto": "Orientação de vacina para viajantes e vigilância de epizootias",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-87-2026.pdf/view"
+  },
+  {
+   "id": "d8",
    "orgao": "Ministério da Saúde",
    "status": "Nova",
    "classe": "amb",
@@ -136,7 +351,20 @@
    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view"
   },
   {
-   "id": "d2",
+   "id": "d9",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "ok",
+   "data": "20 nov",
+   "titulo": "Diretriz IDSA 2026: prevenção de aspergilose invasiva em transplante de órgão sólido",
+   "mudancas": [
+    "Publicada em partes: pulmão e coração; fígado, rim e pâncreas"
+   ],
+   "impacto": "Profilaxia antifúngica no transplante",
+   "url": "https://doi.org/10.1093/cid/ciag430"
+  },
+  {
+   "id": "d10",
    "orgao": "Ministério da Saúde",
    "status": "Nova",
    "classe": "amb",
@@ -149,7 +377,7 @@
    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4052026-cgvdi-cgici-dpni-svsa-ms.pdf/view"
   },
   {
-   "id": "d3",
+   "id": "d11",
    "orgao": "Ministério da Saúde",
    "status": "Atualizada",
    "classe": "ok",
@@ -164,13 +392,12 @@
  ],
  "painel": {
   "lead": "Município e estado de SP, última semana epidemiológica fechada (SE 47, 22 a 28 nov). Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Dengue em nível verde; SE 46 e 47 ainda incompletas (estimativa)",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 27 a 47. As últimas semanas são nowcast e devem subir com atraso de notificação. Fonte: InfoDengue (Fiocruz/FGV).",
+  "titulo": "Dengue em nível verde, depois de cinco semanas em laranja (SE 39 a 43); COVID-19 em alta",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 28 a 47 (20 semanas). SE 39 a 43 ficaram em nível laranja do InfoDengue; voltou a verde na SE 44. SE 46 e 47 são estimativa (nowcast) e devem subir com o atraso de notificação. Fonte: InfoDengue (Fiocruz/FGV), consulta em 4/12.",
   "serie": {
-   "inicioSE": 27,
+   "inicioSE": 28,
    "limiar": null,
    "valores": [
-    8.5,
     8.9,
     9.2,
     9.4,
@@ -200,7 +427,7 @@
     "unidade": "/100 mil",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "SE 47 estimada (IC 86 a 1.794 casos) · InfoDengue"
+    "nota": "SE 47 estimada (IC 86 a 1.794 casos); SE 44 teve 13,2 · InfoDengue"
    },
    {
     "nome": "Chikungunya",
@@ -208,7 +435,7 @@
     "unidade": "/100 mil",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "12 casos estimados · InfoDengue"
+    "nota": "12 casos estimados na SE 47 · InfoDengue"
    },
    {
     "nome": "SRAG por COVID-19",
@@ -216,7 +443,7 @@
     "unidade": "",
     "nivel": "Atenção",
     "classe": "amb",
-    "nota": "crescimento no Centro-Sul, inclui SP · InfoGripe SE 47"
+    "nota": "29,8% dos positivos e 50,4% dos óbitos com vírus em 4 semanas; alta em SP · InfoGripe SE 47"
    },
    {
     "nome": "SRAG por influenza",
@@ -235,6 +462,14 @@
     "nota": "queda ou estabilidade; 6,2% dos positivos · InfoGripe"
    },
    {
+    "nome": "Rinovírus",
+    "valor": "38,9%",
+    "unidade": "dos positivos",
+    "nivel": "Predomina",
+    "classe": "ok",
+    "nota": "vírus mais frequente em SRAG nas últimas 4 semanas · InfoGripe"
+   },
+   {
     "nome": "Sarampo",
     "valor": "41",
     "unidade": "casos no estado em 2026",
@@ -247,48 +482,57 @@
  "surtos": [
   {
    "id": "s1",
-   "risco": "Médio",
-   "classe": "amb",
-   "titulo": "Sarampo: alerta do MS para viajantes que foram ao Peru na visita do Papa",
-   "fontes": "Ministério da Saúde, SES-SP",
-   "motivo": "Grande fluxo de brasileiros no evento, SP acabou de encerrar surto com 41 casos e viagens de fim de ano aumentam a chance de reintrodução.",
-   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4052026-cgvdi-cgici-dpni-svsa-ms.pdf/view"
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Mpox clado Ib já transmite no Brasil: 43 casos, concentrados no Rio de Janeiro",
+   "fontes": "OPAS",
+   "motivo": "Já está no país, com alta de casos desde a SE 39 e conexão direta Rio–SP. Mais de 380 casos de clado Ib em 11 países das Américas; transmissão sustentada nos EUA.",
+   "url": "https://www.paho.org/sites/default/files/2026/11/24-nov-2026-epi-alert-mpox.pdf"
   },
   {
    "id": "s2",
-   "risco": "Médio",
-   "classe": "amb",
-   "titulo": "Mpox clado Ia: 5 casos ligados com transmissão local na Alemanha",
-   "fontes": "ECDC, NaTHNaC",
-   "motivo": "Clado Ia fora da África com transmissão local; conexão aérea direta SP–Europa e transmissão sexual não depende de vetor.",
-   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01#section-assessment"
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Enterobacterales com duas ou três carbapenemases se espalham na América Latina",
+   "fontes": "OPAS",
+   "motivo": "KPC + NDM já estabelecida na região e cepa com KPC, NDM, OXA-181 e mcr-8 no Equador. Transferências entre hospitais e pacientes vindos de países vizinhos trazem o risco para dentro da UTI.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf"
   },
   {
    "id": "s3",
-   "risco": "Baixo",
-   "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC: 12.366 casos confirmados e 6.082 óbitos",
-   "fontes": "INSP-RDC, ECDC",
-   "motivo": "Oito províncias afetadas e casos exportados só por evacuação médica; sem voo direto para SP. Atenção a febre em quem volta de missão humanitária.",
-   "url": "https://insp.cd/sitrep-n199-mve-bdbv-29-11-2026/"
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "COVID-19: OMS monitora a variante PJ.2.1, em alta nos EUA e Canadá",
+   "fontes": "OMS, CDC, CIDRAP",
+   "motivo": "SRAG por COVID-19 já sobe em SP. A PJ.2.1 (linhagem JN.1) liga melhor ao receptor ACE2 mas não parece escapar mais da imunidade; OMS classifica o risco adicional como baixo.",
+   "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
   },
   {
    "id": "s4",
-   "risco": "Baixo",
-   "classe": "ok",
-   "titulo": "Febre hemorrágica de Chapare na Bolívia: 13 casos e 6 óbitos em La Paz",
-   "fontes": "SEDES La Paz, NaTHNaC",
-   "motivo": "País vizinho, mas transmissão por roedor e restrita ao departamento de La Paz.",
-   "url": "https://www.sedeslapaz.gob.bo/boletin-epidemiologico-semana-45/"
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Sarampo: alerta do MS para quem foi ao Peru, e EUA passam de 6.000 casos no ano",
+   "fontes": "Ministério da Saúde, CIDRAP",
+   "motivo": "Viagens de fim de ano, SP acabou de encerrar surto com 41 casos e o sarampo voltou a ser endêmico nos EUA. Pensar em sarampo em exantema febril com viagem recente.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4052026-cgvdi-cgici-dpni-svsa-ms.pdf/view"
   },
   {
    "id": "s5",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Arboviroses no mundo: OMS avalia risco global moderado (DON631)",
-   "fontes": "OMS",
-   "motivo": "2,5 milhões de casos de dengue no mundo até setembro, abaixo de 2024 e 2025; El Niño pode ampliar transmissão no verão.",
-   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: 12.366 casos confirmados e 6.082 óbitos",
+   "fontes": "INSP-RDC, OMS",
+   "motivo": "Segue como emergência internacional, em oito províncias. Sem voo direto para SP; atenção a febre em quem volta de missão humanitária na região.",
+   "url": "https://insp.cd/sitrep-n199-mve-bdbv-29-11-2026/"
+  },
+  {
+   "id": "s6",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Influenza aviária H5N1: cinco casos humanos em Oregon e Washington, um óbito",
+   "fontes": "ECDC, OPAS",
+   "motivo": "Todos trabalhadores de laticínios, sem transmissão entre pessoas. A migração de aves para a América do Sul começa agora, segundo a OPAS.",
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-01"
   }
  ]
 }
