@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boletim Infecto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, clinical and calm: a morning briefing a busy infectologist reads on the phone in 3 minutes
+   IDEA a printed boletim epidemiológico: masthead, numbered epi week, coloured alert levels, pocket reference card
+   PICTURE the tabbed briefing itself; the SP panel carries one real chart (dengue weekly incidence with alert thresholds)
+   COLOUR white ground, deep petrol #0a5c73 masthead, alert red #d62839 for what needs action, amber for attention
+   TYPE Inter Tight 600 for heads, Inter for text
+   LAYOUT single phone column up to 760px; masthead band full width, sticky tab rail, one tab at a time */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1417);--ink:light-dark(#10181c,#e6edf0);--mut:light-dark(#56656c,#9aabb2);--line:light-dark(#dde4e7,#26323a);--soft:light-dark(#f2f6f7,#162026);--pri:light-dark(#0a5c73,#5cc3dd);--band:#0a5c73;--red:light-dark(#d62839,#ff6b78);--amb:light-dark(#b97a00,#f2b544);--ok:light-dark(#2f7d4f,#6fcf97)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(16px,4vw)}
+.mast{background:var(--band);color:#fff;padding:22px 0 20px}
+.mast h1{font-size:clamp(32px,7vw,44px);font-weight:700}
+.mast .meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;opacity:.85;margin-top:6px}
+.hi{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.hi li{background:rgba(255,255,255,.1);border-radius:10px;padding:10px 12px;font-size:15px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start}
+.hi b{font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;margin-top:7px;background:#8fe0f5}.dot.r{background:#ff8a95}.dot.a{background:#ffd166}
+.sample{font-size:13px;opacity:.8;margin-top:12px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:6px;padding-bottom:6px}
+nav a{flex:none;text-decoration:none;color:var(--mut);font-weight:500;font-size:15px;padding:10px 12px;border-radius:999px;min-height:44px;display:flex;align-items:center;gap:6px}
+nav a[aria-current=true]{background:var(--pri);color:var(--bg)}
+nav a .n{font-size:12px;background:var(--soft);color:var(--ink);border-radius:999px;padding:0 7px}
+nav a[aria-current=true] .n{background:rgba(255,255,255,.25);color:inherit}
+section{display:none;padding:22px 0 40px}section.on{display:block}
+h2{font-size:28px;margin-bottom:4px}
+.lead{color:var(--mut);margin:0 0 16px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{font:500 14px Inter,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin-bottom:14px}
+.seg button{font:500 14px Inter,sans-serif;border:0;background:none;color:var(--mut);padding:8px 16px;border-radius:999px;min-height:38px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--soft);color:var(--ink)}
+.card{border-top:1px solid var(--line);padding:16px 0}
+.card h3{font-size:18px;font-weight:600;margin:6px 0}
+.card p{margin:4px 0;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--mut)}
+.tag{border-radius:6px;padding:1px 8px;background:var(--soft);color:var(--ink);font-weight:500}
+.tag.red{background:color-mix(in srgb,var(--red) 16%,transparent);color:var(--red)}
+.tag.amb{background:color-mix(in srgb,var(--amb) 18%,transparent);color:var(--amb)}
+.tag.ok{background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok)}
+.why{font-size:13px;color:var(--mut);margin-top:6px}
+.fb{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.fb button{font:500 14px Inter,sans-serif;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;min-height:40px;cursor:pointer}
+.fb button:hover{border-color:var(--mut)}
+.fb button[aria-pressed=true]{background:var(--pri);color:var(--bg);border-color:var(--pri)}
+.fb svg{width:16px;height:16px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+.box{background:var(--soft);border-radius:12px;padding:16px;margin:16px 0}
+.box h3{font-size:17px;margin-bottom:8px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:10px}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.tile .lv{font-size:13px;font-weight:600}
+.tile .big{font:600 26px "Inter Tight",sans-serif;white-space:nowrap}
+.tile .sub{font-size:13px;color:var(--mut)}
+.fig{position:relative;height:240px;margin:8px 0 4px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.src{font-size:13px;color:var(--mut)}
+details{border-top:1px solid var(--line);padding:12px 0}
+summary{font:600 17px "Inter Tight",sans-serif;cursor:pointer;min-height:32px}
+details ul{margin:8px 0 0;padding-left:20px;font-size:15px}details li{margin:4px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+.ag{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:4px 14px;border-top:1px solid var(--line);padding:14px 0}
+.ag .d{font:600 22px/1 "Inter Tight",sans-serif;white-space:nowrap}.ag .d small{display:block;font:500 13px Inter,sans-serif;color:var(--mut);margin-top:4px}
+.ag h3{font-size:17px;font-weight:600}
+form.add{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:8px;align-items:end}
+label{font-size:13px;color:var(--mut);display:grid;gap:4px}
+input,select{font:16px Inter,sans-serif;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.btn{font:600 15px Inter,sans-serif;background:var(--pri);color:var(--bg);border:0;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer}
+.flow{display:grid;gap:8px;counter-reset:f}
+.flow div{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;align-items:start;font-size:15px}
+.flow div::before{counter-increment:f;content:counter(f);font:600 15px "Inter Tight";background:var(--pri);color:var(--bg);border-radius:50%;width:2em;height:2em;display:grid;place-items:center}
+.pref{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center;font-size:15px}
+.meter{grid-column:1/-1;height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:-4px}
+.meter i{display:block;height:100%;background:var(--pri)}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <h1>Boletim Infecto</h1>
+  <div class="meta"><span id="mData">Carregando…</span><span id="mSE"></span><span>Bom dia, Bárbara</span></div>
+  <ul class="hi" id="hi"></ul>
+</div></header>
+
+<nav aria-label="Abas"><div class="wrap" id="tabs"></div></nav>
+
+<main class="wrap">
+<section id="artigos">
+  <h2>Artigos</h2>
+  <p class="lead">Novidades de PubMed, Clinical Infectious Diseases, Lancet Infectious Diseases e medRxiv, ordenadas pelo que você marcou como útil.</p>
+  <div class="seg" role="group" aria-label="Período"><button id="pDia" aria-pressed="true">Hoje</button><button id="pSem" aria-pressed="false">Resumo da semana</button></div>
+  <div class="chips" id="temas"></div>
+  <div id="artList"></div>
+</section>
+
+<section id="diretrizes">
+  <h2>Diretrizes</h2>
+  <p class="lead">Publicações e atualizações de MS, ANVISA, SBI, IDSA, CDC e OMS nos últimos 30 dias.</p>
+  <div id="dirList"></div>
+</section>
+
+<section id="painel">
+  <h2>Painel São Paulo</h2>
+  <p class="lead" id="pLead"></p>
+  <div class="box" style="background:none;border:1px solid var(--line);margin-top:0">
+    <h3 id="pTit"></h3>
+    <div class="fig"><svg id="chart" role="img" aria-label="Série semanal do painel"></svg></div>
+    <div class="src" id="pSrc"></div>
+  </div>
+  <div class="grid2" id="tiles"></div>
+</section>
+
+<section id="surtos">
+  <h2>Surtos no mundo</h2>
+  <p class="lead">Ordenados pelo risco de chegar ao Brasil: conexão aérea com SP, vetor presente aqui, sazonalidade e cobertura vacinal.</p>
+  <div id="surList"></div>
+</section>
+
+<section id="guia">
+  <h2>Guia de bolso CCIH</h2>
+  <p class="lead">Referência rápida de prevenção e controle de IRAS, baseada em publicações da ANVISA, do Ministério da Saúde e da OMS. Confira sempre o protocolo da sua instituição.</p>
+  <div id="guiaList"></div>
+</section>
+
+
+<section id="preferencias">
+  <h2>Preferências</h2>
+  <p class="lead">Os pesos mudam com os botões Útil e Não útil. Você também pode ajustar cada tema à mão; vale a partir do boletim de amanhã.</p>
+  <div class="box"><div class="pref" id="prefs"></div></div>
+  <div class="box"><h3>Como foi o boletim desta semana?</h3>
+    <div class="fb" id="pulso"><button data-n="3">Muito útil</button><button data-n="2">Ok</button><button data-n="1">Pouco útil</button></div>
+    <label style="margin-top:12px">Quer pedir um tema, uma fonte ou uma mudança?<input id="sug" maxlength="1000" placeholder="Ex.: incluir Emerging Infectious Diseases"></label>
+    <button class="btn" id="sugB" style="margin-top:8px">Enviar</button>
+  </div>
+</section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* Configuração: URL /exec do Apps Script. O código de acesso chega pelo link do e-mail (?k=...) e fica guardado neste aparelho. */
+const API='';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const href=u=>/^https?:\/\//i.test(u||'')?esc(u):'#';
+const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const q=new URLSearchParams(location.search);if(q.get('k')){ls.set('bi-k',q.get('k'));history.replaceState(null,'',location.pathname+location.hash)}
+const K=ls.get('bi-k','');
+const api=async(body)=>{if(!API||!K)return null;try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({...body,k:K})});return await r.json()}catch(e){return null}};
+const apiGet=async(acao)=>{if(!API||!K)return null;try{const r=await fetch(API+'?acao='+acao+'&k='+encodeURIComponent(K));return await r.json()}catch(e){return null}};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1800)};
+const up='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4v-9h3Zm0 0 4-8a2 2 0 0 1 2 2v4h6a2 2 0 0 1 2 2.3l-1.4 7A2 2 0 0 1 17.6 20H7"/></svg>';
+const dn=up.replace('<svg ','<svg style="transform:rotate(180deg)" ');
+const bm='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4V3Z"/></svg>';
+const TEMAS=['Resistência antimicrobiana','Arboviroses','IRAS','Respiratórios','HIV e IST','Tuberculose','Micoses','Vacinas','Imunossuprimidos'];
+const GUIA=[
+ ['Higiene das mãos',['Os 5 momentos da OMS: antes de tocar o paciente, antes de procedimento limpo ou asséptico, após risco de exposição a fluidos, após tocar o paciente, após tocar superfícies próximas.','Preparação alcoólica é a regra; água e sabão quando houver sujidade visível ou suspeita de C. difficile.','Indicadores: adesão por observação direta e consumo de preparação alcoólica (mL por paciente-dia).']],
+ ['Precauções por agente',null],
+ ['Bundle IPCS (cateter central)',['Higiene das mãos e barreira máxima na inserção.','Clorexidina alcoólica na antissepsia da pele.','Evitar veia femoral em adultos quando possível.','Revisão diária da necessidade e retirada precoce.','Indicador: densidade de incidência por 1.000 cateteres-dia.']],
+ ['Bundle PAV',['Cabeceira entre 30 e 45 graus.','Avaliação diária de sedação e de extubação.','Higiene oral conforme protocolo da instituição.','Pressão do cuff e aspiração subglótica quando disponível.','Indicador: densidade de incidência por 1.000 ventiladores-dia.']],
+ ['Bundle ITU por sonda vesical',['Indicação precisa e retirada o mais cedo possível.','Inserção asséptica, sistema fechado, bolsa abaixo da bexiga.','Indicador: densidade de incidência por 1.000 sondas-dia.']],
+ ['Infecção de sítio cirúrgico',['Antibioticoprofilaxia até 60 min antes da incisão e suspensa em até 24 h.','Tricotomia só se necessária, com tricotomizador.','Controle glicêmico e normotermia no perioperatório.']],
+ ['Notificação e indicadores ANVISA',['Notificação mensal dos indicadores de IRAS e de resistência microbiana nos formulários nacionais da ANVISA.','Consumo de antimicrobianos em DDD por 1.000 pacientes-dia nas UTIs.','Perfil de microrganismos e de resistência dos isolados de IPCS.']]];
+const PREC=[['MRSA, VRE, Enterobacterales resistentes a carbapenêmicos','Contato'],['Clostridioides difficile','Contato; mãos com água e sabão'],['Influenza, coqueluche, meningococo','Gotículas'],['Tuberculose pulmonar ou laríngea','Aerossóis (PFF2/N95, quarto com pressão negativa)'],['Sarampo','Aerossóis'],['Varicela e herpes-zóster disseminado','Aerossóis e contato'],['COVID-19','Gotículas e contato; aerossóis em procedimentos geradores']];
+
+let B={destaques:[],artigos:[],diretrizes:[],surtos:[],painel:null};
+let st=Object.assign({fb:{},tema:null,sem:false},ls.get('bi-st',{}));
+let pesos=ls.get('bi-pesos',{});
+const save=()=>ls.set('bi-st',st);
+const fbHtml=(id,sec,it)=>`<div class="fb" data-id="${esc(id)}" data-sec="${sec}" data-tema="${esc(it.tema||'')}" data-fonte="${esc(it.fonte||it.orgao||'')}" data-tipo="${esc(it.tipo||'')}"><button data-v="1" aria-pressed="${st.fb[id]===1}">${up}Útil</button><button data-v="-1" aria-pressed="${st.fb[id]===-1}">${dn}Não útil</button><button data-v="2" aria-pressed="${!!st.fb[id+'s']}">${bm}Salvar</button></div>`;
+const link=(u,t)=>u?`<a href="${href(u)}" target="_blank" rel="noopener">${esc(t||'Abrir fonte')}</a>`:'';
+
+function tabs(){
+ const T=[['artigos','Artigos',B.artigos.filter(a=>a.dia).length],['diretrizes','Diretrizes',B.diretrizes.length],['painel','Painel SP'],['surtos','Surtos',B.surtos.length],['guia','Guia CCIH'],['preferencias','Preferências']];
+ const cur=location.hash.slice(1);const ok=T.some(t=>t[0]===cur)?cur:'artigos';
+ $('#tabs').innerHTML=T.map(t=>`<a href="#${t[0]}" aria-current="${t[0]===ok}">${t[1]}${t[2]?`<span class="n">${t[2]}</span>`:''}</a>`).join('');
+ document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===ok));
+ if(ok==='painel')draw();}
+function head(){
+ $('#mData').textContent=(B.dataExtenso||'')+' · 7h';$('#mSE').textContent=B.se?'SE '+B.se:'';
+ $('#hi').innerHTML=B.destaques.map(d=>`<li><span class="dot ${d.nivel==='r'?'r':d.nivel==='a'?'a':''}"></span><span><b>${esc(d.titulo)}</b> ${esc(d.texto)}</span></li>`).join('')+(B.exemplo?'<li><span class="dot"></span><span>Boletim de exemplo para teste: o conteúdo não é real.</span></li>':'');}
+function arts(){
+ $('#temas').innerHTML=['Todos',...TEMAS].map(t=>`<button class="chip" data-t="${esc(t)}" aria-pressed="${(st.tema||'Todos')===t}">${esc(t)}</button>`).join('');
+ const w=t=>pesos[t]||0;
+ const list=B.artigos.filter(a=>st.sem?a.semana:a.dia).filter(a=>!st.tema||a.tema===st.tema).sort((a,b)=>(b.relevancia||0)+w(b.tema)-(a.relevancia||0)-w(a.tema));
+ const rs=B.resumoSemanal;
+ $('#artList').innerHTML=(st.sem&&rs?`<div class="box" style="margin-top:0"><h3>${esc(rs.periodo)}</h3><p style="margin:0;font-size:15px">${esc(rs.texto)}</p></div>`:'')+
+ (list.length?list.map(a=>`<article class="card"><div class="tags"><span class="tag">${esc(a.tema)}</span><span>${esc(a.fonte)}</span><span>${esc(a.tipo)}</span>${a.preprint?'<span class="tag amb">não revisado por pares</span>':''}</div><h3>${esc(a.titulo)}</h3><p>${esc(a.resumo)}</p><div class="why">Por que estou vendo isto: ${esc(a.porque||('tema '+a.tema))}${w(a.tema)>0?', e você costuma marcar este tema como útil':''}. ${link(a.url)}</div>${fbHtml(a.id,'artigo',a)}</article>`).join(''):`<p class="lead">${st.sem?'O resumo semanal sai às segundas.':'Nenhum artigo neste tema hoje.'}</p>`);
+ $('#pDia').setAttribute('aria-pressed',!st.sem);$('#pSem').setAttribute('aria-pressed',st.sem);}
+function rest(){
+ $('#dirList').innerHTML=B.diretrizes.length?B.diretrizes.map(d=>`<article class="card"><div class="tags"><span class="tag ${esc(d.classe)}">${esc(d.status)}</span><span>${esc(d.orgao)}</span><span>${esc(d.data)}</span></div><h3>${esc(d.titulo)}</h3><ul style="margin:4px 0;padding-left:20px;font-size:15px">${(d.mudancas||[]).map(c=>`<li>${esc(c)}</li>`).join('')}</ul><div class="why">Impacto: ${esc(d.impacto)}. ${link(d.url)}</div>${fbHtml(d.id,'diretriz',d)}</article>`).join(''):'<p class="lead">Nada novo nos últimos dias.</p>';
+ $('#surList').innerHTML=B.surtos.map(s=>`<article class="card"><div class="tags"><span class="tag ${esc(s.classe)}">Risco ${esc(String(s.risco).toLowerCase())} para o Brasil</span><span>${esc(s.fontes)}</span></div><h3>${esc(s.titulo)}</h3><p>${esc(s.motivo)}</p><div class="why">${link(s.url)}</div>${fbHtml(s.id,'surto',s)}</article>`).join('');
+ const P=B.painel;if(P){$('#pLead').textContent=P.lead||'';$('#pTit').textContent=P.titulo||'';$('#pSrc').textContent=P.fonteNota||'';
+ $('#tiles').innerHTML=(P.cards||[]).map(t=>`<div class="tile"><div class="lv"><span class="tag ${esc(t.classe)}">${esc(t.nivel)}</span> ${esc(t.nome)}</div><div class="big">${esc(t.valor)} <span class="sub">${esc(t.unidade)}</span></div><div class="sub">${esc(t.nota)}</div></div>`).join('')}
+ $('#guiaList').innerHTML=GUIA.map((g,i)=>`<details${i===1?' open':''}><summary>${g[0]}</summary>${g[1]?`<ul>${g[1].map(x=>`<li>${x}</li>`).join('')}</ul>`:`<div class="scroll"><table class="stack"><thead><tr><th>Agente</th><th>Precaução além da padrão</th></tr></thead><tbody>${PREC.map(p=>`<tr><td>${p[0]}</td><td>${p[1]}</td></tr>`).join('')}</tbody></table></div>`}</details>`).join('');}
+function prefs(){$('#prefs').innerHTML=TEMAS.map(t=>{const v=pesos[t]||0;const p=Math.max(5,Math.min(100,50+v*8));return `<span>${t}</span><span><button class="chip" data-adj="-1" data-tema="${t}" aria-label="Menos ${t}">−</button> <button class="chip" data-adj="1" data-tema="${t}" aria-label="Mais ${t}">+</button></span><div class="meter"><i style="width:${p}%"></i></div>`}).join('')}
+const s=$('#chart');
+function draw(){const P=B.painel;if(!P||!P.serie)return;const W=s.clientWidth,H=s.clientHeight;if(!W)return;const sem=P.serie.valores,th=P.serie.limiar,L=34,R=10,T=14,Bm=26,n=sem.length;const mx=Math.ceil(Math.max(...sem,th||0)*1.1)||1;const bw=(W-L-R)/n;const y=v=>T+(H-T-Bm)*(1-v/mx);
+ let g='';const stp=mx>8?Math.ceil(mx/4):1;for(let v=0;v<=mx;v+=stp)g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+ g+=sem.map((v,i)=>`<rect x="${L+i*bw+bw*.15}" y="${y(v)}" width="${bw*.7}" height="${y(0)-y(v)}" rx="2" fill="${th&&v>=th?'var(--red)':'var(--pri)'}" opacity="${i===n-1?1:.75}"/>`).join('');
+ if(th)g+=`<line x1="${L}" x2="${W-R}" y1="${y(th)}" y2="${y(th)}" stroke="var(--amb)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="${L+4}" y="${y(th)-6}">atenção</text>`;
+ const step=W<520?5:2;sem.forEach((v,i)=>{if((i+1)%step===0||i===n-1)g+=`<text x="${L+i*bw+bw/2}" y="${H-6}" text-anchor="middle">SE ${P.serie.inicioSE+i}</text>`});
+ s.innerHTML=g}
+const ro=new ResizeObserver(draw);ro.observe(s);
+
+document.addEventListener('click',async e=>{
+ const c=e.target.closest('[data-t]');if(c){st.tema=c.dataset.t==='Todos'?null:c.dataset.t;save();arts();return}
+ const a=e.target.closest('[data-adj]');if(a){const t=a.dataset.tema;const r=await api({acao:'pref',tema:t,ajuste:(ls.get('bi-adj',{})[t]||0)+Number(a.dataset.adj)});const adj=ls.get('bi-adj',{});adj[t]=(adj[t]||0)+Number(a.dataset.adj);ls.set('bi-adj',adj);if(r&&r.pesos)pesos=r.pesos;else pesos[t]=(pesos[t]||0)+Number(a.dataset.adj)*2;ls.set('bi-pesos',pesos);prefs();toast(`${a.dataset.adj>0?'Mais':'Menos'} ${t} a partir de amanhã`);return}
+ const p=e.target.closest('#pulso button');if(p){await api({acao:'pulso',nota:p.dataset.n});toast('Obrigado!');return}
+ const b=e.target.closest('.fb[data-id] button');if(b){const f=b.parentElement.dataset,id=f.id,v=Number(b.dataset.v);let nv=v;
+  if(v===2){st.fb[id+'s']=!st.fb[id+'s'];toast(st.fb[id+'s']?'Salvo para ler depois':'Removido dos salvos');nv=st.fb[id+'s']?2:0}
+  else{const old=st.fb[id]||0;nv=old===v?0:v;st.fb[id]=nv;if(f.tema){pesos[f.tema]=(pesos[f.tema]||0)-old+nv;ls.set('bi-pesos',pesos)}toast(nv?`Anotado: ${nv>0?'mais':'menos'} conteúdo assim`:'Avaliação removida')}
+  save();api({acao:'fb',id,v:nv,secao:f.sec,tema:f.tema,fonte:f.fonte,tipo:f.tipo});arts();rest();prefs()}});
+$('#sugB').onclick=async()=>{const t=$('#sug').value.trim();if(!t)return;await api({acao:'sugestao',texto:t});$('#sug').value='';toast('Sugestão enviada')};
+$('#pDia').onclick=()=>{st.sem=false;save();arts()};$('#pSem').onclick=()=>{st.sem=true;save();arts()};
+window.addEventListener('hashchange',tabs);
+(async()=>{
+ try{const r=await fetch('data/boletim.json',{cache:'no-cache'});B=Object.assign(B,await r.json())}catch(e){$('#mData').textContent='Não foi possível carregar o boletim de hoje.'}
+ const rp=await apiGet('prefs');if(rp&&rp.pesos){pesos=rp.pesos;ls.set('bi-pesos',pesos)}
+ head();arts();rest();prefs();tabs();
+})();
+}
+</script>
+</body>
+</html>

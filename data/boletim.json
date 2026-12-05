@@ -1,0 +1,308 @@
+{
+ "exemplo": true,
+ "data": "2026-12-07",
+ "dataExtenso": "Segunda, 7 de dezembro de 2026",
+ "se": 49,
+ "destaques": [
+  {
+   "nivel": "r",
+   "titulo": "Dengue em alta no município de SP:",
+   "texto": "3ª semana seguida de aumento, nível laranja no InfoDengue."
+  },
+  {
+   "nivel": "a",
+   "titulo": "Nova nota técnica ANVISA",
+   "texto": "sobre prevenção de IPCS associada a cateter central."
+  },
+  {
+   "nivel": "i",
+   "titulo": "4 artigos novos",
+   "texto": "nos seus temas, 1 ensaio clínico de alto impacto em resistência antimicrobiana."
+  }
+ ],
+ "artigos": [
+  {
+   "id": "a1",
+   "dia": true,
+   "semana": false,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Lancet Infect Dis",
+   "tipo": "Ensaio clínico",
+   "titulo": "Cefiderocol versus melhor terapia disponível em bacteremia por Enterobacterales produtoras de carbapenemase",
+   "resumo": "Multicêntrico, inclui centros latino-americanos; desfecho de mortalidade em 28 dias.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "porque": "tema Resistência antimicrobiana"
+  },
+  {
+   "id": "a2",
+   "dia": true,
+   "semana": false,
+   "tema": "Arboviroses",
+   "fonte": "PubMed",
+   "tipo": "Coorte",
+   "titulo": "Sinais de alarme e evolução para dengue grave em adultos com comorbidades: coorte prospectiva no Sudeste",
+   "resumo": "Dados brasileiros, útil para triagem no pronto-atendimento nesta alta sazonal.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "porque": "tema Arboviroses"
+  },
+  {
+   "id": "a3",
+   "dia": true,
+   "semana": false,
+   "tema": "IRAS",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Revisão sistemática",
+   "titulo": "Banho com clorexidina e redução de IPCS em UTI adulto: metanálise atualizada",
+   "resumo": "Conversa com a nota técnica da ANVISA desta semana.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "porque": "tema IRAS"
+  },
+  {
+   "id": "a4",
+   "dia": true,
+   "semana": false,
+   "tema": "Respiratórios",
+   "fonte": "medRxiv",
+   "tipo": "Preprint",
+   "titulo": "Efetividade da vacina contra influenza na temporada 2026 do hemisfério sul",
+   "resumo": "Antecipa dado de efetividade antes da próxima campanha.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "porque": "tema Respiratórios"
+  },
+  {
+   "id": "a5",
+   "dia": false,
+   "semana": true,
+   "tema": "Micoses",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte",
+   "titulo": "Candidozyma auris em hospitais brasileiros: colonização, transmissão e resposta",
+   "resumo": "Top 5 da semana.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "porque": "tema Micoses"
+  },
+  {
+   "id": "a6",
+   "dia": false,
+   "semana": true,
+   "tema": "HIV e IST",
+   "fonte": "Lancet Infect Dis",
+   "tipo": "Ensaio clínico",
+   "titulo": "PrEP injetável semestral: adesão e incidência em populações-chave na América Latina",
+   "resumo": "Top 5 da semana.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "porque": "tema HIV e IST"
+  },
+  {
+   "id": "a7",
+   "dia": false,
+   "semana": true,
+   "tema": "Tuberculose",
+   "fonte": "PubMed",
+   "tipo": "Coorte",
+   "titulo": "Esquemas curtos para TB sensível em vida real: desfechos em centros de referência",
+   "resumo": "Top 5 da semana.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "porque": "tema Tuberculose"
+  },
+  {
+   "id": "a8",
+   "dia": false,
+   "semana": true,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "PubMed",
+   "tipo": "Estudo de intervenção",
+   "titulo": "Stewardship liderado por infectologista e consumo de carbapenêmicos em hospitais públicos",
+   "resumo": "Top 5 da semana.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "porque": "tema Resistência antimicrobiana"
+  },
+  {
+   "id": "a9",
+   "dia": false,
+   "semana": true,
+   "tema": "Vacinas",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Revisão",
+   "titulo": "Vacina de dengue em adultos imunossuprimidos: o que há de evidência",
+   "resumo": "Top 5 da semana.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "porque": "tema Vacinas"
+  }
+ ],
+ "resumoSemanal": {
+  "periodo": "Semana de 30 nov a 4 dez",
+  "texto": "23 artigos novos nos seus temas; destaque para resistência antimicrobiana (7) e arboviroses (5). Os 5 mais bem avaliados ficam no topo."
+ },
+ "diretrizes": [
+  {
+   "id": "d1",
+   "orgao": "ANVISA",
+   "status": "Nova",
+   "classe": "red",
+   "data": "4 dez",
+   "titulo": "Nota técnica: prevenção de infecção primária de corrente sanguínea associada a cateter central",
+   "mudancas": [
+    "Atualiza o bundle de inserção e manutenção",
+    "Inclui revisão diária da necessidade do cateter como item obrigatório"
+   ],
+   "impacto": "Muda checklist da UTI",
+   "url": "https://www.gov.br/anvisa/"
+  },
+  {
+   "id": "d2",
+   "orgao": "Ministério da Saúde",
+   "status": "Atualizada",
+   "classe": "amb",
+   "data": "1 dez",
+   "titulo": "Guia de manejo clínico de dengue: revisão do fluxo de hidratação",
+   "mudancas": [
+    "Ajusta critérios do grupo C",
+    "Revisa tabela de reavaliação"
+   ],
+   "impacto": "Afeta pronto-atendimento",
+   "url": "https://www.gov.br/saude/"
+  },
+  {
+   "id": "d3",
+   "orgao": "IDSA",
+   "status": "Consulta pública",
+   "classe": "ok",
+   "data": "27 nov",
+   "titulo": "Guideline de infecções por gram-negativos resistentes, rascunho para comentários",
+   "mudancas": [
+    "Nova seção sobre combinações com inibidores de betalactamase"
+   ],
+   "impacto": "Para acompanhar",
+   "url": "https://www.idsociety.org/"
+  }
+ ],
+ "painel": {
+  "lead": "Município e estado de SP, última semana epidemiológica fechada (SE 48). Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue sobe pela 3ª semana: 3,6 casos por 100 mil na SE 48",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP. Fonte: InfoDengue (Fiocruz/FGV). Linha tracejada: limiar de atenção.",
+  "serie": {
+   "inicioSE": 29,
+   "limiar": 2.5,
+   "valores": [
+    1.2,
+    1.0,
+    0.9,
+    0.8,
+    0.8,
+    0.7,
+    0.7,
+    0.8,
+    0.9,
+    0.9,
+    1.0,
+    1.1,
+    1.3,
+    1.4,
+    1.7,
+    1.9,
+    2.3,
+    2.6,
+    3.1,
+    3.6
+   ]
+  },
+  "cards": [
+   {
+    "nome": "Dengue",
+    "valor": "3,6",
+    "unidade": "/100 mil",
+    "nivel": "Laranja",
+    "classe": "amb",
+    "nota": "↑ 3 semanas seguidas · InfoDengue"
+   },
+   {
+    "nome": "Chikungunya",
+    "valor": "0,4",
+    "unidade": "/100 mil",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "estável · InfoDengue"
+   },
+   {
+    "nome": "SRAG por influenza",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "tendência de queda · InfoGripe"
+   },
+   {
+    "nome": "SRAG por COVID-19",
+    "valor": "Moderada",
+    "unidade": "",
+    "nivel": "Amarelo",
+    "classe": "amb",
+    "nota": "aumento leve em 2 semanas · InfoGripe"
+   },
+   {
+    "nome": "SRAG por VSR",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "fim da sazonalidade · InfoGripe"
+   },
+   {
+    "nome": "Sarampo",
+    "valor": "2",
+    "unidade": "casos confirmados no ano",
+    "nivel": "Atenção",
+    "classe": "red",
+    "nota": "ambos importados · CVE-SP"
+   }
+  ]
+ },
+ "surtos": [
+  {
+   "id": "s1",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Sarampo: casos em países das Américas com voos diretos para SP",
+   "fontes": "OPAS, OMS",
+   "motivo": "Cobertura vacinal abaixo da meta em parte do Brasil e alta circulação de viajantes no fim do ano.",
+   "url": "https://www.paho.org/"
+  },
+  {
+   "id": "s2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Oropouche: expansão para novas áreas na Amazônia e no Caribe",
+   "fontes": "ProMED, OPAS",
+   "motivo": "Vetor (maruim) presente em áreas do Sudeste; casos importados já registrados em SP.",
+   "url": "https://promedmail.org/"
+  },
+  {
+   "id": "s3",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Influenza aviária H5N1 em aves e mamíferos na Europa",
+   "fontes": "ECDC",
+   "motivo": "Sem transmissão sustentada entre humanos; vigilância em aves migratórias.",
+   "url": "https://www.ecdc.europa.eu/"
+  }
+ ]
+}
