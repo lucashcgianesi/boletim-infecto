@@ -156,7 +156,7 @@ input,select{font:16px Inter,sans-serif;padding:9px 10px;border:1px solid var(--
 <script>
 {
 /* Configuração: URL /exec do Apps Script. O código de acesso chega pelo link do e-mail (?k=...) e fica guardado neste aparelho. */
-const API='';
+const API='https://script.google.com/macros/s/AKfycbw7Cdb_GZ-L5Joodtv6v4RfM7NB55bWYBrbzdGpItXR7jsqzyW_HJD7hc9fLWn2ZcstWQ/exec';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const href=u=>/^https?:\/\//i.test(u||'')?esc(u):'#';
