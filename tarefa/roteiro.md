@@ -11,7 +11,7 @@ Conectores: Gmail (enviar) e Google Sheets (ler feedback). Repositório: boletim
 - Escrever em português do Brasil, frases curtas, sem jargão de marketing.
 
 ## Passos
-1. **Ler a planilha** "Boletim Infecto - dados" (conector Sheets):
+1. **Ler a planilha** "Boletim Infecto - dados" (conector Sheets, ID `1-_oJeHm59JSlEvUD0VfvzYfo4tEO45c98u4OHlNiFZY`):
    - `Feedback` dos últimos 60 dias: peso por tema = soma dos votos (últimos 14 dias valem 1, antes 0,5). Aplicar o mesmo em fonte e tipo de estudo.
    - `Preferencias`: somar `ajuste_manual × 2` ao peso do tema.
    - `Sugestoes` e `Pulso` novos: considerar e, se pedirem mudança de fonte ou tema, anotar no fim do resumo semanal.
