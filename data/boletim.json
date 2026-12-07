@@ -1,29 +1,154 @@
 {
- "data": "2026-12-04",
- "dataExtenso": "Sexta, 4 de dezembro de 2026",
- "se": 48,
- "nota": "Bárbara, esta é a primeira edição do seu boletim diário. Ele chega todo dia útil às 7h. Esta primeira edição reúne as novidades da última semana. Use os botões Útil e Não útil: o boletim aprende com eles e prioriza os temas que você mais usa.",
+ "data": "2026-12-07",
+ "dataExtenso": "Segunda, 7 de dezembro de 2026",
+ "se": 49,
  "destaques": [
   {
-   "nivel": "r",
-   "titulo": "Mpox clado Ib já circula no Brasil:",
-   "texto": "43 casos, a maioria no Rio. A OPAS pede PCR genérico e sequenciamento, porque o PCR antigo de clado I não detecta o Ib."
-  },
-  {
-   "nivel": "r",
-   "titulo": "OPAS alerta para Enterobacterales com múltiplas carbapenemases",
-   "texto": "(KPC + NDM já estabelecida na região). Para NDM: aztreonam-avibactam, cefiderocol ou ceftazidima-avibactam + aztreonam."
+   "nivel": "a",
+   "titulo": "Cefmetazol empata com meropenem na bacteremia por E. coli ESBL:",
+   "texto": "primeiro ensaio randomizado (CEFMEC, Lancet Infect Dis) com mortalidade de 2% contra 5%. Reforça a busca de alternativa poupadora de carbapenêmico."
   },
   {
    "nivel": "a",
-   "titulo": "COVID-19 responde por metade das mortes por SRAG",
-   "texto": "com vírus identificado nas últimas 4 semanas e está em alta em SP (InfoGripe SE 47)."
+   "titulo": "Mpox passa de 2.050 casos no Brasil em 2026,",
+   "texto": "e no Rio cerca de 77% das amostras sequenciadas são clado Ib, com hospitalização de 13,7%."
+  },
+  {
+   "nivel": "i",
+   "titulo": "Candidíase invasiva: a falha do tratamento não vem da resistência.",
+   "texto": "NATURE-US (1.627 casos): sucesso de 54% e mortalidade de 30% em 30 dias."
   }
  ],
  "artigos": [
   {
-   "id": "a1",
+   "id": "a1207-1",
    "dia": true,
+   "semana": false,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Lancet Infect Dis",
+   "tipo": "Ensaio randomizado de não inferioridade (CEFMEC)",
+   "titulo": "Cefmetazol não é inferior ao meropenem na bacteremia por E. coli produtora de ESBL",
+   "resumo": "Ensaio aberto em 27 hospitais do Japão, 199 adultos com bacteremia por E. coli ESBL sensível a cefmetazol. Mortalidade em 30 dias de 2% com cefmetazol contra 5% com meropenem (diferença de -3,2 pontos); a cefamicina foi não inferior. Primeiro ensaio randomizado a sustentar uma opção poupadora de carbapenêmico nesse cenário. Publicado em 3/12.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/S1473-3099(26)00532-3",
+   "porque": "tema Resistência antimicrobiana; poupa carbapenêmico em infecção comum no hospital"
+  },
+  {
+   "id": "a1207-2",
+   "dia": true,
+   "semana": false,
+   "tema": "Micoses",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte multicêntrica (MSG-16)",
+   "titulo": "NATURE-US: por que o tratamento da candidíase invasiva falha",
+   "resumo": "1.627 casos em cinco centros dos EUA, dois terços de candidemia. Falha do antifúngico em 6,9%, todos refratários, e resistência não foi a causa principal. Sucesso no fim do tratamento de 54%, mortalidade de 30% em 30 dias e quase metade em seis semanas. Micafungina foi a droga mais usada; C. glabrata, C. albicans e C. parapsilosis as espécies mais comuns. Publicado em 5/12.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag769",
+   "porque": "tema Micoses; dado de desfecho para discutir controle de foco e manejo da candidemia"
+  },
+  {
+   "id": "a1207-3",
+   "dia": true,
+   "semana": false,
+   "tema": "IRAS",
+   "fonte": "Infect Control Hosp Epidemiol",
+   "tipo": "Estudo de implementação (antes e depois)",
+   "titulo": "Estratégia GAIHN-AR contra Enterobacterales produtoras de carbapenemase em hospital pediátrico público na Argentina",
+   "resumo": "Hospital de 240 leitos em Buenos Aires, seis unidades críticas, abril de 2023 a dezembro de 2025, com apoio de CDC, OPAS e Ministério da Saúde argentino. Pacote multimodal (comunicação laboratório-CCIH, precaução de contato, higiene de mãos, limpeza padronizada, vigilância ativa). Colonização adquirida na unidade caiu 77% (0,5 para 0,11 por 100 pacientes-dia), mesmo com colonização na admissão estável (0,7% para 1,2%). Publicado em 1/12.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1017/ice.2026.10607",
+   "porque": "tema IRAS; modelo latino-americano que conversa com o alerta da OPAS sobre carbapenemases"
+  },
+  {
+   "id": "a1207-4",
+   "dia": true,
+   "semana": false,
+   "tema": "IRAS",
+   "fonte": "Infect Control Hosp Epidemiol",
+   "tipo": "Coorte retrospectiva multicêntrica",
+   "titulo": "Urocultura indeterminada: um terço dos resultados e muito antibiótico",
+   "resumo": "1.175.630 uroculturas de adultos internados em 157 hospitais dos EUA (2019 a 2023): 34,8% indeterminadas. Antimicrobiano prescrito em 71,2% desses casos (mediana de 2 a 4 dias) e cultura repetida em 10,2%. Quando a indeterminada virava positiva, a terapia ativa começava mais tarde. Os autores apontam a urocultura como alvo de stewardship diagnóstico. Publicado em 3/12.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1017/ice.2026.10613",
+   "porque": "tema IRAS; stewardship diagnóstico na CCIH"
+  },
+  {
+   "id": "a1207-5",
+   "dia": true,
+   "semana": false,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "JAMA",
+   "tipo": "Ensaio randomizado fatorial, controlado por placebo (PITSTOP)",
+   "titulo": "Ceftriaxona no pré-hospitalar não reduz mortalidade na suspeita de sepse",
+   "resumo": "2.048 pacientes com suspeita de sepse (febre e hipotensão) em quatro serviços de ambulância de Ontário, Canadá. Ceftriaxona aplicada em média 37 minutos após a chegada da equipe; mortalidade hospitalar de 18,0% contra 18,4% com placebo (RR 0,97). Nenhum dos 17 desfechos secundários diferiu. Publicado em 24/11.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1001/jama.2026.25627",
+   "porque": "tema Resistência antimicrobiana; muda a discussão sobre antibiótico ultraprecoce na sepse"
+  },
+  {
+   "id": "a1207-6",
+   "dia": true,
+   "semana": false,
+   "tema": "HIV e IST",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Comunicação breve (coorte de mundo real)",
+   "titulo": "Ressupressão viral alta ao reiniciar bictegravir/emtricitabina/TAF após longa interrupção",
+   "resumo": "297 adultos com HIV fora da TARV por pelo menos 6 meses (carga viral acima de 200) reiniciaram B/F/TAF: 94,3% chegaram a menos de 50 cópias em 6 meses e 99,0% em 12 meses na revisão estendida. Apoia reiniciar um esquema de alta barreira previamente eficaz. Publicado em 4/12.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag772",
+   "porque": "tema HIV e IST; situação frequente no ambulatório"
+  },
+  {
+   "id": "a1207-7",
+   "dia": true,
+   "semana": false,
+   "tema": "Tuberculose",
+   "fonte": "medRxiv",
+   "tipo": "Estudo de acurácia diagnóstica",
+   "titulo": "Swab de língua com teste molecular portátil para tuberculose na Indonésia",
+   "resumo": "430 pacientes ambulatoriais em Bandung. O MiniDock MTB em swab de língua teve sensibilidade de 79,2% contra cultura líquida (51,7% do Xpert Ultra na mesma amostra) e especificidade acima de 98%. Contra o padrão composto, a sensibilidade cai para 41,1%. Postado em 5/12.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.12.02.26369533",
+   "porque": "tema Tuberculose; amostra sem escarro pode ajudar em quem não expectora"
+  },
+  {
+   "id": "a1207-8",
+   "dia": true,
+   "semana": false,
+   "tema": "Respiratórios",
+   "fonte": "medRxiv",
+   "tipo": "Vigilância participativa",
+   "titulo": "Rinovírus pesa mais na população do que influenza e COVID-19: três temporadas na Holanda",
+   "resumo": "2,2 milhões de relatos de sintomas e 26 mil amostras (out/2022 a set/2025). O rinovírus teve a maior incidência anual (91 mil a 100 mil por 100 mil pessoas-ano, contra 41 mil a 68 mil do SARS-CoV-2) e mais faltas ao trabalho e consultas que a influenza, apesar de quadros mais leves. Postado em 5/12.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.12.04.26369636",
+   "porque": "tema Respiratórios (exploração); rinovírus é hoje o vírus mais detectado na SRAG no Brasil"
+  },
+  {
+   "id": "a3",
+   "dia": false,
+   "semana": true,
+   "tema": "IRAS",
+   "fonte": "Infect Control Hosp Epidemiol",
+   "tipo": "Estudo teste-negativo",
+   "titulo": "Triagem de colegas de quarto de pacientes com VRE guiada pelo uso de antibiótico",
+   "resumo": "Entre contatos de quarto, exposição recente a antibiótico de alto risco (OR ajustado 3,55) e transmissão de VRE na unidade (OR 1,68) previram a aquisição. Os dois fatores juntos estavam presentes em 86,7% dos contatos positivos. Publicado em 30/11.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1017/ice.2026.10608",
+   "porque": "tema IRAS; pode enxugar a triagem de contatos na CCIH"
+  },
+  {
+   "id": "a1",
+   "dia": false,
    "semana": true,
    "tema": "Arboviroses",
    "fonte": "Lancet Infect Dis",
@@ -37,7 +162,7 @@
   },
   {
    "id": "a2",
-   "dia": true,
+   "dia": false,
    "semana": true,
    "tema": "Resistência antimicrobiana",
    "fonte": "Clin Infect Dis",
@@ -50,51 +175,9 @@
    "porque": "tema Resistência antimicrobiana; mexe na escolha empírica do pé diabético"
   },
   {
-   "id": "a3",
-   "dia": true,
-   "semana": true,
-   "tema": "IRAS",
-   "fonte": "Infect Control Hosp Epidemiol",
-   "tipo": "Estudo teste-negativo",
-   "titulo": "Triagem de colegas de quarto de pacientes com VRE guiada pelo uso de antibiótico",
-   "resumo": "Entre contatos de quarto, exposição recente a antibiótico de alto risco (OR ajustado 3,55) e transmissão de VRE na unidade (OR 1,68) previram a aquisição. Os dois fatores juntos estavam presentes em 86,7% dos contatos positivos. Publicado em 30/11.",
-   "relevancia": 3,
-   "preprint": false,
-   "url": "https://doi.org/10.1017/ice.2026.10608",
-   "porque": "tema IRAS; pode enxugar a triagem de contatos na CCIH"
-  },
-  {
-   "id": "a4",
-   "dia": true,
-   "semana": false,
-   "tema": "Resistência antimicrobiana",
-   "fonte": "medRxiv",
-   "tipo": "Coorte (metagenômica)",
-   "titulo": "Estados sucessivos do microbioma intestinal explicam a descolonização de Enterobacterales produtoras de carbapenemase",
-   "resumo": "Quase 800 amostras de fezes seriadas de portadores de CPE. Só os estados finais estáveis do microbioma tiveram alta taxa de descolonização; estados intermediários predominam em portadores prolongados. Guilda associada a Blautia ligada à perda de K. pneumoniae.",
-   "relevancia": 2,
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.12.02.26369364",
-   "porque": "tema Resistência antimicrobiana; conversa com tempo de isolamento de portadores de CPE"
-  },
-  {
-   "id": "a5",
-   "dia": true,
-   "semana": true,
-   "tema": "Arboviroses",
-   "fonte": "medRxiv",
-   "tipo": "Coorte longitudinal",
-   "titulo": "Manejo integrado de fluidos na dengue pediátrica e menos choque e sobrecarga hídrica: 20 anos na Nicarágua",
-   "resumo": "Crianças hospitalizadas com dengue confirmada, 2004 a 2025. Choque incidente caiu de 8,1% para 1,1% (HR ajustado 0,06) e sobrecarga hídrica de 26,7% para 2,1%, com o ajuste diário de fluidos explicando parte do efeito.",
-   "relevancia": 2,
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.12.01.26369316",
-   "porque": "tema Arboviroses; manejo de fluidos aplicável ao pronto-atendimento"
-  },
-  {
    "id": "a6",
-   "dia": true,
-   "semana": false,
+   "dia": false,
+   "semana": true,
    "tema": "Resistência antimicrobiana",
    "fonte": "Clin Infect Dis",
    "tipo": "Ponto de vista",
@@ -106,79 +189,9 @@
    "porque": "tema Resistência antimicrobiana; discussão direta sobre esquema de tratamento"
   },
   {
-   "id": "a7",
-   "dia": true,
-   "semana": true,
-   "tema": "Micoses",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Análise secundária de ensaio randomizado (IVAP)",
-   "titulo": "Antígeno Mp1p como marcador de resposta no tratamento da talaromicose",
-   "resumo": "411 adultos com HIV avançado e talaromicose (1.532 amostras seriadas, Vietnã). Anfotericina B derrubou o Mp1p e a carga fúngica mais rápido que itraconazol nas primeiras 2 semanas; em 24 semanas não houve diferença. Mp1p pode servir como marcador precoce de resposta. Publicado em 30/11.",
-   "relevancia": 2,
-   "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag768",
-   "porque": "tema Micoses; reforça indução com anfotericina na micose endêmica do HIV avançado"
-  },
-  {
-   "id": "a8",
-   "dia": true,
-   "semana": false,
-   "tema": "HIV e IST",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Carta",
-   "titulo": "Classificando falha virológica e nova resistência com cabotegravir mais rilpivirina de ação prolongada",
-   "resumo": "Carta (com réplica dos autores) sobre como definir falha virológica no esquema injetável, ponto que muda o seguimento de quem usa CAB+RPV.",
-   "relevancia": 1,
-   "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag761",
-   "porque": "tema HIV e IST"
-  },
-  {
-   "id": "a9",
-   "dia": true,
-   "semana": false,
-   "tema": "HIV e IST",
-   "fonte": "medRxiv",
-   "tipo": "Estudo ecológico (GBD e registros de óbito)",
-   "titulo": "HIV na Guiana Francesa, no Escudo das Guianas e na Amazônia: prevalência alta, mortalidade em queda",
-   "resumo": "A mortalidade padronizada por aids na Guiana Francesa caiu de 22,7 para 4,0 por 100 mil entre 2001-2005 e 2019-2023 (queda de cerca de 9,7% ao ano), mas segue cerca de 19 vezes a da França continental. O estudo compara com regiões amazônicas vizinhas. Postado em 29/11.",
-   "relevancia": 2,
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.11.26.26369050",
-   "porque": "tema HIV e IST; região de fronteira com o Brasil"
-  },
-  {
-   "id": "a10",
-   "dia": true,
-   "semana": false,
-   "tema": "HIV e IST",
-   "fonte": "medRxiv",
-   "tipo": "Caso-controle aninhado em coorte",
-   "titulo": "IL-18 e TGF-β2 associados a evento cardiovascular em pessoas com HIV em TARV",
-   "resumo": "837 pessoas com HIV suprimidas (135 com evento vascular). IL-18 alta associou-se a doença aterosclerótica (HR 1,89) e TGF-β2 baixo também (HR 0,74); cerca de dois terços do efeito da IL-18 passaram pela IL-6. Postado em 1/12.",
-   "relevancia": 1,
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.08.05.26359809",
-   "porque": "tema HIV e IST; risco cardiovascular no ambulatório de HIV"
-  },
-  {
-   "id": "a11",
-   "dia": true,
-   "semana": false,
-   "tema": "Tuberculose",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Comunicação breve (coorte)",
-   "titulo": "Coinfecção por helmintos de solo em pessoas com tuberculose no sul da Índia",
-   "resumo": "367 participantes com PCR multiplex nas fezes: helmintos em 43% dos adultos com TB pulmonar e 34% dos contatos domiciliares. Insegurança alimentar previu a coinfecção; os autores pedem ensaio de vermifugação. Publicado em 1/12.",
-   "relevancia": 1,
-   "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag685",
-   "porque": "tema Tuberculose"
-  },
-  {
    "id": "a12",
-   "dia": true,
-   "semana": false,
+   "dia": false,
+   "semana": true,
    "tema": "Micoses",
    "fonte": "Infect Control Hosp Epidemiol",
    "tipo": "Estudo de base hospitalar",
@@ -188,55 +201,28 @@
    "preprint": false,
    "url": "https://doi.org/10.1017/ice.2026.10618",
    "porque": "tema Micoses; C. auris na pediatria ainda rara"
-  },
-  {
-   "id": "a13",
-   "dia": true,
-   "semana": false,
-   "tema": "Arboviroses",
-   "fonte": "medRxiv",
-   "tipo": "Estudo diagnóstico",
-   "titulo": "Sorologia confirmatória de febre amarela: microneutralização comparada ao PRNT",
-   "resumo": "Soros de infectados, doadores e pré e pós-vacina, com painel de reatividade cruzada. Microneutralização foi alternativa válida ao PRNT; gota de sangue seco promissora.",
-   "relevancia": 1,
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.12.02.26369391",
-   "porque": "tema Arboviroses; febre amarela é endêmica no Brasil"
-  },
-  {
-   "id": "a14",
-   "dia": true,
-   "semana": false,
-   "tema": "Imunossuprimidos",
-   "fonte": "medRxiv",
-   "tipo": "Coorte retrospectiva",
-   "titulo": "Hospitalizações e mortalidade por Listeria monocytogenes na Espanha, 2016 a 2024",
-   "resumo": "Base nacional com 3.893 internações; mortalidade hospitalar de cerca de 18%, com pico de admissões em 2019 e retomada após 2020.",
-   "relevancia": 1,
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.11.28.26369178",
-   "porque": "tema Imunossuprimidos (grupo de maior risco para listeriose)"
-  },
-  {
-   "id": "a15",
-   "dia": true,
-   "semana": false,
-   "tema": "Outros",
-   "fonte": "medRxiv",
-   "tipo": "Série de casos retrospectiva",
-   "titulo": "Hanseníase histoide: evolução clínica e laboratorial em centro de referência da Amazônia brasileira (1990 a 2010)",
-   "resumo": "32 pacientes em Manaus. Reações hansênicas em 53,1%; poliquimioterapia multibacilar resolveu quase todos, com resistência confirmada em um caso.",
-   "relevancia": 1,
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.12.01.26369425",
-   "porque": "item de exploração: tema fora dos seus preferidos, dado brasileiro"
   }
  ],
  "resumoSemanal": {
-  "periodo": "Semana de 27 de novembro a 4 de dezembro",
-  "texto": "Os cinco destaques da semana: carga global da dengue com o Brasil no topo, a volta da Pseudomonas no pé diabético com menos fluoroquinolona, triagem de contatos de VRE guiada por antibiótico, manejo de fluidos na dengue pediátrica e o Mp1p como marcador de resposta na talaromicose."
+  "periodo": "Semana de 30 de novembro a 4 de dezembro",
+  "texto": "Os cinco itens que você marcou como úteis na semana: triagem de contatos de VRE guiada por antibiótico, carga global da dengue com o Brasil no topo, a volta da Pseudomonas no pé diabético com menos fluoroquinolona, a crítica ao cefiderocol em monoterapia para Stenotrophomonas e Candida auris em internações pediátricas. Pelos seus votos, IRAS e Resistência antimicrobiana sobem de peso; preprints de microbioma descem. Nenhuma sugestão ou pulso novo na planilha."
  },
  "diretrizes": [
+  {
+   "id": "d1207-1",
+   "orgao": "OPAS/OMS",
+   "status": "Atualizada",
+   "classe": "amb",
+   "data": "4 dez",
+   "titulo": "Atualização epidemiológica: febres hemorrágicas por arenavírus nas Américas",
+   "mudancas": [
+    "2026: Bolívia com 13 casos e 6 óbitos por vírus Chapare (La Paz), Argentina com 22 casos de Junín e uma morte; Venezuela sem casos de Guanarito até a SE 44. Nenhum caso no Brasil (vírus Sabiá) citado",
+    "Transmissão pessoa a pessoa documentada para Chapare e Machupo, sobretudo em serviços de saúde",
+    "Na suspeita: quarto privativo, de preferência com pressão negativa, N95, proteção ocular, avental impermeável; reduzir procedimentos geradores de aerossol, RT-PCR nos primeiros 3 a 5 dias com amostra tratada como infectante, contatos monitorados por 21 dias"
+   ],
+   "impacto": "CCIH e pronto-socorro: febre hemorrágica em quem vem de área rural da Bolívia ou Argentina; plasma imune só tem evidência para Junín",
+   "url": "https://www.paho.org/en/documents/epidemiological-update-arenavirus-hemorrhagic-fevers-americas-region-4-december-2026"
+  },
   {
    "id": "d1",
    "orgao": "OPAS/OMS",
@@ -391,9 +377,9 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP, última semana epidemiológica fechada (SE 47, 22 a 28 nov). Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "lead": "Município e estado de SP, última semana epidemiológica fechada com dados publicados (SE 47, 22 a 28 nov). Os dados da SE 48 do InfoDengue e o próximo InfoGripe (quinta, 10/12) ainda não saíram. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
   "titulo": "Dengue em nível verde, depois de cinco semanas em laranja (SE 39 a 43); COVID-19 em alta",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 28 a 47 (20 semanas). SE 39 a 43 ficaram em nível laranja do InfoDengue; voltou a verde na SE 44. SE 46 e 47 são estimativa (nowcast) e devem subir com o atraso de notificação. Fonte: InfoDengue (Fiocruz/FGV), consulta em 4/12.",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 28 a 47 (20 semanas). SE 39 a 43 ficaram em nível laranja do InfoDengue; voltou a verde na SE 44. SE 46 e 47 são estimativa (nowcast) e devem subir com o atraso de notificação. Fonte: InfoDengue (Fiocruz/FGV), consulta em 7/12, sem a SE 48 publicada.",
   "serie": {
    "inicioSE": 28,
    "limiar": null,
@@ -481,13 +467,13 @@
  },
  "surtos": [
   {
-   "id": "s1",
+   "id": "s1207-1",
    "risco": "Alto",
    "classe": "red",
-   "titulo": "Mpox clado Ib já transmite no Brasil: 43 casos, concentrados no Rio de Janeiro",
-   "fontes": "OPAS",
-   "motivo": "Já está no país, com alta de casos desde a SE 39 e conexão direta Rio–SP. Mais de 380 casos de clado Ib em 11 países das Américas; transmissão sustentada nos EUA.",
-   "url": "https://www.paho.org/sites/default/files/2026/11/24-nov-2026-epi-alert-mpox.pdf"
+   "titulo": "Mpox: Brasil soma 2.050 casos em 2026 e o clado Ib predomina no Rio",
+   "fontes": "Ministério da Saúde, UFRJ",
+   "motivo": "Painel do MS de 3/12: 2.050 confirmados, segundo pior ano. No Rio, 644 casos no ano, 281 só em novembro; cerca de 77% das amostras sequenciadas são clado Ib e a hospitalização subiu para 13,7%. Conexão direta com SP: pedir PCR genérico em lesão suspeita.",
+   "url": "https://conexao.ufrj.br/2026/12/ufrj-identifica-predominio-do-clado-i-do-virus-da-mpox-em-meio-ao-aumento-de-casos-no-rio/"
   },
   {
    "id": "s2",
@@ -497,6 +483,15 @@
    "fontes": "OPAS",
    "motivo": "KPC + NDM já estabelecida na região e cepa com KPC, NDM, OXA-181 e mcr-8 no Equador. Transferências entre hospitais e pacientes vindos de países vizinhos trazem o risco para dentro da UTI.",
    "url": "https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf"
+  },
+  {
+   "id": "s1207-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Arboviroses: OMS vê risco global moderado e alerta para o El Niño",
+   "fontes": "OMS",
+   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. Chuva e calor do El Niño podem aumentar o Aedes no verão. SP está em nível verde agora, mas a temporada começa.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
   },
   {
    "id": "s3",
@@ -517,13 +512,22 @@
    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4052026-cgvdi-cgici-dpni-svsa-ms.pdf/view"
   },
   {
-   "id": "s5",
+   "id": "s1207-3",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC: 12.366 casos confirmados e 6.082 óbitos",
-   "fontes": "INSP-RDC, OMS",
-   "motivo": "Segue como emergência internacional, em oito províncias. Sem voo direto para SP; atenção a febre em quem volta de missão humanitária na região.",
-   "url": "https://insp.cd/sitrep-n199-mve-bdbv-29-11-2026/"
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: 12.550 casos e 6.209 óbitos, com casos importados no Quênia e na Nigéria",
+   "fontes": "OMS",
+   "motivo": "937 casos novos em duas semanas e letalidade perto de 50%. Fora da RDC não há transmissão comunitária. Sem voo direto para SP; perguntar viagem em febre de quem volta da África Central.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+  },
+  {
+   "id": "s1207-4",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Febre hemorrágica por vírus Chapare na Bolívia: 13 casos e 6 óbitos em 2026",
+   "fontes": "OPAS",
+   "motivo": "País vizinho, mas os casos estão em La Paz e sem transmissão a profissionais de saúde neste surto. Lembrar em febre hemorrágica com exposição rural a roedores.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026124pheepiupdatearenavirushemorrhagicfeversfinalen.pdf"
   },
   {
    "id": "s6",
