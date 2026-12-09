@@ -1,0 +1,540 @@
+{
+ "data": "2026-12-09",
+ "dataExtenso": "Quarta, 9 de dezembro de 2026",
+ "se": 49,
+ "destaques": [
+  {
+   "nivel": "a",
+   "titulo": "Candida auris resistente a equinocandina sem uso prévio do antifúngico,",
+   "texto": "em 43% de 92 pacientes nos EUA, com isolados quase idênticos na mesma região (EID). Sugere transmissão, não só pressão seletiva: reforçar precaução de contato e triagem."
+  },
+  {
+   "nivel": "a",
+   "titulo": "Sarampo nos EUA: mais duas crianças mortas e 904 casos novos em nove dias,",
+   "texto": "6.943 no ano. Com a gripe em alta em 30 estados americanos, pensar nos dois em febre após viagem de fim de ano."
+  },
+  {
+   "nivel": "i",
+   "titulo": "Ebola Bundibugyo na RDC tem a pior semana de óbitos desde setembro,",
+   "texto": "280 mortes até 3/12; 12.668 casos e 6.289 óbitos no total. Sem casos ativos fora da RDC."
+  }
+ ],
+ "artigos": [
+  {
+   "id": "a1209-1",
+   "dia": true,
+   "semana": false,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Emerg Infect Dis",
+   "tipo": "Série de casos com sequenciamento genômico",
+   "titulo": "Candida auris resistente a equinocandina aparece em quem nunca usou equinocandina",
+   "resumo": "92 pacientes em serviços de saúde de 15 estados americanos, com isolados resistentes a equinocandina ou pan-resistentes coletados pela rede de laboratórios do CDC (ago/2023 a dez/2024). 40 (43%) não tinham uso prévio documentado de equinocandina. O sequenciamento achou a mesma mutação em isolados de 28 pacientes, e seis pacientes da mesma região metropolitana tinham isolados muito próximos, o que aponta para transmissão entre pessoas.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1369_article",
+   "porque": "tema Resistência antimicrobiana (o seu mais votado) e Micoses; muda a leitura de resistência como só efeito de uso prévio e pesa na CCIH"
+  },
+  {
+   "id": "a1209-2",
+   "dia": true,
+   "semana": false,
+   "tema": "Micoses",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte multicêntrica (prospectiva e retrospectiva)",
+   "titulo": "NATURE-US: como e quando falha o tratamento da candidíase invasiva",
+   "resumo": "1.627 casos com cultura positiva em cinco centros americanos (estudo MSG-16). Cerca de 7% tiveram falha terapêutica, todas por infecção refratária. Sucesso global no fim do tratamento em cerca de 54% e mortalidade em 30 dias de cerca de 30%; a maioria na UTI e com micafungina. A falha não foi explicada principalmente por resistência ao antifúngico. Publicado em 5/12, com editorial em 7/12.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag769",
+   "porque": "tema Micoses, que você marcou como útil; dá números de referência para discutir falha terapêutica e controle de foco"
+  },
+  {
+   "id": "a1209-3",
+   "dia": true,
+   "semana": false,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "medRxiv",
+   "tipo": "Estudo laboratorial retrospectivo",
+   "titulo": "Klebsiella resistente a carbapenêmico em 17% num hospital de referência do leste da RDC",
+   "resumo": "1.801 isolados em 2024 no hospital de Bukavu: 306 (17%) eram Klebsiella, 80% K. pneumoniae. Resistência a carbapenêmico de 17,4% em Klebsiella contra 4,5% em E. coli; multirresistência em 85,4%. Em outro preprint do mesmo hospital, 85% das Enterobacterales de PS e UTI tinham fenótipo de ESBL. Postado em 8/12.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.12.08.26369663",
+   "porque": "tema Resistência antimicrobiana; mostra a carbapenemase avançando onde o surto de Ebola sobrecarrega os hospitais"
+  },
+  {
+   "id": "a1209-4",
+   "dia": true,
+   "semana": false,
+   "tema": "Outros",
+   "fonte": "medRxiv",
+   "tipo": "Modelagem farmacocinética",
+   "titulo": "Miltefosina: contracepção por 3 a 5 meses após o tratamento pode bastar, conforme o esquema",
+   "resumo": "Modelo de margem de exposição com dados de populações da Índia, da África Oriental e do Brasil. Mínimo estimado de 3 meses de contracepção após o esquema de 14 dias, 4 meses após os de 21 e 28 dias e 5 meses após o de 42 dias, menos que os 5 meses fixos da bula. Versão revisada de 8/12.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.08.31.26360682",
+   "porque": "exploração (leishmaniose); inclui dados brasileiros e afeta a orientação de mulheres em idade fértil tratadas com miltefosina"
+  },
+  {
+   "id": "a1209-5",
+   "dia": true,
+   "semana": false,
+   "tema": "Outros",
+   "fonte": "medRxiv",
+   "tipo": "Coorte retrospectiva com adjudicação",
+   "titulo": "Sepse: por que pacientes passam a cuidados de conforto",
+   "resumo": "239 adultos com sepse adjudicada: 42 (17,6%) passaram a medidas só de conforto, e 35 das 38 mortes hospitalares seguiram esse caminho. Falência orgânica progressiva (19%), choque séptico refratário (19%) e insuficiência respiratória irreversível (12%) explicaram metade das transições; fragilidade avançada foi o motivo principal em só 5%. Versão revisada de 8/12.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.10.07.26364978",
+   "porque": "exploração (sepse); importa para ler mortalidade de sepse em estudos e indicadores hospitalares"
+  },
+  {
+   "id": "a1209-6",
+   "dia": true,
+   "semana": false,
+   "tema": "Outros",
+   "fonte": "medRxiv",
+   "tipo": "Estudo comparativo de acurácia diagnóstica",
+   "titulo": "Seis modelos de linguagem acertam o diagnóstico de infectologia em 56% a 72% como primeira hipótese",
+   "resumo": "50 casos reais de internação em infectologia na Índia. O diagnóstico correto apareceu entre as cinco hipóteses em 70% a 86% das vezes, e em primeiro lugar em 56% a 72%. Nenhuma diferença entre os modelos resistiu à correção para comparações múltiplas. Postado em 8/12.",
+   "relevancia": 1,
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.12.05.26369745",
+   "porque": "exploração (inteligência artificial); amostra pequena, mas dá uma medida realista do uso de IA no diagnóstico diferencial"
+  },
+  {
+   "id": "a3",
+   "dia": false,
+   "semana": true,
+   "tema": "IRAS",
+   "fonte": "Infect Control Hosp Epidemiol",
+   "tipo": "Estudo teste-negativo",
+   "titulo": "Triagem de colegas de quarto de pacientes com VRE guiada pelo uso de antibiótico",
+   "resumo": "Entre contatos de quarto, exposição recente a antibiótico de alto risco (OR ajustado 3,55) e transmissão de VRE na unidade (OR 1,68) previram a aquisição. Os dois fatores juntos estavam presentes em 86,7% dos contatos positivos. Publicado em 30/11.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1017/ice.2026.10608",
+   "porque": "tema IRAS; pode enxugar a triagem de contatos na CCIH"
+  },
+  {
+   "id": "a1",
+   "dia": false,
+   "semana": true,
+   "tema": "Arboviroses",
+   "fonte": "Lancet Infect Dis",
+   "tipo": "Estudo de carga de doença (GBD)",
+   "titulo": "Carga global da dengue de 1990 a 2023: análise do Global Burden of Disease",
+   "resumo": "37,5 milhões de infecções sintomáticas e 52.700 mortes em 2023, alta de quase 13 vezes desde 1990. América Latina e Caribe somam 71,6% dos casos; Brasil tem o maior número de infecções (cerca de 17 milhões). Publicado em 1/12.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00528-1/abstract",
+   "porque": "tema Arboviroses; dado de carga com o Brasil no centro"
+  },
+  {
+   "id": "a2",
+   "dia": false,
+   "semana": true,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte retrospectiva nacional (25 anos)",
+   "titulo": "Menos fluoroquinolona, mais Pseudomonas: o pé diabético infectado em veteranos dos EUA",
+   "resumo": "75.007 pacientes (127.201 episódios) em 129 hospitais do VA, 2000 a 2025. O uso de fluoroquinolona caiu de 22,6% para 5,5% dos episódios, trocada por drogas sem ação antipseudomonas, e a positividade de P. aeruginosa em biópsia óssea voltou a subir desde 2014, com cepas sensíveis. Sinal exploratório de maior mortalidade em 1 ano (OR 1,48). Publicado em 30/11.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag763",
+   "porque": "tema Resistência antimicrobiana; mexe na escolha empírica do pé diabético"
+  },
+  {
+   "id": "a6",
+   "dia": false,
+   "semana": true,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Ponto de vista",
+   "titulo": "Stenotrophomonas maltophilia: autores contestam a orientação da IDSA de cefiderocol em monoterapia",
+   "resumo": "A atualização de 2026 da IDSA trocou a terapia combinada por cefiderocol de primeira linha, com base em modelo animal e sensibilidade in vitro. Os autores lembram que o único ensaio controlado de combinação não mostrou benefício e que os grandes ensaios de cefiderocol tiveram sinal de mortalidade, com subgrupos de S. maltophilia pequenos demais. Publicado em 30/11, com editorial.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag765",
+   "porque": "tema Resistência antimicrobiana; discussão direta sobre esquema de tratamento"
+  },
+  {
+   "id": "a12",
+   "dia": false,
+   "semana": true,
+   "tema": "Micoses",
+   "fonte": "Infect Control Hosp Epidemiol",
+   "tipo": "Estudo de base hospitalar",
+   "titulo": "Candida (Candidozyma) auris em internações neonatais e pediátricas nos EUA, 2009 a 2024",
+   "resumo": "Em cerca de 3 milhões de internações, só 2 identificações, ambas pediátricas em 2024 e em sítio não estéril; nenhuma neonatal. Serve de linha de base, com possível subnotificação. Publicado em 27/11.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1017/ice.2026.10618",
+   "porque": "tema Micoses; C. auris na pediatria ainda rara"
+  }
+ ],
+ "resumoSemanal": {
+  "periodo": "Semana de 30 de novembro a 4 de dezembro",
+  "texto": "Os cinco itens que você marcou como úteis na semana: triagem de contatos de VRE guiada por antibiótico, carga global da dengue com o Brasil no topo, a volta da Pseudomonas no pé diabético com menos fluoroquinolona, a crítica ao cefiderocol em monoterapia para Stenotrophomonas e Candida auris em internações pediátricas. Pelos seus votos, IRAS e Resistência antimicrobiana sobem de peso; preprints de microbioma descem. Nenhuma sugestão ou pulso novo na planilha."
+ },
+ "diretrizes": [
+  {
+   "id": "d1208-1",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "7 dez",
+   "titulo": "Diretriz IDSA 2026: antivirais para COVID-19 leve a moderada em lactentes, crianças e adolescentes",
+   "mudancas": [
+    "Alto risco de progressão: recomenda nirmatrelvir/ritonavir (12 a 17 anos) ou remdesivir (qualquer idade) em vez de nenhum antiviral (forte, certeza moderada)",
+    "Vários fatores de risco intermediário: sugere antiviral; lactente com qualquer fator de risco: sugere remdesivir (condicional, certeza baixa)",
+    "Sem fator de risco, ou só um em crianças e adolescentes: sugere não usar antiviral (condicional)"
+   ],
+   "impacto": "Pronto-socorro e internação pediátrica com a COVID-19 em alta em SP",
+   "url": "https://doi.org/10.1093/cid/ciag616"
+  },
+  {
+   "id": "d1208-2",
+   "orgao": "CDC",
+   "status": "Atualizada",
+   "classe": "amb",
+   "data": "4 dez",
+   "titulo": "Alerta HAN 00534: sarampo nos EUA antes das viagens de fim de ano",
+   "mudancas": [
+    "6.943 casos em 2026 em 47 jurisdições, maior número em cerca de 35 anos; EUA perderam o status de eliminação (OPAS, novembro)",
+    "Suspeita: isolamento em quarto com pressão negativa ou porta fechada, respirador para a equipe, RT-PCR de swab NP ou OP e notificação imediata",
+    "Pós-exposição: vacina tríplice viral em até 72 h ou imunoglobulina em até 6 dias; vacinar viajantes pelo menos 2 semanas antes"
+   ],
+   "impacto": "Pronto-socorro e CCIH: febre com exantema em quem volta dos EUA",
+   "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+  },
+  {
+   "id": "d1207-1",
+   "orgao": "OPAS/OMS",
+   "status": "Atualizada",
+   "classe": "amb",
+   "data": "4 dez",
+   "titulo": "Atualização epidemiológica: febres hemorrágicas por arenavírus nas Américas",
+   "mudancas": [
+    "2026: Bolívia com 13 casos e 6 óbitos por vírus Chapare (La Paz), Argentina com 22 casos de Junín e uma morte; Venezuela sem casos de Guanarito até a SE 44. Nenhum caso no Brasil (vírus Sabiá) citado",
+    "Transmissão pessoa a pessoa documentada para Chapare e Machupo, sobretudo em serviços de saúde",
+    "Na suspeita: quarto privativo, de preferência com pressão negativa, N95, proteção ocular, avental impermeável; reduzir procedimentos geradores de aerossol, RT-PCR nos primeiros 3 a 5 dias com amostra tratada como infectante, contatos monitorados por 21 dias"
+   ],
+   "impacto": "CCIH e pronto-socorro: febre hemorrágica em quem vem de área rural da Bolívia ou Argentina; plasma imune só tem evidência para Junín",
+   "url": "https://www.paho.org/en/documents/epidemiological-update-arenavirus-hemorrhagic-fevers-americas-region-4-december-2026"
+  },
+  {
+   "id": "d1",
+   "orgao": "OPAS/OMS",
+   "status": "Nova",
+   "classe": "red",
+   "data": "30 nov",
+   "titulo": "Alerta epidemiológico: Enterobacterales com múltiplas carbapenemases na América Latina e Caribe",
+   "mudancas": [
+    "KPC + NDM já estabelecida em K. pneumoniae na região; Equador achou cepa XDR com KPC-3, NDM-1, OXA-181 e mcr-8 (colonização)",
+    "Laboratório: testes fenotípicos podem perder enzimas; caracterizar por imunocromatografia multiplex ou PCR, liberar CIM e testar aztreonam-avibactam, cefiderocol, fosfomicina IV e tigeciclina",
+    "Metalo (NDM): aztreonam-avibactam ou cefiderocol; na falta, ceftazidima-avibactam + aztreonam. Polimixina como último recurso; não tratar colonização"
+   ],
+   "impacto": "CCIH, laboratório e UTI: precaução de contato até cultura, swab retal de contatos e aviso na transferência",
+   "url": "https://www.paho.org/en/documents/epidemiological-alert-emergence-multiple-carbapenemase-producing-enterobacterales-latin"
+  },
+  {
+   "id": "d2",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "30 nov",
+   "titulo": "Consenso IDSA 2026: tratamento antifúngico inicial da histoplasmose grave em adultos, crianças e gestantes",
+   "mudancas": [
+    "Documento de consenso publicado no Clin Infect Dis; doses e duração da indução estão no texto"
+   ],
+   "impacto": "Histoplasmose disseminada no HIV avançado e no imunossuprimido",
+   "url": "https://doi.org/10.1093/cid/ciag632"
+  },
+  {
+   "id": "d3",
+   "orgao": "OMS",
+   "status": "Atualizada",
+   "classe": "amb",
+   "data": "25 nov",
+   "titulo": "OMS recomenda zoliflodacina oral como opção para gonorreia",
+   "mudancas": [
+    "Zoliflodacina 3 g VO dose única: recomendação condicional para gonorreia genital e urinária não complicada; não cobre faringe, reto nem gestante",
+    "Ceftriaxona 1 g IM segue como primeira linha; gepotidacina não recomendada para uso geral",
+    "Vigilância EGASP: resistência a ceftriaxona em 4 de 10 países, até 16% dos isolados num país"
+   ],
+   "impacto": "Ambulatório de IST",
+   "url": "https://www.who.int/news/item/25-11-2026-who-recommends-new-oral-treatment-option-for-gonorrhoea-and-reports-new-data-on-antimicrobial-resistance"
+  },
+  {
+   "id": "d4",
+   "orgao": "OPAS/OMS",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "24 nov",
+   "titulo": "Alerta epidemiológico: mpox nas Américas, com clado Ib",
+   "mudancas": [
+    "Brasil: 1.325 casos confirmados em 2026 (SE 1 a 46), alta desde a SE 39 puxada pelo Rio de Janeiro; 43 casos de clado Ib",
+    "Fazer PCR genérico e sequenciar quando o PCR específico de clado I der negativo: o teste antigo não detecta o Ib",
+    "Oferecer teste de HIV a todo suspeito; 97% das mortes da região foram em pessoas com HIV"
+   ],
+   "impacto": "Pronto-atendimento, ambulatório de IST e laboratório",
+   "url": "https://www.paho.org/en/documents/epidemiological-alert-mpox-americas-region-24-november-2026"
+  },
+  {
+   "id": "d5",
+   "orgao": "OPAS/OMS",
+   "status": "Nova",
+   "classe": "ok",
+   "data": "24 nov",
+   "titulo": "Alerta epidemiológico: influenza aviária A(H5N1) nas Américas",
+   "mudancas": [
+    "Começa o período de maior risco, com a migração de aves do Hemisfério Norte para a América Latina",
+    "Casos humanos em trabalhadores de laticínios já passam o total de 2025; menos surtos em aves e mamíferos"
+   ],
+   "impacto": "Perguntar exposição a aves e animais em síndrome gripal grave",
+   "url": "https://www.paho.org/en/documents/epiemiological-alert-epidemiological-alert-avian-influenza-ah5n1-americas-region-24"
+  },
+  {
+   "id": "d6",
+   "orgao": "OMS",
+   "status": "Atualizada",
+   "classe": "ok",
+   "data": "25 nov",
+   "titulo": "Ebola (Bundibugyo) na RDC: recomendações temporárias atualizadas; segue como emergência internacional",
+   "mudancas": [
+    "Identificar e avaliar viajantes possivelmente expostos, sem restringir voos",
+    "Acelerar ensaios de vacinas e tratamentos; reforçar prevenção de transmissão em serviços de saúde"
+   ],
+   "impacto": "Triagem de febre em quem volta da RDC e países vizinhos",
+   "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
+  },
+  {
+   "id": "d7",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "2 dez",
+   "titulo": "NT nº 87/2026: áreas prioritárias para vigilância e vacinação de febre amarela, julho de 2026 a junho de 2027",
+   "mudancas": [
+    "Classificação feita pelo grupo de modelagem de febre amarela (GRUMFA); a lista de áreas está no PDF"
+   ],
+   "impacto": "Orientação de vacina para viajantes e vigilância de epizootias",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-87-2026.pdf/view"
+  },
+  {
+   "id": "d8",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "1 dez",
+   "titulo": "NT Conjunta nº 10/2026 DATHI/DPNI/SVSA: ampliação da vacina HPV quadrivalente",
+   "mudancas": [
+    "Pessoas vivendo com HIV/aids e usuários de PrEP acima de 45 anos passam a poder receber a vacina HPV no SUS",
+    "Esquema e data de início estão no PDF da nota"
+   ],
+   "impacto": "Ambulatório de HIV e PrEP",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "id": "d9",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "ok",
+   "data": "20 nov",
+   "titulo": "Diretriz IDSA 2026: prevenção de aspergilose invasiva em transplante de órgão sólido",
+   "mudancas": [
+    "Publicada em partes: pulmão e coração; fígado, rim e pâncreas"
+   ],
+   "impacto": "Profilaxia antifúngica no transplante",
+   "url": "https://doi.org/10.1093/cid/ciag430"
+  },
+  {
+   "id": "d10",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "17 nov",
+   "titulo": "NT Conjunta nº 405/2026: alerta de sarampo para viajantes aos eventos da visita do Papa ao Peru",
+   "mudancas": [
+    "Recomendações de prevenção, vigilância e resposta para quem viajou ao Peru entre 11 e 17 de novembro"
+   ],
+   "impacto": "Atenção a exantema febril com viagem recente ao Peru",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4052026-cgvdi-cgici-dpni-svsa-ms.pdf/view"
+  }
+ ],
+ "painel": {
+  "lead": "Município e estado de SP, última semana epidemiológica fechada com dados publicados (SE 47, 22 a 28 nov). Em 9/12 o InfoDengue ainda não publicou a SE 48 e o próximo InfoGripe sai na quinta, 10/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue em nível verde, depois de cinco semanas em laranja (SE 39 a 43); COVID-19 em alta",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 28 a 47 (20 semanas). SE 39 a 43 ficaram em nível laranja do InfoDengue; voltou a verde na SE 44. SE 46 e 47 são estimativa (nowcast) e devem subir com o atraso de notificação. Fonte: InfoDengue (Fiocruz/FGV), consulta em 9/12, sem a SE 48 publicada.",
+  "serie": {
+   "inicioSE": 28,
+   "limiar": null,
+   "valores": [
+    8.9,
+    9.2,
+    9.4,
+    9.8,
+    9.0,
+    10.4,
+    8.9,
+    8.5,
+    7.9,
+    8.1,
+    9.5,
+    10.8,
+    10.4,
+    11.6,
+    12.2,
+    10.6,
+    13.2,
+    9.6,
+    3.8,
+    3.6
+   ]
+  },
+  "cards": [
+   {
+    "nome": "Dengue",
+    "valor": "3,6",
+    "unidade": "/100 mil",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "SE 47 estimada (IC 86 a 1.794 casos); SE 44 teve 13,2 · InfoDengue"
+   },
+   {
+    "nome": "Chikungunya",
+    "valor": "0,1",
+    "unidade": "/100 mil",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "12 casos estimados na SE 47 · InfoDengue"
+   },
+   {
+    "nome": "SRAG por COVID-19",
+    "valor": "Em alta",
+    "unidade": "",
+    "nivel": "Atenção",
+    "classe": "amb",
+    "nota": "29,8% dos positivos e 50,4% dos óbitos com vírus em 4 semanas; alta em SP · InfoGripe SE 47"
+   },
+   {
+    "nome": "SRAG por influenza",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "5,7% (A) e 2,9% (B) dos positivos no país em 4 semanas · InfoGripe"
+   },
+   {
+    "nome": "SRAG por VSR",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "queda ou estabilidade; 6,2% dos positivos · InfoGripe"
+   },
+   {
+    "nome": "Rinovírus",
+    "valor": "38,9%",
+    "unidade": "dos positivos",
+    "nivel": "Predomina",
+    "classe": "ok",
+    "nota": "vírus mais frequente em SRAG nas últimas 4 semanas · InfoGripe"
+   },
+   {
+    "nome": "Sarampo",
+    "valor": "41",
+    "unidade": "casos no estado em 2026",
+    "nivel": "Surto encerrado",
+    "classe": "ok",
+    "nota": "encerrado em 24/11 após 12 semanas sem casos · SES-SP"
+   }
+  ]
+ },
+ "surtos": [
+  {
+   "id": "s1208-1",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Mpox: segunda morte no Brasil em 2026, mais de 2.200 casos, e Toronto declara surto por clado Ib",
+   "fontes": "Ministério da Saúde, SES-RJ, UFRJ, Toronto Public Health",
+   "motivo": "Segunda morte do ano confirmada pela SES-RJ em 4/12 (homem de 20 a 39 anos com imunossupressão). Mais de 2.200 casos no país; Rio e SP somaram 74% dos casos de novembro, e no Rio cerca de 77% das amostras sequenciadas são clado Ib. Toronto declarou surto em 7/12 (113 casos desde setembro, clado Ib quase só). Pedir PCR em lesão suspeita e oferecer a segunda dose da vacina.",
+   "url": "https://tvsimbrasil.com.br/rj/rio-de-janeiro/saude/noticia/2026/12/05/rj-confirma-segunda-morte-mpox-brasil-2200-casos"
+  },
+  {
+   "id": "s2",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Enterobacterales com duas ou três carbapenemases se espalham na América Latina",
+   "fontes": "OPAS",
+   "motivo": "KPC + NDM já estabelecida na região e cepa com KPC, NDM, OXA-181 e mcr-8 no Equador. Transferências entre hospitais e pacientes vindos de países vizinhos trazem o risco para dentro da UTI.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf"
+  },
+  {
+   "id": "s1207-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Arboviroses: OMS vê risco global moderado e alerta para o El Niño",
+   "fontes": "OMS",
+   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. Chuva e calor do El Niño podem aumentar o Aedes no verão. SP está em nível verde agora, mas a temporada começa.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+  },
+  {
+   "id": "s3",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "COVID-19: OMS monitora a variante PJ.2.1, em alta nos EUA e Canadá",
+   "fontes": "OMS, CDC, CIDRAP",
+   "motivo": "SRAG por COVID-19 já sobe em SP. A PJ.2.1 (linhagem JN.1) liga melhor ao receptor ACE2 mas não parece escapar mais da imunidade; OMS classifica o risco adicional como baixo.",
+   "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+  },
+  {
+   "id": "s1208-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Sarampo: mais duas crianças mortas nos EUA e 904 casos em nove dias; MS alerta quem foi ao Peru",
+   "fontes": "CDC, CIDRAP, Ministério da Saúde",
+   "motivo": "6.943 casos nos EUA em 2026, o maior número desde 1991, e mortes recentes em Nova York e Indiana (bebê com sarampo congênito). Pensilvânia soma 1.820 casos e Wisconsin 1.463. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
+   "url": "https://www.cidrap.umn.edu/measles/2-more-children-die-measles-us-confronts-staggering-900-new-cases"
+  },
+  {
+   "id": "s1209-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Gripe sazonal acelera nos EUA: 30 estados com atividade alta ou muito alta",
+   "fontes": "CDC (FluView), CIDRAP",
+   "motivo": "Positividade subiu de 11,8% para 16,9% numa semana e as internações de 3,5 para 5,5 por 100 mil. Pelo menos 6,4 milhões de casos e 10 mortes pediátricas na temporada. Viajantes voltando do hemisfério norte nas festas podem trazer influenza fora da nossa sazonalidade.",
+   "url": "https://www.cidrap.umn.edu/influenza-general/flu-season-ramping-just-time-holidays"
+  },
+  {
+   "id": "s1207-3",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: pior semana de óbitos desde setembro, com 12.668 casos e 6.289 óbitos",
+   "fontes": "CDC, CIDRAP",
+   "motivo": "280 óbitos confirmados na semana até 3/12 e letalidade perto de 48%; mais de 95% dos casos novos em Ituri, Haut-Uélé e Kivu do Norte. Ataques a comboios dificultam a resposta. Houve casos no Quênia (9), em Uganda (21) e na Nigéria (1), mas hoje não há casos ativos fora da RDC. Risco baixo para o Brasil; perguntar viagem em febre hemorrágica.",
+   "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-hit-highest-weekly-toll-months"
+  },
+  {
+   "id": "s1207-4",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Febre hemorrágica por vírus Chapare na Bolívia: 13 casos e 6 óbitos em 2026",
+   "fontes": "OPAS",
+   "motivo": "País vizinho, mas os casos estão em La Paz e sem transmissão a profissionais de saúde neste surto. Lembrar em febre hemorrágica com exposição rural a roedores.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026124pheepiupdatearenavirushemorrhagicfeversfinalen.pdf"
+  },
+  {
+   "id": "s6",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Influenza aviária H5N1: cinco casos humanos em Oregon e Washington, um óbito",
+   "fontes": "ECDC, OPAS",
+   "motivo": "Todos trabalhadores de laticínios, sem transmissão entre pessoas. A migração de aves para a América do Sul começa agora, segundo a OPAS.",
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-01"
+  }
+ ]
+}

@@ -1,108 +1,108 @@
 {
- "data": "2026-12-08",
- "dataExtenso": "Terça, 8 de dezembro de 2026",
+ "data": "2026-12-09",
+ "dataExtenso": "Quarta, 9 de dezembro de 2026",
  "se": 49,
  "destaques": [
   {
    "nivel": "a",
-   "titulo": "IDSA publica diretriz de antiviral para COVID-19 leve a moderada em crianças e adolescentes,",
-   "texto": "com 8 recomendações: nirmatrelvir/ritonavir (12 a 17 anos) ou remdesivir para alto risco; contra antiviral sem fator de risco. Vem com a COVID-19 em alta em SP."
+   "titulo": "Candida auris resistente a equinocandina sem uso prévio do antifúngico,",
+   "texto": "em 43% de 92 pacientes nos EUA, com isolados quase idênticos na mesma região (EID). Sugere transmissão, não só pressão seletiva: reforçar precaução de contato e triagem."
   },
   {
    "nivel": "a",
-   "titulo": "Mpox: segunda morte no Brasil em 2026 e mais de 2.200 casos,",
-   "texto": "Rio e SP somaram 74% dos casos de novembro. Toronto declarou surto por clado Ib ontem."
+   "titulo": "Sarampo nos EUA: mais duas crianças mortas e 904 casos novos em nove dias,",
+   "texto": "6.943 no ano. Com a gripe em alta em 30 estados americanos, pensar nos dois em febre após viagem de fim de ano."
   },
   {
    "nivel": "i",
-   "titulo": "Sarampo: alerta nacional do CDC com 6.943 casos nos EUA em 2026,",
-   "texto": "maior número desde 1991. Viagens de fim de ano: pensar em sarampo em febre com exantema após viagem."
+   "titulo": "Ebola Bundibugyo na RDC tem a pior semana de óbitos desde setembro,",
+   "texto": "280 mortes até 3/12; 12.668 casos e 6.289 óbitos no total. Sem casos ativos fora da RDC."
   }
  ],
  "artigos": [
   {
-   "id": "a1208-1",
+   "id": "a1209-1",
    "dia": true,
    "semana": false,
-   "tema": "Vacinas",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Estudo fase 3b aberto, multicêntrico",
-   "titulo": "Uma dose de reforço de 4CMenB na adolescência reativa a imunidade até 19 anos depois da vacinação no lactente",
-   "resumo": "312 jovens de 10 a 20 anos: 234 vacinados com 4CMenB quando bebês receberam um reforço; 78 nunca vacinados receberam duas doses. O reforço foi superior à primeira dose dos não vacinados contra as quatro cepas de meningococo B (razões de títulos de 1,35 a 15,6). Títulos protetores em 71% a 99% dos previamente vacinados, contra 42% a 87%. Sem sinal de segurança. Publicado em 6/12.",
-   "relevancia": 2,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Emerg Infect Dis",
+   "tipo": "Série de casos com sequenciamento genômico",
+   "titulo": "Candida auris resistente a equinocandina aparece em quem nunca usou equinocandina",
+   "resumo": "92 pacientes em serviços de saúde de 15 estados americanos, com isolados resistentes a equinocandina ou pan-resistentes coletados pela rede de laboratórios do CDC (ago/2023 a dez/2024). 40 (43%) não tinham uso prévio documentado de equinocandina. O sequenciamento achou a mesma mutação em isolados de 28 pacientes, e seis pacientes da mesma região metropolitana tinham isolados muito próximos, o que aponta para transmissão entre pessoas.",
+   "relevancia": 3,
    "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag756",
-   "porque": "tema Vacinas; orienta o reforço em adolescentes vacinados com 4CMenB na rede privada quando bebês"
+   "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1369_article",
+   "porque": "tema Resistência antimicrobiana (o seu mais votado) e Micoses; muda a leitura de resistência como só efeito de uso prévio e pesa na CCIH"
   },
   {
-   "id": "a1208-2",
+   "id": "a1209-2",
+   "dia": true,
+   "semana": false,
+   "tema": "Micoses",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte multicêntrica (prospectiva e retrospectiva)",
+   "titulo": "NATURE-US: como e quando falha o tratamento da candidíase invasiva",
+   "resumo": "1.627 casos com cultura positiva em cinco centros americanos (estudo MSG-16). Cerca de 7% tiveram falha terapêutica, todas por infecção refratária. Sucesso global no fim do tratamento em cerca de 54% e mortalidade em 30 dias de cerca de 30%; a maioria na UTI e com micafungina. A falha não foi explicada principalmente por resistência ao antifúngico. Publicado em 5/12, com editorial em 7/12.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag769",
+   "porque": "tema Micoses, que você marcou como útil; dá números de referência para discutir falha terapêutica e controle de foco"
+  },
+  {
+   "id": "a1209-3",
    "dia": true,
    "semana": false,
    "tema": "Resistência antimicrobiana",
    "fonte": "medRxiv",
-   "tipo": "Ensaio randomizado fatorial 2x2, cego para o avaliador",
-   "titulo": "Cotrimoxazol oral por 16 semanas seca mais ouvidos na otite média crônica supurativa; iodopovidona não ajuda",
-   "resumo": "280 crianças aborígenes no norte da Austrália, todas com limpeza e gotas de ciprofloxacino. Com cotrimoxazol, 42% ainda tinham secreção em 16 semanas contra 58% com placebo (diferença de -16 pontos, p=0,007). Lavagem com iodopovidona não mudou nada (49% contra 51%). Após o tratamento, fungos e S. aureus passaram a predominar; em 12 meses não houve diferença. Versão revisada postada em 7/12.",
+   "tipo": "Estudo laboratorial retrospectivo",
+   "titulo": "Klebsiella resistente a carbapenêmico em 17% num hospital de referência do leste da RDC",
+   "resumo": "1.801 isolados em 2024 no hospital de Bukavu: 306 (17%) eram Klebsiella, 80% K. pneumoniae. Resistência a carbapenêmico de 17,4% em Klebsiella contra 4,5% em E. coli; multirresistência em 85,4%. Em outro preprint do mesmo hospital, 85% das Enterobacterales de PS e UTI tinham fenótipo de ESBL. Postado em 8/12.",
    "relevancia": 1,
    "preprint": true,
-   "url": "https://doi.org/10.64898/2026.07.20.26358454",
-   "porque": "tema Resistência antimicrobiana (o seu mais votado); ensaio raro de antibiótico prolongado com troca da microbiota da secreção"
+   "url": "https://doi.org/10.64898/2026.12.08.26369663",
+   "porque": "tema Resistência antimicrobiana; mostra a carbapenemase avançando onde o surto de Ebola sobrecarrega os hospitais"
   },
   {
-   "id": "a1208-3",
+   "id": "a1209-4",
    "dia": true,
    "semana": false,
-   "tema": "Respiratórios",
+   "tema": "Outros",
    "fonte": "medRxiv",
-   "tipo": "Vigilância laboratorial multicêntrica",
-   "titulo": "Sazonalidade dos vírus respiratórios voltou, e o VSR ainda está migrando para o inverno",
-   "resumo": "319.754 testes moleculares em quatro hospitais do Exército dos EUA (Havaí, Washington, Texas e Carolina do Norte), 2022 a 2026. Os picos ficaram sincronizados entre climas diferentes (r de 0,61 a 0,94 para SARS-CoV-2, influenza A e VSR). SARS-CoV-2 teve pico todo julho ou agosto (24% a 28% de positividade); o VSR saiu de outubro em 2022 para dezembro a fevereiro em 2025-26, e em crianças de até 5 anos chega 1 a 2 meses antes. Coinfecção em 18,2% dos painéis dessa faixa etária. Postado em 7/12.",
+   "tipo": "Modelagem farmacocinética",
+   "titulo": "Miltefosina: contracepção por 3 a 5 meses após o tratamento pode bastar, conforme o esquema",
+   "resumo": "Modelo de margem de exposição com dados de populações da Índia, da África Oriental e do Brasil. Mínimo estimado de 3 meses de contracepção após o esquema de 14 dias, 4 meses após os de 21 e 28 dias e 5 meses após o de 42 dias, menos que os 5 meses fixos da bula. Versão revisada de 8/12.",
    "relevancia": 1,
    "preprint": true,
-   "url": "https://doi.org/10.64898/2026.12.04.26369700",
-   "porque": "tema Respiratórios; ajuda a planejar coorte e isolamento por sazonalidade"
+   "url": "https://doi.org/10.64898/2026.08.31.26360682",
+   "porque": "exploração (leishmaniose); inclui dados brasileiros e afeta a orientação de mulheres em idade fértil tratadas com miltefosina"
   },
   {
-   "id": "a1208-4",
+   "id": "a1209-5",
    "dia": true,
    "semana": false,
-   "tema": "Vacinas",
+   "tema": "Outros",
    "fonte": "medRxiv",
-   "tipo": "Revisão sistemática e metanálise",
-   "titulo": "Ervebo reconhece o vírus Bundibugyo, mas a proteção clínica é incerta",
-   "resumo": "Após Ervebo, a ligação de anticorpos à glicoproteína caiu em média 2,8 vezes do Ebola Zaire para o Bundibugyo (10 observações, 5 estudos) e a neutralização 4,7 vezes; heterogeneidade muito alta. Para Zabdeno/Mvabea a queda foi de 6,4 vezes, com poucos dados. Em animais, proteção não significativa em primatas e significativa em furões. Versão revisada de 30/11, no momento em que a RDC começa a testar uma vacina específica para Bundibugyo.",
+   "tipo": "Coorte retrospectiva com adjudicação",
+   "titulo": "Sepse: por que pacientes passam a cuidados de conforto",
+   "resumo": "239 adultos com sepse adjudicada: 42 (17,6%) passaram a medidas só de conforto, e 35 das 38 mortes hospitalares seguiram esse caminho. Falência orgânica progressiva (19%), choque séptico refratário (19%) e insuficiência respiratória irreversível (12%) explicaram metade das transições; fragilidade avançada foi o motivo principal em só 5%. Versão revisada de 8/12.",
    "relevancia": 1,
    "preprint": true,
-   "url": "https://doi.org/10.64898/2026.09.14.26362805",
-   "porque": "tema Vacinas (exploração); contexto do surto de Bundibugyo na RDC, que já passa de 6.000 óbitos"
+   "url": "https://doi.org/10.64898/2026.10.07.26364978",
+   "porque": "exploração (sepse); importa para ler mortalidade de sepse em estudos e indicadores hospitalares"
   },
   {
-   "id": "a1208-5",
+   "id": "a1209-6",
    "dia": true,
    "semana": false,
-   "tema": "Respiratórios",
+   "tema": "Outros",
    "fonte": "medRxiv",
-   "tipo": "Estudo de métodos diagnósticos (saúde pública)",
-   "titulo": "Coqueluche sem cultura: PCR, sequenciamento e triagem de resistência a macrolídeo direto da amostra",
-   "resumo": "356 swabs nasofaríngeos PCR positivos para Bordetella na epidemia de 2024-25 em Victoria, Austrália; a cultura isolou só 5 cepas. B. pertussis em 92,7% das amostras, alelo ptxP3 em 92,1% e resistência a macrolídeo em 4,3% (4 de 92). Metagenômica detectou o agente, mas com pouco genoma. Versão postada em 7/12.",
+   "tipo": "Estudo comparativo de acurácia diagnóstica",
+   "titulo": "Seis modelos de linguagem acertam o diagnóstico de infectologia em 56% a 72% como primeira hipótese",
+   "resumo": "50 casos reais de internação em infectologia na Índia. O diagnóstico correto apareceu entre as cinco hipóteses em 70% a 86% das vezes, e em primeiro lugar em 56% a 72%. Nenhuma diferença entre os modelos resistiu à correção para comparações múltiplas. Postado em 8/12.",
    "relevancia": 1,
    "preprint": true,
-   "url": "https://doi.org/10.64898/2026.10.11.26364704",
-   "porque": "tema Respiratórios; mostra como vigiar resistência a macrolídeo quando quase não há cultura"
-  },
-  {
-   "id": "a1208-6",
-   "dia": true,
-   "semana": false,
-   "tema": "Arboviroses",
-   "fonte": "medRxiv",
-   "tipo": "Desenvolvimento e validação de teste sorológico",
-   "titulo": "ELISA com NS1 e competidores separa melhor IgG de dengue, zika e Nilo Ocidental",
-   "resumo": "Ensaio com captura por receptor FcγRIIA e NS1 marcada, mais NS1 não marcada de outros flavivírus para reduzir reação cruzada. Validado em painéis da Europa, Ásia, África e Américas: detectou soroconversão após infecção por dengue, zika e Nilo Ocidental e após vacina de dengue, com mais especificidade sem perder sensibilidade. O resumo não traz números de acurácia. Postado em 7/12.",
-   "relevancia": 1,
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.11.17.26365888",
-   "porque": "tema Arboviroses; reação cruzada é o problema prático da sorologia de flavivírus no Brasil, agora também com vacinados"
+   "url": "https://doi.org/10.64898/2026.12.05.26369745",
+   "porque": "exploração (inteligência artificial); amostra pequena, mas dá uma medida realista do uso de IA no diagnóstico diferencial"
   },
   {
    "id": "a3",
@@ -366,9 +366,9 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP, última semana epidemiológica fechada com dados publicados (SE 47, 22 a 28 nov). Em 8/12 o InfoDengue ainda não publicou a SE 48 e o próximo InfoGripe sai na quinta, 10/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "lead": "Município e estado de SP, última semana epidemiológica fechada com dados publicados (SE 47, 22 a 28 nov). Em 9/12 o InfoDengue ainda não publicou a SE 48 e o próximo InfoGripe sai na quinta, 10/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
   "titulo": "Dengue em nível verde, depois de cinco semanas em laranja (SE 39 a 43); COVID-19 em alta",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 28 a 47 (20 semanas). SE 39 a 43 ficaram em nível laranja do InfoDengue; voltou a verde na SE 44. SE 46 e 47 são estimativa (nowcast) e devem subir com o atraso de notificação. Fonte: InfoDengue (Fiocruz/FGV), consulta em 8/12, sem a SE 48 publicada.",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 28 a 47 (20 semanas). SE 39 a 43 ficaram em nível laranja do InfoDengue; voltou a verde na SE 44. SE 46 e 47 são estimativa (nowcast) e devem subir com o atraso de notificação. Fonte: InfoDengue (Fiocruz/FGV), consulta em 9/12, sem a SE 48 publicada.",
   "serie": {
    "inicioSE": 28,
    "limiar": null,
@@ -495,19 +495,28 @@
    "id": "s1208-2",
    "risco": "Médio",
    "classe": "amb",
-   "titulo": "Sarampo: CDC emite alerta nacional com 6.943 casos nos EUA, e MS alerta quem foi ao Peru",
-   "fontes": "CDC, Ministério da Saúde",
-   "motivo": "Maior número de casos nos EUA desde 1991, com surto em 24 estados, perto das viagens de fim de ano. SP acabou de encerrar surto com 41 casos. Pensar em sarampo em febre com exantema e viagem recente; isolar e notificar na suspeita.",
-   "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+   "titulo": "Sarampo: mais duas crianças mortas nos EUA e 904 casos em nove dias; MS alerta quem foi ao Peru",
+   "fontes": "CDC, CIDRAP, Ministério da Saúde",
+   "motivo": "6.943 casos nos EUA em 2026, o maior número desde 1991, e mortes recentes em Nova York e Indiana (bebê com sarampo congênito). Pensilvânia soma 1.820 casos e Wisconsin 1.463. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
+   "url": "https://www.cidrap.umn.edu/measles/2-more-children-die-measles-us-confronts-staggering-900-new-cases"
+  },
+  {
+   "id": "s1209-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Gripe sazonal acelera nos EUA: 30 estados com atividade alta ou muito alta",
+   "fontes": "CDC (FluView), CIDRAP",
+   "motivo": "Positividade subiu de 11,8% para 16,9% numa semana e as internações de 3,5 para 5,5 por 100 mil. Pelo menos 6,4 milhões de casos e 10 mortes pediátricas na temporada. Viajantes voltando do hemisfério norte nas festas podem trazer influenza fora da nossa sazonalidade.",
+   "url": "https://www.cidrap.umn.edu/influenza-general/flu-season-ramping-just-time-holidays"
   },
   {
    "id": "s1207-3",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC: 12.550 casos e 6.209 óbitos, com casos importados no Quênia e na Nigéria",
-   "fontes": "OMS",
-   "motivo": "937 casos novos em duas semanas e letalidade perto de 50%. Fora da RDC não há transmissão comunitária. Sem voo direto para SP; perguntar viagem em febre de quem volta da África Central.",
-   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: pior semana de óbitos desde setembro, com 12.668 casos e 6.289 óbitos",
+   "fontes": "CDC, CIDRAP",
+   "motivo": "280 óbitos confirmados na semana até 3/12 e letalidade perto de 48%; mais de 95% dos casos novos em Ituri, Haut-Uélé e Kivu do Norte. Ataques a comboios dificultam a resposta. Houve casos no Quênia (9), em Uganda (21) e na Nigéria (1), mas hoje não há casos ativos fora da RDC. Risco baixo para o Brasil; perguntar viagem em febre hemorrágica.",
+   "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-hit-highest-weekly-toll-months"
   },
   {
    "id": "s1207-4",
