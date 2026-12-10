@@ -86,7 +86,7 @@ def main():
 {bloco('Painel SP', painel, 'painel')}
 {bloco('Surtos', sur, 'surtos')}
 <tr><td style="padding:22px 20px;font-size:13px;color:{MUT};border-top:1px solid {LINE}">
-Fontes: Nature, NEJM, Lancet, CID, JAMA, CMI, IDSA, CDC, ESCMID, SHEA, ASM, SBI, Ministério da Saúde, COVISA e ANVISA; dados do Painel SP: InfoDengue e InfoGripe. Confira sempre a fonte original.<br>
+Fontes: Nature, NEJM, Lancet, CID, JAMA, CMI, IDSA, CDC, ESCMID, SHEA, ASM, SBI, Ministério da Saúde, COVISA, ANVISA, Cochrane, UpToDate e PubMed; dados do Painel SP: InfoDengue e InfoGripe. Confira sempre a fonte original.<br>
 <a href="{e(abrir('preferencias'))}" style="color:{PRI}">Ajustar temas ou mandar sugestão</a> · <a href="{e(abrir('guia'))}" style="color:{PRI}">Guia de bolso CCIH</a></td></tr>
 </table></td></tr></table></body></html>'''
     open(sys.argv[3], 'w', encoding='utf-8').write(out)
