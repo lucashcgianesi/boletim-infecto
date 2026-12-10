@@ -1,108 +1,136 @@
 {
- "data": "2026-12-09",
- "dataExtenso": "Quarta, 9 de dezembro de 2026",
+ "data": "2026-12-10",
+ "dataExtenso": "Quinta, 10 de dezembro de 2026",
  "se": 49,
  "destaques": [
   {
    "nivel": "a",
-   "titulo": "Candida auris resistente a equinocandina sem uso prévio do antifúngico,",
-   "texto": "em 43% de 92 pacientes nos EUA, com isolados quase idênticos na mesma região (EID). Sugere transmissão, não só pressão seletiva: reforçar precaução de contato e triagem."
+   "titulo": "Dengue no município de SP volta ao nível laranja do InfoDengue,",
+   "texto": "16,6 casos por 100 mil na SE 48 e cerca de 1.500 a 1.800 notificações por semana desde o início de novembro. O InfoDengue revisou para cima as SE 44 a 47: o nível verde que mostramos ontem não vale mais."
   },
   {
    "nivel": "a",
-   "titulo": "Sarampo nos EUA: mais duas crianças mortas e 904 casos novos em nove dias,",
-   "texto": "6.943 no ano. Com a gripe em alta em 30 estados americanos, pensar nos dois em febre após viagem de fim de ano."
+   "titulo": "Vacina materna contra VSR evita cerca de 80% das internações do bebê,",
+   "texto": "com proteção maior até os 90 dias (83% a 85%) e que cai depois, em dois estudos da Dinamarca e da Irlanda do Norte. Reforça vacinar a gestante no prazo certo."
   },
   {
    "nivel": "i",
-   "titulo": "Ebola Bundibugyo na RDC tem a pior semana de óbitos desde setembro,",
-   "texto": "280 mortes até 3/12; 12.668 casos e 6.289 óbitos no total. Sem casos ativos fora da RDC."
+   "titulo": "Candida auris: inquérito de prevalência frequente com boa prevenção corta até 87% da colonização,",
+   "texto": "num modelo de hospital de longa permanência (ICHE). Triagem só na admissão ajuda pouco onde a transmissão é alta."
   }
  ],
  "artigos": [
   {
-   "id": "a1209-1",
+   "id": "a1210-1",
    "dia": true,
    "semana": false,
-   "tema": "Resistência antimicrobiana",
-   "fonte": "Emerg Infect Dis",
-   "tipo": "Série de casos com sequenciamento genômico",
-   "titulo": "Candida auris resistente a equinocandina aparece em quem nunca usou equinocandina",
-   "resumo": "92 pacientes em serviços de saúde de 15 estados americanos, com isolados resistentes a equinocandina ou pan-resistentes coletados pela rede de laboratórios do CDC (ago/2023 a dez/2024). 40 (43%) não tinham uso prévio documentado de equinocandina. O sequenciamento achou a mesma mutação em isolados de 28 pacientes, e seis pacientes da mesma região metropolitana tinham isolados muito próximos, o que aponta para transmissão entre pessoas.",
+   "tema": "IRAS",
+   "fonte": "Infect Control Hosp Epidemiol",
+   "tipo": "Modelo de simulação com análise de custo-efetividade",
+   "titulo": "Qual triagem de Candida auris reduz mais a colonização em hospital de longa permanência",
+   "resumo": "Modelo estocástico de um hospital de 48 leitos ao longo de dois anos, com cenários de transmissão baixa e alta. Todas as estratégias reduziram colonização, casos clínicos e infecção invasiva. Com transmissão alta, inquéritos de prevalência frequentes deram a maior queda (até 87% de redução relativa) e muitas vezes saíram mais baratos para o hospital. Triagem só na admissão teve efeito modesto. Medidas de prevenção mais eficazes ampliaram o ganho de qualquer triagem.",
    "relevancia": 3,
    "preprint": false,
-   "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1369_article",
-   "porque": "tema Resistência antimicrobiana (o seu mais votado) e Micoses; muda a leitura de resistência como só efeito de uso prévio e pesa na CCIH"
+   "url": "https://doi.org/10.1017/ice.2026.10609",
+   "porque": "temas IRAS e Micoses, com votos seus; conversa com o achado de ontem sobre transmissão de C. auris resistente e ajuda a CCIH a escolher a estratégia de vigilância"
   },
   {
-   "id": "a1209-2",
+   "id": "a1210-2",
    "dia": true,
    "semana": false,
-   "tema": "Micoses",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Coorte multicêntrica (prospectiva e retrospectiva)",
-   "titulo": "NATURE-US: como e quando falha o tratamento da candidíase invasiva",
-   "resumo": "1.627 casos com cultura positiva em cinco centros americanos (estudo MSG-16). Cerca de 7% tiveram falha terapêutica, todas por infecção refratária. Sucesso global no fim do tratamento em cerca de 54% e mortalidade em 30 dias de cerca de 30%; a maioria na UTI e com micafungina. A falha não foi explicada principalmente por resistência ao antifúngico. Publicado em 5/12, com editorial em 7/12.",
+   "tema": "Vacinas",
+   "fonte": "Eurosurveillance",
+   "tipo": "Estudo de base hospitalar (VSR positivo vs negativo)",
+   "titulo": "Vacina materna contra VSR: 82% de proteção contra internação no primeiro ano, mais alta até 90 dias",
+   "resumo": "2.452 bebês de até 1 ano internados na Irlanda do Norte (nascidos de set/2024 a fev/2026), 688 com VSR. Efetividade da vacina na gestante contra internação por VSR de 81,8% no primeiro ano: 84,5% até 90 dias, 54,7% de 91 a 182 dias e 14,3% de 183 a 365 dias.",
    "relevancia": 2,
    "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag769",
-   "porque": "tema Micoses, que você marcou como útil; dá números de referência para discutir falha terapêutica e controle de foco"
+   "url": "https://www.eurosurveillance.org/content/10.2807/1560-7917.ES.2026.31.48.2600355",
+   "porque": "tema Vacinas, pouco votado até agora (item de exploração); mostra até quando a proteção dura e quando pensar em nirsevimabe"
   },
   {
-   "id": "a1209-3",
+   "id": "a1210-3",
+   "dia": true,
+   "semana": false,
+   "tema": "Vacinas",
+   "fonte": "Vaccine",
+   "tipo": "Coorte nacional",
+   "titulo": "Dinamarca: 73% das gestantes vacinadas contra VSR e internação de bebês até 90 dias caiu 70%",
+   "resumo": "Nascidos vivos de nov/2025 a mar/2026 em todo o país; 72,7% de mães vacinadas. Internação por VSR em 0,4% dos filhos de vacinadas contra 1,5% dos filhos de não vacinadas. Efetividade de 77,9% no geral, 82,6% até 90 dias e 56,8% de 90 a 180 dias. A taxa de internação até 90 dias caiu 70,4% em relação a 2025.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://www.sciencedirect.com/science/article/pii/S0264410X26011783",
+   "porque": "confirma em escala nacional o resultado da Irlanda do Norte; dado útil para conversar com obstetrícia sobre cobertura"
+  },
+  {
+   "id": "a1210-4",
+   "dia": true,
+   "semana": false,
+   "tema": "Respiratórios",
+   "fonte": "JAMA Intern Med",
+   "tipo": "Estudo multicêntrico com painel molecular",
+   "titulo": "Em casas de repouso, vírus que não são COVID nem influenza internam mais do que o esperado",
+   "resumo": "1.506 residentes (mediana de 81 anos) com 1.875 episódios de suspeita de infecção respiratória em 40 casas de repouso de 8 estados americanos (fev/2024 a mai/2025). Vírus achado em 52%. Outros vírus que não SARS-CoV-2 ou influenza responderam por 21% dos episódios e 23% das internações; parainfluenza (24%) e metapneumovírus (19%) tiveram as maiores taxas de internação. Antibiótico em 13% dos episódios; mortalidade em 30 dias de 3%.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2857242",
+   "porque": "tema Respiratórios; apoia o painel viral em idoso institucionalizado e o uso mais criterioso de antibiótico"
+  },
+  {
+   "id": "a1210-5",
    "dia": true,
    "semana": false,
    "tema": "Resistência antimicrobiana",
    "fonte": "medRxiv",
-   "tipo": "Estudo laboratorial retrospectivo",
-   "titulo": "Klebsiella resistente a carbapenêmico em 17% num hospital de referência do leste da RDC",
-   "resumo": "1.801 isolados em 2024 no hospital de Bukavu: 306 (17%) eram Klebsiella, 80% K. pneumoniae. Resistência a carbapenêmico de 17,4% em Klebsiella contra 4,5% em E. coli; multirresistência em 85,4%. Em outro preprint do mesmo hospital, 85% das Enterobacterales de PS e UTI tinham fenótipo de ESBL. Postado em 8/12.",
+   "tipo": "Estudo de vigilância laboratorial",
+   "titulo": "Klebsiella resistente a carbapenêmicos em 17% dos isolados de hospital de referência no leste da RDC",
+   "resumo": "306 de 1.801 isolados (17%) do hospital de Bukavu em 2024 eram Klebsiella. 87,5% resistentes a cefalosporina de terceira geração, 85,4% multirresistentes e 17,4% resistentes a carbapenêmicos, cerca de 3,9 vezes a taxa de E. coli (4,5%).",
    "relevancia": 1,
    "preprint": true,
-   "url": "https://doi.org/10.64898/2026.12.08.26369663",
-   "porque": "tema Resistência antimicrobiana; mostra a carbapenemase avançando onde o surto de Ebola sobrecarrega os hospitais"
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369663v1",
+   "porque": "tema Resistência antimicrobiana (o seu mais votado); preprint e de outro continente, por isso relevância baixa"
   },
   {
-   "id": "a1209-4",
+   "id": "a1210-6",
    "dia": true,
    "semana": false,
    "tema": "Outros",
    "fonte": "medRxiv",
    "tipo": "Modelagem farmacocinética",
-   "titulo": "Miltefosina: contracepção por 3 a 5 meses após o tratamento pode bastar, conforme o esquema",
-   "resumo": "Modelo de margem de exposição com dados de populações da Índia, da África Oriental e do Brasil. Mínimo estimado de 3 meses de contracepção após o esquema de 14 dias, 4 meses após os de 21 e 28 dias e 5 meses após o de 42 dias, menos que os 5 meses fixos da bula. Versão revisada de 8/12.",
+   "titulo": "Leishmaniose: quanto tempo de contracepção é preciso depois da miltefosina",
+   "resumo": "Modelo de margem de exposição em populações da Índia, África Oriental e Brasil. Contracepção mínima de 3 meses após o esquema de 14 dias, 4 meses após 21 e 28 dias e 5 meses após 42 dias, prazos mais curtos que os da bula atual.",
    "relevancia": 1,
    "preprint": true,
-   "url": "https://doi.org/10.64898/2026.08.31.26360682",
-   "porque": "exploração (leishmaniose); inclui dados brasileiros e afeta a orientação de mulheres em idade fértil tratadas com miltefosina"
+   "url": "https://www.medrxiv.org/content/10.64898/2026.08.31.26360682v1",
+   "porque": "inclui dados do Brasil, onde a miltefosina é usada na leishmaniose tegumentar; preprint, ainda não muda a bula"
   },
   {
-   "id": "a1209-5",
+   "id": "a1210-7",
    "dia": true,
    "semana": false,
    "tema": "Outros",
    "fonte": "medRxiv",
-   "tipo": "Coorte retrospectiva com adjudicação",
-   "titulo": "Sepse: por que pacientes passam a cuidados de conforto",
-   "resumo": "239 adultos com sepse adjudicada: 42 (17,6%) passaram a medidas só de conforto, e 35 das 38 mortes hospitalares seguiram esse caminho. Falência orgânica progressiva (19%), choque séptico refratário (19%) e insuficiência respiratória irreversível (12%) explicaram metade das transições; fragilidade avançada foi o motivo principal em só 5%. Versão revisada de 8/12.",
+   "tipo": "Estudo comparativo de diagnóstico",
+   "titulo": "Seis modelos de linguagem acertam o diagnóstico entre as 5 hipóteses em 70% a 86% dos casos de infectologia",
+   "resumo": "50 casos reais de internação em infectologia de um hospital terciário na Índia. Acerto entre as cinco primeiras hipóteses de 70% a 86% e na primeira posição priorizada de 56% a 72%, sem diferença significativa entre os modelos após correção para múltiplas comparações.",
    "relevancia": 1,
    "preprint": true,
-   "url": "https://doi.org/10.64898/2026.10.07.26364978",
-   "porque": "exploração (sepse); importa para ler mortalidade de sepse em estudos e indicadores hospitalares"
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369745v1",
+   "porque": "item de exploração fora dos seus temas; amostra pequena e preprint"
   },
   {
-   "id": "a1209-6",
+   "id": "a1210-8",
    "dia": true,
    "semana": false,
-   "tema": "Outros",
-   "fonte": "medRxiv",
-   "tipo": "Estudo comparativo de acurácia diagnóstica",
-   "titulo": "Seis modelos de linguagem acertam o diagnóstico de infectologia em 56% a 72% como primeira hipótese",
-   "resumo": "50 casos reais de internação em infectologia na Índia. O diagnóstico correto apareceu entre as cinco hipóteses em 70% a 86% das vezes, e em primeiro lugar em 56% a 72%. Nenhuma diferença entre os modelos resistiu à correção para comparações múltiplas. Postado em 8/12.",
+   "tema": "IRAS",
+   "fonte": "Infect Control Hosp Epidemiol",
+   "tipo": "Métodos mistos (grupos focais e experimento de escolha discreta)",
+   "titulo": "Médicos preferem farmacêutico como parceiro de stewardship diagnóstico, desde que sem barreira",
+   "resumo": "108 médicos e outros prescritores de 11 hospitais. Auditoria prospectiva com retorno e pausa diagnóstica feitas pelo farmacêutico foram as preferidas. Em bacteremia, 84,3% escolheram auditoria com retorno em vez de autorização prévia; em infecção respiratória, 75% preferiram a pausa diagnóstica à restrição de resultado de exame.",
    "relevancia": 1,
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.12.05.26369745",
-   "porque": "exploração (inteligência artificial); amostra pequena, mas dá uma medida realista do uso de IA no diagnóstico diferencial"
+   "preprint": false,
+   "url": "https://doi.org/10.1017/ice.2026.10622",
+   "porque": "tema IRAS; ajuda a desenhar intervenções de stewardship com a farmácia clínica"
   },
   {
    "id": "a3",
@@ -366,14 +394,13 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP, última semana epidemiológica fechada com dados publicados (SE 47, 22 a 28 nov). Em 9/12 o InfoDengue ainda não publicou a SE 48 e o próximo InfoGripe sai na quinta, 10/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Dengue em nível verde, depois de cinco semanas em laranja (SE 39 a 43); COVID-19 em alta",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 28 a 47 (20 semanas). SE 39 a 43 ficaram em nível laranja do InfoDengue; voltou a verde na SE 44. SE 46 e 47 são estimativa (nowcast) e devem subir com o atraso de notificação. Fonte: InfoDengue (Fiocruz/FGV), consulta em 9/12, sem a SE 48 publicada.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 48 (29 nov a 5 dez), publicada pelo InfoDengue em 9/12. Vírus respiratórios ainda no InfoGripe da SE 47; o boletim novo sai hoje, quinta, 10/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue de volta ao nível laranja em SP, após revisão das últimas semanas; COVID-19 em alta",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 29 a 48 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 48. Na consulta de 9/12 o InfoDengue revisou para cima as SE 44 a 47 (a SE 47 passou de 3,6 para 16,7). A SE 48 é estimativa (nowcast, IC 958 a 6.167 casos) e pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 10/12.",
   "serie": {
-   "inicioSE": 28,
+   "inicioSE": 29,
    "limiar": null,
    "valores": [
-    8.9,
     9.2,
     9.4,
     9.8,
@@ -382,35 +409,36 @@
     8.9,
     8.5,
     7.9,
-    8.1,
-    9.5,
+    8.2,
+    9.6,
     10.8,
-    10.4,
+    10.5,
     11.6,
     12.2,
-    10.6,
-    13.2,
-    9.6,
-    3.8,
-    3.6
+    10.9,
+    15.1,
+    13.5,
+    16.6,
+    16.7,
+    16.6
    ]
   },
   "cards": [
    {
     "nome": "Dengue",
-    "valor": "3,6",
+    "valor": "16,6",
     "unidade": "/100 mil",
-    "nivel": "Verde",
-    "classe": "ok",
-    "nota": "SE 47 estimada (IC 86 a 1.794 casos); SE 44 teve 13,2 · InfoDengue"
+    "nivel": "Laranja",
+    "classe": "amb",
+    "nota": "SE 48 estimada, cerca de 2.000 casos (IC 958 a 6.167); 535 notificados até agora · InfoDengue"
    },
    {
     "nome": "Chikungunya",
-    "valor": "0,1",
+    "valor": "0,04",
     "unidade": "/100 mil",
-    "nivel": "Verde",
-    "classe": "ok",
-    "nota": "12 casos estimados na SE 47 · InfoDengue"
+    "nivel": "Amarelo",
+    "classe": "amb",
+    "nota": "5 casos estimados na SE 48; amarelo por clima favorável ao vetor, sem transmissão sustentada · InfoDengue"
    },
    {
     "nome": "SRAG por COVID-19",
@@ -461,7 +489,7 @@
    "classe": "red",
    "titulo": "Mpox: segunda morte no Brasil em 2026, mais de 2.200 casos, e Toronto declara surto por clado Ib",
    "fontes": "Ministério da Saúde, SES-RJ, UFRJ, Toronto Public Health",
-   "motivo": "Segunda morte do ano confirmada pela SES-RJ em 4/12 (homem de 20 a 39 anos com imunossupressão). Mais de 2.200 casos no país; Rio e SP somaram 74% dos casos de novembro, e no Rio cerca de 77% das amostras sequenciadas são clado Ib. Toronto declarou surto em 7/12 (113 casos desde setembro, clado Ib quase só). Pedir PCR em lesão suspeita e oferecer a segunda dose da vacina.",
+   "motivo": "Segunda morte do ano confirmada pela SES-RJ em 4/12 (homem de 20 a 39 anos com imunossupressão). Mais de 2.200 casos no país; Rio e SP somaram 74% dos casos de novembro, e no Rio cerca de 77% das amostras sequenciadas são clado Ib. Toronto declarou surto em 7/12 (113 casos desde setembro, clado Ib quase só). Pedir PCR em lesão suspeita e oferecer a segunda dose da vacina. Clado Ib já detectado também no Equador, Paraguai e Peru (OPAS, 24/11).",
    "url": "https://tvsimbrasil.com.br/rj/rio-de-janeiro/saude/noticia/2026/12/05/rj-confirma-segunda-morte-mpox-brasil-2200-casos"
   },
   {
@@ -479,7 +507,7 @@
    "classe": "amb",
    "titulo": "Arboviroses: OMS vê risco global moderado e alerta para o El Niño",
    "fontes": "OMS",
-   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. Chuva e calor do El Niño podem aumentar o Aedes no verão. SP está em nível verde agora, mas a temporada começa.",
+   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. Chuva e calor do El Niño podem aumentar o Aedes no verão. Em SP a dengue voltou ao nível laranja do InfoDengue na SE 48, antes do pico do verão.",
    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
   },
   {
@@ -513,10 +541,10 @@
    "id": "s1207-3",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC: pior semana de óbitos desde setembro, com 12.668 casos e 6.289 óbitos",
-   "fontes": "CDC, CIDRAP",
-   "motivo": "280 óbitos confirmados na semana até 3/12 e letalidade perto de 48%; mais de 95% dos casos novos em Ituri, Haut-Uélé e Kivu do Norte. Ataques a comboios dificultam a resposta. Houve casos no Quênia (9), em Uganda (21) e na Nigéria (1), mas hoje não há casos ativos fora da RDC. Risco baixo para o Brasil; perguntar viagem em febre hemorrágica.",
-   "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-hit-highest-weekly-toll-months"
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: mais de 12.700 casos e 6.330 óbitos; teste de vacinas ganha terceira candidata",
+   "fontes": "CIDRAP, CEPI, UKHSA",
+   "motivo": "Pior semana de óbitos desde setembro no início de dezembro. O estudo Tumaini (fase 2/3) agora testa Ervebo, ChAdOx1-BDBV-GP e a vacina de mRNA da Moderna (mRNA-1469). Uganda encerrou o surto e o Quênia está sem casos novos desde 19/10; não há casos ativos fora da RDC. Risco baixo para o Brasil; perguntar viagem em febre hemorrágica.",
+   "url": "https://www.cidrap.umn.edu/ebola/quick-takes-ebola-vaccine-trial-expands-more-salmonella-linked-oysters-2-h9n2-avian-flu-cases"
   },
   {
    "id": "s1207-4",
@@ -535,6 +563,15 @@
    "fontes": "ECDC, OPAS",
    "motivo": "Todos trabalhadores de laticínios, sem transmissão entre pessoas. A migração de aves para a América do Sul começa agora, segundo a OPAS.",
    "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-01"
+  },
+  {
+   "id": "s1210-1",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Influenza aviária H9N2: dois casos novos em crianças na China, 22 em seis meses",
+   "fontes": "CHP Hong Kong, CIDRAP",
+   "motivo": "Dois meninos de 1 ano, em Guangdong e Zhejiang, com início em novembro. Casos esporádicos e leves, quase sempre em crianças com contato com aves, sem transmissão entre pessoas. Sem ligação com a América do Sul.",
+   "url": "https://www.chp.gov.hk/files/pdf/2026_avian_influenza_report_vol22_wk49.pdf"
   }
  ]
 }
