@@ -1,212 +1,96 @@
 {
- "data": "2026-12-10",
- "dataExtenso": "Quinta, 10 de dezembro de 2026",
+ "data": "2026-12-11",
+ "dataExtenso": "Sexta, 11 de dezembro de 2026",
  "se": 49,
  "destaques": [
   {
    "nivel": "a",
-   "titulo": "Dengue no município de SP volta ao nível laranja do InfoDengue,",
-   "texto": "16,6 casos por 100 mil na SE 48 e cerca de 1.500 a 1.800 notificações por semana desde o início de novembro. O InfoDengue revisou para cima as SE 44 a 47: o nível verde que mostramos ontem não vale mais."
+   "titulo": "Dengue cresceu 34 vezes no mundo desde 1990, mostra estudo na Nature,",
+   "texto": "com alta de 9% ao ano nos casos notificados em 143 países e epidemias cada vez mais sincronizadas entre os hemisférios. Em SP a dengue segue no nível laranja do InfoDengue (16,6 por 100 mil na SE 48)."
   },
   {
    "nivel": "a",
-   "titulo": "Vacina materna contra VSR evita cerca de 80% das internações do bebê,",
-   "texto": "com proteção maior até os 90 dias (83% a 85%) e que cai depois, em dois estudos da Dinamarca e da Irlanda do Norte. Reforça vacinar a gestante no prazo certo."
+   "titulo": "Dose única de azitromicina protege crianças que moram com paciente com cólera,",
+   "texto": "em ensaio randomizado em Bangladesh (NEJM): infecção em 8,6% contra 21,4% com placebo, sem cepa resistente. Útil como referência para surtos de cólera."
   },
   {
    "nivel": "i",
-   "titulo": "Candida auris: inquérito de prevalência frequente com boa prevenção corta até 87% da colonização,",
-   "texto": "num modelo de hospital de longa permanência (ICHE). Triagem só na admissão ajuda pouco onde a transmissão é alta."
+   "titulo": "Reativação pulmonar de HSV-1 e CMV no doente ventilado com COVID-19 ou influenza grave se associa a mais mortes,",
+   "texto": "em coorte de três UTIs europeias (CMI): HSV-1 em 51% e CMV em 38% dos lavados, com risco de morte em 90 dias 1,5 e 1,9 vez maior e mais aspergilose associada à ventilação."
   }
  ],
  "artigos": [
   {
-   "id": "a1210-1",
+   "id": "a1211-1",
    "dia": true,
    "semana": false,
-   "tema": "IRAS",
-   "fonte": "Infect Control Hosp Epidemiol",
-   "tipo": "Modelo de simulação com análise de custo-efetividade",
-   "titulo": "Qual triagem de Candida auris reduz mais a colonização em hospital de longa permanência",
-   "resumo": "Modelo estocástico de um hospital de 48 leitos ao longo de dois anos, com cenários de transmissão baixa e alta. Todas as estratégias reduziram colonização, casos clínicos e infecção invasiva. Com transmissão alta, inquéritos de prevalência frequentes deram a maior queda (até 87% de redução relativa) e muitas vezes saíram mais baratos para o hospital. Triagem só na admissão teve efeito modesto. Medidas de prevenção mais eficazes ampliaram o ganho de qualquer triagem.",
+   "tema": "Arboviroses",
+   "fonte": "Nature",
+   "tipo": "Análise de séries de vigilância (143 países, 1990 a 2024)",
+   "titulo": "Dengue notificada cresceu 34 vezes desde 1990, num ritmo 60% maior que o estimado antes",
+   "resumo": "Os autores reconstruíram os casos mensais notificados de dengue em 143 países de 1990 a 2024 (base OpenDengue e outras fontes, com imputação bayesiana). Foram 74 milhões de casos notificados no período, 10,7 milhões fora das bases digitais da OMS. Os casos subiram 33,9 vezes, ou 9% ao ano, cerca de 60% acima da estimativa global anterior. O crescimento foi mais rápido na África (24,4% ao ano), Oriente Médio (19%) e Sul da Ásia (15,3%). As epidemias anuais e plurianuais ficaram mais sincronizadas no mundo, e as maiores cruzaram os dois hemisférios.",
    "relevancia": 3,
    "preprint": false,
-   "url": "https://doi.org/10.1017/ice.2026.10609",
-   "porque": "temas IRAS e Micoses, com votos seus; conversa com o achado de ontem sobre transmissão de C. auris resistente e ajuda a CCIH a escolher a estratégia de vigilância"
+   "url": "https://doi.org/10.1038/s41586-026-11419-1",
+   "porque": "tema Arboviroses, que você marcou como útil; dado de tendência para o verão de SP, com a dengue no nível laranja"
   },
   {
-   "id": "a1210-2",
+   "id": "a1211-2",
    "dia": true,
    "semana": false,
-   "tema": "Vacinas",
-   "fonte": "Eurosurveillance",
-   "tipo": "Estudo de base hospitalar (VSR positivo vs negativo)",
-   "titulo": "Vacina materna contra VSR: 82% de proteção contra internação no primeiro ano, mais alta até 90 dias",
-   "resumo": "2.452 bebês de até 1 ano internados na Irlanda do Norte (nascidos de set/2024 a fev/2026), 688 com VSR. Efetividade da vacina na gestante contra internação por VSR de 81,8% no primeiro ano: 84,5% até 90 dias, 54,7% de 91 a 182 dias e 14,3% de 183 a 365 dias.",
+   "tema": "Resistência antimicrobiana",
+   "fonte": "N Engl J Med",
+   "tipo": "Ensaio randomizado duplo-cego por domicílio, com placebo",
+   "titulo": "Azitromicina em dose única reduz infecção por Vibrio cholerae em crianças contactantes de casos de cólera",
+   "resumo": "Domicílios de 402 pacientes com cólera atendidos no icddr,b, em Dhaka (Bangladesh), sorteados para azitromicina dose única ou placebo nas crianças de 1 a 15 anos, com swab retal diário por uma semana. Infecção por V. cholerae em 7 dias: 8,6% com azitromicina contra 21,4% com placebo (HR 0,41). Nas crianças sem colonização no início: 0,4% contra 11,0% (HR 0,03). Nenhuma infecção resistente à azitromicina. Genes de resistência a macrolídeos subiram nas fezes no dia 4 e a diferença sumiu em 6 meses. Um evento adverso grave, sem relação com o remédio.",
    "relevancia": 2,
    "preprint": false,
-   "url": "https://www.eurosurveillance.org/content/10.2807/1560-7917.ES.2026.31.48.2600355",
-   "porque": "tema Vacinas, pouco votado até agora (item de exploração); mostra até quando a proteção dura e quando pensar em nirsevimabe"
+   "url": "https://doi.org/10.1056/NEJMoa2600885",
+   "porque": "profilaxia de contactantes com olhar para resistência, tema que você mais votou; ensaio grande, mas em cenário endêmico, longe da rotina de SP"
   },
   {
-   "id": "a1210-3",
-   "dia": true,
-   "semana": false,
-   "tema": "Vacinas",
-   "fonte": "Vaccine",
-   "tipo": "Coorte nacional",
-   "titulo": "Dinamarca: 73% das gestantes vacinadas contra VSR e internação de bebês até 90 dias caiu 70%",
-   "resumo": "Nascidos vivos de nov/2025 a mar/2026 em todo o país; 72,7% de mães vacinadas. Internação por VSR em 0,4% dos filhos de vacinadas contra 1,5% dos filhos de não vacinadas. Efetividade de 77,9% no geral, 82,6% até 90 dias e 56,8% de 90 a 180 dias. A taxa de internação até 90 dias caiu 70,4% em relação a 2025.",
-   "relevancia": 2,
-   "preprint": false,
-   "url": "https://www.sciencedirect.com/science/article/pii/S0264410X26011783",
-   "porque": "confirma em escala nacional o resultado da Irlanda do Norte; dado útil para conversar com obstetrícia sobre cobertura"
-  },
-  {
-   "id": "a1210-4",
+   "id": "a1211-3",
    "dia": true,
    "semana": false,
    "tema": "Respiratórios",
-   "fonte": "JAMA Intern Med",
-   "tipo": "Estudo multicêntrico com painel molecular",
-   "titulo": "Em casas de repouso, vírus que não são COVID nem influenza internam mais do que o esperado",
-   "resumo": "1.506 residentes (mediana de 81 anos) com 1.875 episódios de suspeita de infecção respiratória em 40 casas de repouso de 8 estados americanos (fev/2024 a mai/2025). Vírus achado em 52%. Outros vírus que não SARS-CoV-2 ou influenza responderam por 21% dos episódios e 23% das internações; parainfluenza (24%) e metapneumovírus (19%) tiveram as maiores taxas de internação. Antibiótico em 13% dos episódios; mortalidade em 30 dias de 3%.",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Coorte retrospectiva multicêntrica (3 UTIs europeias)",
+   "titulo": "Reativação de HSV-1 e CMV no pulmão do paciente ventilado com COVID-19 ou influenza grave aumenta o risco de morte",
+   "resumo": "Adultos em ventilação mecânica por pneumonia por COVID-19 ou influenza, soropositivos e com lavado broncoalveolar. HSV-1 detectado no lavado em 250 de 492 (51%) e CMV em 144 de 379 (38%). HSV-1 se associou a mais cultura bacteriana positiva e a aspergilose associada à ventilação; CMV, só à aspergilose. Mortalidade em 90 dias: HR ajustado de 1,52 (IC 95% 1,12 a 2,06) para HSV-1 e 1,88 (1,34 a 2,62) para CMV. Carga de HSV-1 subindo mais rápido nos que morreram; a de CMV não mudou com o desfecho.",
    "relevancia": 2,
    "preprint": false,
-   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2857242",
-   "porque": "tema Respiratórios; apoia o painel viral em idoso institucionalizado e o uso mais criterioso de antibiótico"
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.004",
+   "porque": "tema Respiratórios, com a COVID-19 em alta em SP; ajuda a pensar quando pesquisar herpesvírus no lavado do paciente grave na UTI"
   },
   {
-   "id": "a1210-5",
+   "id": "a1211-4",
    "dia": true,
    "semana": false,
-   "tema": "Resistência antimicrobiana",
-   "fonte": "medRxiv",
-   "tipo": "Estudo de vigilância laboratorial",
-   "titulo": "Klebsiella resistente a carbapenêmicos em 17% dos isolados de hospital de referência no leste da RDC",
-   "resumo": "306 de 1.801 isolados (17%) do hospital de Bukavu em 2024 eram Klebsiella. 87,5% resistentes a cefalosporina de terceira geração, 85,4% multirresistentes e 17,4% resistentes a carbapenêmicos, cerca de 3,9 vezes a taxa de E. coli (4,5%).",
-   "relevancia": 1,
-   "preprint": true,
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369663v1",
-   "porque": "tema Resistência antimicrobiana (o seu mais votado); preprint e de outro continente, por isso relevância baixa"
-  },
-  {
-   "id": "a1210-6",
-   "dia": true,
-   "semana": false,
-   "tema": "Outros",
-   "fonte": "medRxiv",
-   "tipo": "Modelagem farmacocinética",
-   "titulo": "Leishmaniose: quanto tempo de contracepção é preciso depois da miltefosina",
-   "resumo": "Modelo de margem de exposição em populações da Índia, África Oriental e Brasil. Contracepção mínima de 3 meses após o esquema de 14 dias, 4 meses após 21 e 28 dias e 5 meses após 42 dias, prazos mais curtos que os da bula atual.",
-   "relevancia": 1,
-   "preprint": true,
-   "url": "https://www.medrxiv.org/content/10.64898/2026.08.31.26360682v1",
-   "porque": "inclui dados do Brasil, onde a miltefosina é usada na leishmaniose tegumentar; preprint, ainda não muda a bula"
-  },
-  {
-   "id": "a1210-7",
-   "dia": true,
-   "semana": false,
-   "tema": "Outros",
-   "fonte": "medRxiv",
-   "tipo": "Estudo comparativo de diagnóstico",
-   "titulo": "Seis modelos de linguagem acertam o diagnóstico entre as 5 hipóteses em 70% a 86% dos casos de infectologia",
-   "resumo": "50 casos reais de internação em infectologia de um hospital terciário na Índia. Acerto entre as cinco primeiras hipóteses de 70% a 86% e na primeira posição priorizada de 56% a 72%, sem diferença significativa entre os modelos após correção para múltiplas comparações.",
-   "relevancia": 1,
-   "preprint": true,
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369745v1",
-   "porque": "item de exploração fora dos seus temas; amostra pequena e preprint"
-  },
-  {
-   "id": "a1210-8",
-   "dia": true,
-   "semana": false,
-   "tema": "IRAS",
-   "fonte": "Infect Control Hosp Epidemiol",
-   "tipo": "Métodos mistos (grupos focais e experimento de escolha discreta)",
-   "titulo": "Médicos preferem farmacêutico como parceiro de stewardship diagnóstico, desde que sem barreira",
-   "resumo": "108 médicos e outros prescritores de 11 hospitais. Auditoria prospectiva com retorno e pausa diagnóstica feitas pelo farmacêutico foram as preferidas. Em bacteremia, 84,3% escolheram auditoria com retorno em vez de autorização prévia; em infecção respiratória, 75% preferiram a pausa diagnóstica à restrição de resultado de exame.",
-   "relevancia": 1,
-   "preprint": false,
-   "url": "https://doi.org/10.1017/ice.2026.10622",
-   "porque": "tema IRAS; ajuda a desenhar intervenções de stewardship com a farmácia clínica"
-  },
-  {
-   "id": "a3",
-   "dia": false,
-   "semana": true,
-   "tema": "IRAS",
-   "fonte": "Infect Control Hosp Epidemiol",
-   "tipo": "Estudo teste-negativo",
-   "titulo": "Triagem de colegas de quarto de pacientes com VRE guiada pelo uso de antibiótico",
-   "resumo": "Entre contatos de quarto, exposição recente a antibiótico de alto risco (OR ajustado 3,55) e transmissão de VRE na unidade (OR 1,68) previram a aquisição. Os dois fatores juntos estavam presentes em 86,7% dos contatos positivos. Publicado em 30/11.",
-   "relevancia": 3,
-   "preprint": false,
-   "url": "https://doi.org/10.1017/ice.2026.10608",
-   "porque": "tema IRAS; pode enxugar a triagem de contatos na CCIH"
-  },
-  {
-   "id": "a1",
-   "dia": false,
-   "semana": true,
-   "tema": "Arboviroses",
-   "fonte": "Lancet Infect Dis",
-   "tipo": "Estudo de carga de doença (GBD)",
-   "titulo": "Carga global da dengue de 1990 a 2023: análise do Global Burden of Disease",
-   "resumo": "37,5 milhões de infecções sintomáticas e 52.700 mortes em 2023, alta de quase 13 vezes desde 1990. América Latina e Caribe somam 71,6% dos casos; Brasil tem o maior número de infecções (cerca de 17 milhões). Publicado em 1/12.",
-   "relevancia": 3,
-   "preprint": false,
-   "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00528-1/abstract",
-   "porque": "tema Arboviroses; dado de carga com o Brasil no centro"
-  },
-  {
-   "id": "a2",
-   "dia": false,
-   "semana": true,
-   "tema": "Resistência antimicrobiana",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Coorte retrospectiva nacional (25 anos)",
-   "titulo": "Menos fluoroquinolona, mais Pseudomonas: o pé diabético infectado em veteranos dos EUA",
-   "resumo": "75.007 pacientes (127.201 episódios) em 129 hospitais do VA, 2000 a 2025. O uso de fluoroquinolona caiu de 22,6% para 5,5% dos episódios, trocada por drogas sem ação antipseudomonas, e a positividade de P. aeruginosa em biópsia óssea voltou a subir desde 2014, com cepas sensíveis. Sinal exploratório de maior mortalidade em 1 ano (OR 1,48). Publicado em 30/11.",
-   "relevancia": 3,
-   "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag763",
-   "porque": "tema Resistência antimicrobiana; mexe na escolha empírica do pé diabético"
-  },
-  {
-   "id": "a6",
-   "dia": false,
-   "semana": true,
-   "tema": "Resistência antimicrobiana",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Ponto de vista",
-   "titulo": "Stenotrophomonas maltophilia: autores contestam a orientação da IDSA de cefiderocol em monoterapia",
-   "resumo": "A atualização de 2026 da IDSA trocou a terapia combinada por cefiderocol de primeira linha, com base em modelo animal e sensibilidade in vitro. Os autores lembram que o único ensaio controlado de combinação não mostrou benefício e que os grandes ensaios de cefiderocol tiveram sinal de mortalidade, com subgrupos de S. maltophilia pequenos demais. Publicado em 30/11, com editorial.",
-   "relevancia": 2,
-   "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag765",
-   "porque": "tema Resistência antimicrobiana; discussão direta sobre esquema de tratamento"
-  },
-  {
-   "id": "a12",
-   "dia": false,
-   "semana": true,
    "tema": "Micoses",
-   "fonte": "Infect Control Hosp Epidemiol",
-   "tipo": "Estudo de base hospitalar",
-   "titulo": "Candida (Candidozyma) auris em internações neonatais e pediátricas nos EUA, 2009 a 2024",
-   "resumo": "Em cerca de 3 milhões de internações, só 2 identificações, ambas pediátricas em 2024 e em sítio não estéril; nenhuma neonatal. Serve de linha de base, com possível subnotificação. Publicado em 27/11.",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Comunicação breve (coorte hospitalar nos EUA)",
+   "titulo": "Meningite criptocócica em quem não tem HIV nem transplante: indução com anfotericina B dura em mediana 14 dias",
+   "resumo": "978 pacientes internados nos EUA, sem HIV e sem transplante. A indução com anfotericina B durou em mediana 14 dias (IIQ 7 a 19), com grande variação entre os casos. Cursos mais longos se ligaram sobretudo à gravidade neurológica e ao manejo da pressão intracraniana, não ao tipo de hospedeiro.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag784",
+   "porque": "tema Micoses, que você marcou como útil; grupo de pacientes em que as diretrizes têm pouca evidência sobre a duração da indução"
+  },
+  {
+   "id": "a1211-5",
+   "dia": true,
+   "semana": false,
+   "tema": "HIV e IST",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Comunicação breve (2 casos)",
+   "titulo": "Duas infecções por HIV apesar de um ano de cabotegravir injetável em dia na PrEP",
+   "resumo": "Dois casos de infecção por HIV em pessoas com um ano de cabotegravir de longa ação aplicado a cada dois meses, sem atraso documentado. O diagnóstico foi difícil nos dois. Os vírus tinham características parecidas e não tinham as mutações de resistência à integrase esperadas.",
    "relevancia": 1,
    "preprint": false,
-   "url": "https://doi.org/10.1017/ice.2026.10618",
-   "porque": "tema Micoses; C. auris na pediatria ainda rara"
+   "url": "https://doi.org/10.1093/cid/ciag788",
+   "porque": "item de exploração: tema HIV e IST, ainda sem votos seus; relevante com a chegada do cabotegravir injetável à PrEP"
   }
  ],
- "resumoSemanal": {
-  "periodo": "Semana de 30 de novembro a 4 de dezembro",
-  "texto": "Os cinco itens que você marcou como úteis na semana: triagem de contatos de VRE guiada por antibiótico, carga global da dengue com o Brasil no topo, a volta da Pseudomonas no pé diabético com menos fluoroquinolona, a crítica ao cefiderocol em monoterapia para Stenotrophomonas e Candida auris em internações pediátricas. Pelos seus votos, IRAS e Resistência antimicrobiana sobem de peso; preprints de microbioma descem. Nenhuma sugestão ou pulso novo na planilha."
- },
  "diretrizes": [
   {
    "id": "d1208-1",
@@ -239,36 +123,6 @@
    "url": "https://www.cdc.gov/han/php/notices/han00534.html"
   },
   {
-   "id": "d1207-1",
-   "orgao": "OPAS/OMS",
-   "status": "Atualizada",
-   "classe": "amb",
-   "data": "4 dez",
-   "titulo": "Atualização epidemiológica: febres hemorrágicas por arenavírus nas Américas",
-   "mudancas": [
-    "2026: Bolívia com 13 casos e 6 óbitos por vírus Chapare (La Paz), Argentina com 22 casos de Junín e uma morte; Venezuela sem casos de Guanarito até a SE 44. Nenhum caso no Brasil (vírus Sabiá) citado",
-    "Transmissão pessoa a pessoa documentada para Chapare e Machupo, sobretudo em serviços de saúde",
-    "Na suspeita: quarto privativo, de preferência com pressão negativa, N95, proteção ocular, avental impermeável; reduzir procedimentos geradores de aerossol, RT-PCR nos primeiros 3 a 5 dias com amostra tratada como infectante, contatos monitorados por 21 dias"
-   ],
-   "impacto": "CCIH e pronto-socorro: febre hemorrágica em quem vem de área rural da Bolívia ou Argentina; plasma imune só tem evidência para Junín",
-   "url": "https://www.paho.org/en/documents/epidemiological-update-arenavirus-hemorrhagic-fevers-americas-region-4-december-2026"
-  },
-  {
-   "id": "d1",
-   "orgao": "OPAS/OMS",
-   "status": "Nova",
-   "classe": "red",
-   "data": "30 nov",
-   "titulo": "Alerta epidemiológico: Enterobacterales com múltiplas carbapenemases na América Latina e Caribe",
-   "mudancas": [
-    "KPC + NDM já estabelecida em K. pneumoniae na região; Equador achou cepa XDR com KPC-3, NDM-1, OXA-181 e mcr-8 (colonização)",
-    "Laboratório: testes fenotípicos podem perder enzimas; caracterizar por imunocromatografia multiplex ou PCR, liberar CIM e testar aztreonam-avibactam, cefiderocol, fosfomicina IV e tigeciclina",
-    "Metalo (NDM): aztreonam-avibactam ou cefiderocol; na falta, ceftazidima-avibactam + aztreonam. Polimixina como último recurso; não tratar colonização"
-   ],
-   "impacto": "CCIH, laboratório e UTI: precaução de contato até cultura, swab retal de contatos e aviso na transferência",
-   "url": "https://www.paho.org/en/documents/epidemiological-alert-emergence-multiple-carbapenemase-producing-enterobacterales-latin"
-  },
-  {
    "id": "d2",
    "orgao": "IDSA",
    "status": "Nova",
@@ -280,64 +134,6 @@
    ],
    "impacto": "Histoplasmose disseminada no HIV avançado e no imunossuprimido",
    "url": "https://doi.org/10.1093/cid/ciag632"
-  },
-  {
-   "id": "d3",
-   "orgao": "OMS",
-   "status": "Atualizada",
-   "classe": "amb",
-   "data": "25 nov",
-   "titulo": "OMS recomenda zoliflodacina oral como opção para gonorreia",
-   "mudancas": [
-    "Zoliflodacina 3 g VO dose única: recomendação condicional para gonorreia genital e urinária não complicada; não cobre faringe, reto nem gestante",
-    "Ceftriaxona 1 g IM segue como primeira linha; gepotidacina não recomendada para uso geral",
-    "Vigilância EGASP: resistência a ceftriaxona em 4 de 10 países, até 16% dos isolados num país"
-   ],
-   "impacto": "Ambulatório de IST",
-   "url": "https://www.who.int/news/item/25-11-2026-who-recommends-new-oral-treatment-option-for-gonorrhoea-and-reports-new-data-on-antimicrobial-resistance"
-  },
-  {
-   "id": "d4",
-   "orgao": "OPAS/OMS",
-   "status": "Nova",
-   "classe": "amb",
-   "data": "24 nov",
-   "titulo": "Alerta epidemiológico: mpox nas Américas, com clado Ib",
-   "mudancas": [
-    "Brasil: 1.325 casos confirmados em 2026 (SE 1 a 46), alta desde a SE 39 puxada pelo Rio de Janeiro; 43 casos de clado Ib",
-    "Fazer PCR genérico e sequenciar quando o PCR específico de clado I der negativo: o teste antigo não detecta o Ib",
-    "Oferecer teste de HIV a todo suspeito; 97% das mortes da região foram em pessoas com HIV"
-   ],
-   "impacto": "Pronto-atendimento, ambulatório de IST e laboratório",
-   "url": "https://www.paho.org/en/documents/epidemiological-alert-mpox-americas-region-24-november-2026"
-  },
-  {
-   "id": "d5",
-   "orgao": "OPAS/OMS",
-   "status": "Nova",
-   "classe": "ok",
-   "data": "24 nov",
-   "titulo": "Alerta epidemiológico: influenza aviária A(H5N1) nas Américas",
-   "mudancas": [
-    "Começa o período de maior risco, com a migração de aves do Hemisfério Norte para a América Latina",
-    "Casos humanos em trabalhadores de laticínios já passam o total de 2025; menos surtos em aves e mamíferos"
-   ],
-   "impacto": "Perguntar exposição a aves e animais em síndrome gripal grave",
-   "url": "https://www.paho.org/en/documents/epiemiological-alert-epidemiological-alert-avian-influenza-ah5n1-americas-region-24"
-  },
-  {
-   "id": "d6",
-   "orgao": "OMS",
-   "status": "Atualizada",
-   "classe": "ok",
-   "data": "25 nov",
-   "titulo": "Ebola (Bundibugyo) na RDC: recomendações temporárias atualizadas; segue como emergência internacional",
-   "mudancas": [
-    "Identificar e avaliar viajantes possivelmente expostos, sem restringir voos",
-    "Acelerar ensaios de vacinas e tratamentos; reforçar prevenção de transmissão em serviços de saúde"
-   ],
-   "impacto": "Triagem de febre em quem volta da RDC e países vizinhos",
-   "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
   },
   {
    "id": "d7",
@@ -394,9 +190,9 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP. Dengue e chikungunya na SE 48 (29 nov a 5 dez), publicada pelo InfoDengue em 9/12. Vírus respiratórios ainda no InfoGripe da SE 47; o boletim novo sai hoje, quinta, 10/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Dengue de volta ao nível laranja em SP, após revisão das últimas semanas; COVID-19 em alta",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 29 a 48 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 48. Na consulta de 9/12 o InfoDengue revisou para cima as SE 44 a 47 (a SE 47 passou de 3,6 para 16,7). A SE 48 é estimativa (nowcast, IC 958 a 6.167 casos) e pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 10/12.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 48 (29 nov a 5 dez), última publicada pelo InfoDengue (consulta em 11/12). Vírus respiratórios no InfoGripe da SE 47: o boletim da SE 48 não estava disponível na consulta de hoje. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue segue no nível laranja em SP; COVID-19 em alta",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 29 a 48 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 48. A SE 48 é estimativa (nowcast, IC 958 a 6.167 casos) e pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 11/12.",
   "serie": {
    "inicioSE": 29,
    "limiar": null,
@@ -487,10 +283,10 @@
    "id": "s1208-1",
    "risco": "Alto",
    "classe": "red",
-   "titulo": "Mpox: segunda morte no Brasil em 2026, mais de 2.200 casos, e Toronto declara surto por clado Ib",
-   "fontes": "Ministério da Saúde, SES-RJ, UFRJ, Toronto Public Health",
-   "motivo": "Segunda morte do ano confirmada pela SES-RJ em 4/12 (homem de 20 a 39 anos com imunossupressão). Mais de 2.200 casos no país; Rio e SP somaram 74% dos casos de novembro, e no Rio cerca de 77% das amostras sequenciadas são clado Ib. Toronto declarou surto em 7/12 (113 casos desde setembro, clado Ib quase só). Pedir PCR em lesão suspeita e oferecer a segunda dose da vacina. Clado Ib já detectado também no Equador, Paraguai e Peru (OPAS, 24/11).",
-   "url": "https://tvsimbrasil.com.br/rj/rio-de-janeiro/saude/noticia/2026/12/05/rj-confirma-segunda-morte-mpox-brasil-2200-casos"
+   "titulo": "Mpox: 2.371 casos confirmados no Brasil em 2026, mais que o dobro de 2025, e duas mortes",
+   "fontes": "Ministério da Saúde",
+   "motivo": "Dados do Ministério da Saúde até 7/12: 2.371 casos em 2026 contra 1.081 em todo o ano de 2025, com SP e Rio na frente. Clado Ib já circula no país (43 casos até a SE 46, segundo a OPAS). Pedir PCR em lesão suspeita, oferecer teste de HIV e a segunda dose da vacina a quem tem indicação.",
+   "url": "https://www.jornaldocomercio.com/geral/2026/12/1273455-casos-confirmados-de-mpox-no-brasil-mais-que-dobram-em-2026.html"
   },
   {
    "id": "s2",
@@ -515,7 +311,7 @@
    "risco": "Médio",
    "classe": "amb",
    "titulo": "COVID-19: OMS monitora a variante PJ.2.1, em alta nos EUA e Canadá",
-   "fontes": "OMS, CDC, CIDRAP",
+   "fontes": "OMS",
    "motivo": "SRAG por COVID-19 já sobe em SP. A PJ.2.1 (linhagem JN.1) liga melhor ao receptor ACE2 mas não parece escapar mais da imunidade; OMS classifica o risco adicional como baixo.",
    "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
   },
@@ -523,28 +319,28 @@
    "id": "s1208-2",
    "risco": "Médio",
    "classe": "amb",
-   "titulo": "Sarampo: mais duas crianças mortas nos EUA e 904 casos em nove dias; MS alerta quem foi ao Peru",
-   "fontes": "CDC, CIDRAP, Ministério da Saúde",
-   "motivo": "6.943 casos nos EUA em 2026, o maior número desde 1991, e mortes recentes em Nova York e Indiana (bebê com sarampo congênito). Pensilvânia soma 1.820 casos e Wisconsin 1.463. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
-   "url": "https://www.cidrap.umn.edu/measles/2-more-children-die-measles-us-confronts-staggering-900-new-cases"
+   "titulo": "Sarampo nos EUA: 6.943 casos e 12 mortes em 2026, e alerta HAN antes das viagens de fim de ano",
+   "fontes": "CDC, Ministério da Saúde",
+   "motivo": "Maior número de casos em cerca de 35 anos, em 47 jurisdições e 43 surtos novos; 95% dos casos ligados a surto (CDC, dados até 3/12). O Ministério da Saúde já alertou para quem viajou ao Peru em novembro. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
+   "url": "https://www.cdc.gov/measles/data-research/index.html"
   },
   {
    "id": "s1209-1",
    "risco": "Médio",
    "classe": "amb",
    "titulo": "Gripe sazonal acelera nos EUA: 30 estados com atividade alta ou muito alta",
-   "fontes": "CDC (FluView), CIDRAP",
-   "motivo": "Positividade subiu de 11,8% para 16,9% numa semana e as internações de 3,5 para 5,5 por 100 mil. Pelo menos 6,4 milhões de casos e 10 mortes pediátricas na temporada. Viajantes voltando do hemisfério norte nas festas podem trazer influenza fora da nossa sazonalidade.",
-   "url": "https://www.cidrap.umn.edu/influenza-general/flu-season-ramping-just-time-holidays"
+   "fontes": "CDC (FluView)",
+   "motivo": "Na semana anterior, a positividade subiu de 11,8% para 16,9% e as internações de 3,5 para 5,5 por 100 mil, com 30 estados em atividade alta ou muito alta. Viajantes voltando do hemisfério norte nas festas podem trazer influenza fora da nossa sazonalidade.",
+   "url": "https://www.cdc.gov/fluview/surveillance/index.html"
   },
   {
    "id": "s1207-3",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC: mais de 12.700 casos e 6.330 óbitos; teste de vacinas ganha terceira candidata",
-   "fontes": "CIDRAP, CEPI, UKHSA",
-   "motivo": "Pior semana de óbitos desde setembro no início de dezembro. O estudo Tumaini (fase 2/3) agora testa Ervebo, ChAdOx1-BDBV-GP e a vacina de mRNA da Moderna (mRNA-1469). Uganda encerrou o surto e o Quênia está sem casos novos desde 19/10; não há casos ativos fora da RDC. Risco baixo para o Brasil; perguntar viagem em febre hemorrágica.",
-   "url": "https://www.cidrap.umn.edu/ebola/quick-takes-ebola-vaccine-trial-expands-more-salmonella-linked-oysters-2-h9n2-avian-flu-cases"
+   "titulo": "Ebola (vírus Bundibugyo) na RDC segue como emergência de saúde pública internacional",
+   "fontes": "OMS",
+   "motivo": "Recomendações temporárias atualizadas pela OMS no fim de novembro: avaliar viajantes possivelmente expostos, sem restringir voos, e reforçar a prevenção de transmissão em serviços de saúde. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
   },
   {
    "id": "s1207-4",
@@ -559,19 +355,10 @@
    "id": "s6",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Influenza aviária H5N1: cinco casos humanos em Oregon e Washington, um óbito",
-   "fontes": "ECDC, OPAS",
-   "motivo": "Todos trabalhadores de laticínios, sem transmissão entre pessoas. A migração de aves para a América do Sul começa agora, segundo a OPAS.",
-   "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-01"
-  },
-  {
-   "id": "s1210-1",
-   "risco": "Baixo",
-   "classe": "ok",
-   "titulo": "Influenza aviária H9N2: dois casos novos em crianças na China, 22 em seis meses",
-   "fontes": "CHP Hong Kong, CIDRAP",
-   "motivo": "Dois meninos de 1 ano, em Guangdong e Zhejiang, com início em novembro. Casos esporádicos e leves, quase sempre em crianças com contato com aves, sem transmissão entre pessoas. Sem ligação com a América do Sul.",
-   "url": "https://www.chp.gov.hk/files/pdf/2026_avian_influenza_report_vol22_wk49.pdf"
+   "titulo": "Influenza aviária H5N1: OPAS alerta para o período de maior risco nas Américas",
+   "fontes": "OPAS",
+   "motivo": "Casos humanos em trabalhadores de laticínios nos EUA já passam o total de 2025, sem transmissão entre pessoas. A migração de aves do hemisfério norte para a América do Sul começa agora. Perguntar exposição a aves e animais em síndrome gripal grave.",
+   "url": "https://www.paho.org/en/documents/epiemiological-alert-epidemiological-alert-avian-influenza-ah5n1-americas-region-24"
   }
  ]
 }

@@ -1,0 +1,364 @@
+{
+ "data": "2026-12-11",
+ "dataExtenso": "Sexta, 11 de dezembro de 2026",
+ "se": 49,
+ "destaques": [
+  {
+   "nivel": "a",
+   "titulo": "Dengue cresceu 34 vezes no mundo desde 1990, mostra estudo na Nature,",
+   "texto": "com alta de 9% ao ano nos casos notificados em 143 países e epidemias cada vez mais sincronizadas entre os hemisférios. Em SP a dengue segue no nível laranja do InfoDengue (16,6 por 100 mil na SE 48)."
+  },
+  {
+   "nivel": "a",
+   "titulo": "Dose única de azitromicina protege crianças que moram com paciente com cólera,",
+   "texto": "em ensaio randomizado em Bangladesh (NEJM): infecção em 8,6% contra 21,4% com placebo, sem cepa resistente. Útil como referência para surtos de cólera."
+  },
+  {
+   "nivel": "i",
+   "titulo": "Reativação pulmonar de HSV-1 e CMV no doente ventilado com COVID-19 ou influenza grave se associa a mais mortes,",
+   "texto": "em coorte de três UTIs europeias (CMI): HSV-1 em 51% e CMV em 38% dos lavados, com risco de morte em 90 dias 1,5 e 1,9 vez maior e mais aspergilose associada à ventilação."
+  }
+ ],
+ "artigos": [
+  {
+   "id": "a1211-1",
+   "dia": true,
+   "semana": false,
+   "tema": "Arboviroses",
+   "fonte": "Nature",
+   "tipo": "Análise de séries de vigilância (143 países, 1990 a 2024)",
+   "titulo": "Dengue notificada cresceu 34 vezes desde 1990, num ritmo 60% maior que o estimado antes",
+   "resumo": "Os autores reconstruíram os casos mensais notificados de dengue em 143 países de 1990 a 2024 (base OpenDengue e outras fontes, com imputação bayesiana). Foram 74 milhões de casos notificados no período, 10,7 milhões fora das bases digitais da OMS. Os casos subiram 33,9 vezes, ou 9% ao ano, cerca de 60% acima da estimativa global anterior. O crescimento foi mais rápido na África (24,4% ao ano), Oriente Médio (19%) e Sul da Ásia (15,3%). As epidemias anuais e plurianuais ficaram mais sincronizadas no mundo, e as maiores cruzaram os dois hemisférios.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1038/s41586-026-11419-1",
+   "porque": "tema Arboviroses, que você marcou como útil; dado de tendência para o verão de SP, com a dengue no nível laranja"
+  },
+  {
+   "id": "a1211-2",
+   "dia": true,
+   "semana": false,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "N Engl J Med",
+   "tipo": "Ensaio randomizado duplo-cego por domicílio, com placebo",
+   "titulo": "Azitromicina em dose única reduz infecção por Vibrio cholerae em crianças contactantes de casos de cólera",
+   "resumo": "Domicílios de 402 pacientes com cólera atendidos no icddr,b, em Dhaka (Bangladesh), sorteados para azitromicina dose única ou placebo nas crianças de 1 a 15 anos, com swab retal diário por uma semana. Infecção por V. cholerae em 7 dias: 8,6% com azitromicina contra 21,4% com placebo (HR 0,41). Nas crianças sem colonização no início: 0,4% contra 11,0% (HR 0,03). Nenhuma infecção resistente à azitromicina. Genes de resistência a macrolídeos subiram nas fezes no dia 4 e a diferença sumiu em 6 meses. Um evento adverso grave, sem relação com o remédio.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1056/NEJMoa2600885",
+   "porque": "profilaxia de contactantes com olhar para resistência, tema que você mais votou; ensaio grande, mas em cenário endêmico, longe da rotina de SP"
+  },
+  {
+   "id": "a1211-3",
+   "dia": true,
+   "semana": false,
+   "tema": "Respiratórios",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Coorte retrospectiva multicêntrica (3 UTIs europeias)",
+   "titulo": "Reativação de HSV-1 e CMV no pulmão do paciente ventilado com COVID-19 ou influenza grave aumenta o risco de morte",
+   "resumo": "Adultos em ventilação mecânica por pneumonia por COVID-19 ou influenza, soropositivos e com lavado broncoalveolar. HSV-1 detectado no lavado em 250 de 492 (51%) e CMV em 144 de 379 (38%). HSV-1 se associou a mais cultura bacteriana positiva e a aspergilose associada à ventilação; CMV, só à aspergilose. Mortalidade em 90 dias: HR ajustado de 1,52 (IC 95% 1,12 a 2,06) para HSV-1 e 1,88 (1,34 a 2,62) para CMV. Carga de HSV-1 subindo mais rápido nos que morreram; a de CMV não mudou com o desfecho.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.004",
+   "porque": "tema Respiratórios, com a COVID-19 em alta em SP; ajuda a pensar quando pesquisar herpesvírus no lavado do paciente grave na UTI"
+  },
+  {
+   "id": "a1211-4",
+   "dia": true,
+   "semana": false,
+   "tema": "Micoses",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Comunicação breve (coorte hospitalar nos EUA)",
+   "titulo": "Meningite criptocócica em quem não tem HIV nem transplante: indução com anfotericina B dura em mediana 14 dias",
+   "resumo": "978 pacientes internados nos EUA, sem HIV e sem transplante. A indução com anfotericina B durou em mediana 14 dias (IIQ 7 a 19), com grande variação entre os casos. Cursos mais longos se ligaram sobretudo à gravidade neurológica e ao manejo da pressão intracraniana, não ao tipo de hospedeiro.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag784",
+   "porque": "tema Micoses, que você marcou como útil; grupo de pacientes em que as diretrizes têm pouca evidência sobre a duração da indução"
+  },
+  {
+   "id": "a1211-5",
+   "dia": true,
+   "semana": false,
+   "tema": "HIV e IST",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Comunicação breve (2 casos)",
+   "titulo": "Duas infecções por HIV apesar de um ano de cabotegravir injetável em dia na PrEP",
+   "resumo": "Dois casos de infecção por HIV em pessoas com um ano de cabotegravir de longa ação aplicado a cada dois meses, sem atraso documentado. O diagnóstico foi difícil nos dois. Os vírus tinham características parecidas e não tinham as mutações de resistência à integrase esperadas.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag788",
+   "porque": "item de exploração: tema HIV e IST, ainda sem votos seus; relevante com a chegada do cabotegravir injetável à PrEP"
+  }
+ ],
+ "diretrizes": [
+  {
+   "id": "d1208-1",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "7 dez",
+   "titulo": "Diretriz IDSA 2026: antivirais para COVID-19 leve a moderada em lactentes, crianças e adolescentes",
+   "mudancas": [
+    "Alto risco de progressão: recomenda nirmatrelvir/ritonavir (12 a 17 anos) ou remdesivir (qualquer idade) em vez de nenhum antiviral (forte, certeza moderada)",
+    "Vários fatores de risco intermediário: sugere antiviral; lactente com qualquer fator de risco: sugere remdesivir (condicional, certeza baixa)",
+    "Sem fator de risco, ou só um em crianças e adolescentes: sugere não usar antiviral (condicional)"
+   ],
+   "impacto": "Pronto-socorro e internação pediátrica com a COVID-19 em alta em SP",
+   "url": "https://doi.org/10.1093/cid/ciag616"
+  },
+  {
+   "id": "d1208-2",
+   "orgao": "CDC",
+   "status": "Atualizada",
+   "classe": "amb",
+   "data": "4 dez",
+   "titulo": "Alerta HAN 00534: sarampo nos EUA antes das viagens de fim de ano",
+   "mudancas": [
+    "6.943 casos em 2026 em 47 jurisdições, maior número em cerca de 35 anos; EUA perderam o status de eliminação (OPAS, novembro)",
+    "Suspeita: isolamento em quarto com pressão negativa ou porta fechada, respirador para a equipe, RT-PCR de swab NP ou OP e notificação imediata",
+    "Pós-exposição: vacina tríplice viral em até 72 h ou imunoglobulina em até 6 dias; vacinar viajantes pelo menos 2 semanas antes"
+   ],
+   "impacto": "Pronto-socorro e CCIH: febre com exantema em quem volta dos EUA",
+   "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+  },
+  {
+   "id": "d2",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "30 nov",
+   "titulo": "Consenso IDSA 2026: tratamento antifúngico inicial da histoplasmose grave em adultos, crianças e gestantes",
+   "mudancas": [
+    "Documento de consenso publicado no Clin Infect Dis; doses e duração da indução estão no texto"
+   ],
+   "impacto": "Histoplasmose disseminada no HIV avançado e no imunossuprimido",
+   "url": "https://doi.org/10.1093/cid/ciag632"
+  },
+  {
+   "id": "d7",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "2 dez",
+   "titulo": "NT nº 87/2026: áreas prioritárias para vigilância e vacinação de febre amarela, julho de 2026 a junho de 2027",
+   "mudancas": [
+    "Classificação feita pelo grupo de modelagem de febre amarela (GRUMFA); a lista de áreas está no PDF"
+   ],
+   "impacto": "Orientação de vacina para viajantes e vigilância de epizootias",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-87-2026.pdf/view"
+  },
+  {
+   "id": "d8",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "1 dez",
+   "titulo": "NT Conjunta nº 10/2026 DATHI/DPNI/SVSA: ampliação da vacina HPV quadrivalente",
+   "mudancas": [
+    "Pessoas vivendo com HIV/aids e usuários de PrEP acima de 45 anos passam a poder receber a vacina HPV no SUS",
+    "Esquema e data de início estão no PDF da nota"
+   ],
+   "impacto": "Ambulatório de HIV e PrEP",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "id": "d9",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "ok",
+   "data": "20 nov",
+   "titulo": "Diretriz IDSA 2026: prevenção de aspergilose invasiva em transplante de órgão sólido",
+   "mudancas": [
+    "Publicada em partes: pulmão e coração; fígado, rim e pâncreas"
+   ],
+   "impacto": "Profilaxia antifúngica no transplante",
+   "url": "https://doi.org/10.1093/cid/ciag430"
+  },
+  {
+   "id": "d10",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "17 nov",
+   "titulo": "NT Conjunta nº 405/2026: alerta de sarampo para viajantes aos eventos da visita do Papa ao Peru",
+   "mudancas": [
+    "Recomendações de prevenção, vigilância e resposta para quem viajou ao Peru entre 11 e 17 de novembro"
+   ],
+   "impacto": "Atenção a exantema febril com viagem recente ao Peru",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4052026-cgvdi-cgici-dpni-svsa-ms.pdf/view"
+  }
+ ],
+ "painel": {
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 48 (29 nov a 5 dez), última publicada pelo InfoDengue (consulta em 11/12). Vírus respiratórios no InfoGripe da SE 47: o boletim da SE 48 não estava disponível na consulta de hoje. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue segue no nível laranja em SP; COVID-19 em alta",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 29 a 48 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 48. A SE 48 é estimativa (nowcast, IC 958 a 6.167 casos) e pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 11/12.",
+  "serie": {
+   "inicioSE": 29,
+   "limiar": null,
+   "valores": [
+    9.2,
+    9.4,
+    9.8,
+    9.0,
+    10.4,
+    8.9,
+    8.5,
+    7.9,
+    8.2,
+    9.6,
+    10.8,
+    10.5,
+    11.6,
+    12.2,
+    10.9,
+    15.1,
+    13.5,
+    16.6,
+    16.7,
+    16.6
+   ]
+  },
+  "cards": [
+   {
+    "nome": "Dengue",
+    "valor": "16,6",
+    "unidade": "/100 mil",
+    "nivel": "Laranja",
+    "classe": "amb",
+    "nota": "SE 48 estimada, cerca de 2.000 casos (IC 958 a 6.167); 535 notificados até agora · InfoDengue"
+   },
+   {
+    "nome": "Chikungunya",
+    "valor": "0,04",
+    "unidade": "/100 mil",
+    "nivel": "Amarelo",
+    "classe": "amb",
+    "nota": "5 casos estimados na SE 48; amarelo por clima favorável ao vetor, sem transmissão sustentada · InfoDengue"
+   },
+   {
+    "nome": "SRAG por COVID-19",
+    "valor": "Em alta",
+    "unidade": "",
+    "nivel": "Atenção",
+    "classe": "amb",
+    "nota": "29,8% dos positivos e 50,4% dos óbitos com vírus em 4 semanas; alta em SP · InfoGripe SE 47"
+   },
+   {
+    "nome": "SRAG por influenza",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "5,7% (A) e 2,9% (B) dos positivos no país em 4 semanas · InfoGripe"
+   },
+   {
+    "nome": "SRAG por VSR",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "queda ou estabilidade; 6,2% dos positivos · InfoGripe"
+   },
+   {
+    "nome": "Rinovírus",
+    "valor": "38,9%",
+    "unidade": "dos positivos",
+    "nivel": "Predomina",
+    "classe": "ok",
+    "nota": "vírus mais frequente em SRAG nas últimas 4 semanas · InfoGripe"
+   },
+   {
+    "nome": "Sarampo",
+    "valor": "41",
+    "unidade": "casos no estado em 2026",
+    "nivel": "Surto encerrado",
+    "classe": "ok",
+    "nota": "encerrado em 24/11 após 12 semanas sem casos · SES-SP"
+   }
+  ]
+ },
+ "surtos": [
+  {
+   "id": "s1208-1",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Mpox: 2.371 casos confirmados no Brasil em 2026, mais que o dobro de 2025, e duas mortes",
+   "fontes": "Ministério da Saúde",
+   "motivo": "Dados do Ministério da Saúde até 7/12: 2.371 casos em 2026 contra 1.081 em todo o ano de 2025, com SP e Rio na frente. Clado Ib já circula no país (43 casos até a SE 46, segundo a OPAS). Pedir PCR em lesão suspeita, oferecer teste de HIV e a segunda dose da vacina a quem tem indicação.",
+   "url": "https://www.jornaldocomercio.com/geral/2026/12/1273455-casos-confirmados-de-mpox-no-brasil-mais-que-dobram-em-2026.html"
+  },
+  {
+   "id": "s2",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Enterobacterales com duas ou três carbapenemases se espalham na América Latina",
+   "fontes": "OPAS",
+   "motivo": "KPC + NDM já estabelecida na região e cepa com KPC, NDM, OXA-181 e mcr-8 no Equador. Transferências entre hospitais e pacientes vindos de países vizinhos trazem o risco para dentro da UTI.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf"
+  },
+  {
+   "id": "s1207-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Arboviroses: OMS vê risco global moderado e alerta para o El Niño",
+   "fontes": "OMS",
+   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. Chuva e calor do El Niño podem aumentar o Aedes no verão. Em SP a dengue voltou ao nível laranja do InfoDengue na SE 48, antes do pico do verão.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+  },
+  {
+   "id": "s3",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "COVID-19: OMS monitora a variante PJ.2.1, em alta nos EUA e Canadá",
+   "fontes": "OMS",
+   "motivo": "SRAG por COVID-19 já sobe em SP. A PJ.2.1 (linhagem JN.1) liga melhor ao receptor ACE2 mas não parece escapar mais da imunidade; OMS classifica o risco adicional como baixo.",
+   "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+  },
+  {
+   "id": "s1208-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Sarampo nos EUA: 6.943 casos e 12 mortes em 2026, e alerta HAN antes das viagens de fim de ano",
+   "fontes": "CDC, Ministério da Saúde",
+   "motivo": "Maior número de casos em cerca de 35 anos, em 47 jurisdições e 43 surtos novos; 95% dos casos ligados a surto (CDC, dados até 3/12). O Ministério da Saúde já alertou para quem viajou ao Peru em novembro. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
+   "url": "https://www.cdc.gov/measles/data-research/index.html"
+  },
+  {
+   "id": "s1209-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Gripe sazonal acelera nos EUA: 30 estados com atividade alta ou muito alta",
+   "fontes": "CDC (FluView)",
+   "motivo": "Na semana anterior, a positividade subiu de 11,8% para 16,9% e as internações de 3,5 para 5,5 por 100 mil, com 30 estados em atividade alta ou muito alta. Viajantes voltando do hemisfério norte nas festas podem trazer influenza fora da nossa sazonalidade.",
+   "url": "https://www.cdc.gov/fluview/surveillance/index.html"
+  },
+  {
+   "id": "s1207-3",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Ebola (vírus Bundibugyo) na RDC segue como emergência de saúde pública internacional",
+   "fontes": "OMS",
+   "motivo": "Recomendações temporárias atualizadas pela OMS no fim de novembro: avaliar viajantes possivelmente expostos, sem restringir voos, e reforçar a prevenção de transmissão em serviços de saúde. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
+  },
+  {
+   "id": "s1207-4",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Febre hemorrágica por vírus Chapare na Bolívia: 13 casos e 6 óbitos em 2026",
+   "fontes": "OPAS",
+   "motivo": "País vizinho, mas os casos estão em La Paz e sem transmissão a profissionais de saúde neste surto. Lembrar em febre hemorrágica com exposição rural a roedores.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026124pheepiupdatearenavirushemorrhagicfeversfinalen.pdf"
+  },
+  {
+   "id": "s6",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Influenza aviária H5N1: OPAS alerta para o período de maior risco nas Américas",
+   "fontes": "OPAS",
+   "motivo": "Casos humanos em trabalhadores de laticínios nos EUA já passam o total de 2025, sem transmissão entre pessoas. A migração de aves do hemisfério norte para a América do Sul começa agora. Perguntar exposição a aves e animais em síndrome gripal grave.",
+   "url": "https://www.paho.org/en/documents/epiemiological-alert-epidemiological-alert-avian-influenza-ah5n1-americas-region-24"
+  }
+ ]
+}
