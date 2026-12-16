@@ -1,97 +1,154 @@
 {
- "data": "2026-12-11",
- "dataExtenso": "Sexta, 11 de dezembro de 2026",
- "se": 49,
+ "data": "2026-12-16",
+ "dataExtenso": "Quarta, 16 de dezembro de 2026",
+ "se": 50,
  "destaques": [
   {
    "nivel": "a",
-   "titulo": "Dengue cresceu 34 vezes no mundo desde 1990, mostra estudo na Nature,",
-   "texto": "com alta de 9% ao ano nos casos notificados em 143 países e epidemias cada vez mais sincronizadas entre os hemisférios. Em SP a dengue segue no nível laranja do InfoDengue (16,6 por 100 mil na SE 48)."
+   "titulo": "Febre amarela: Ministério da Saúde publica nota sobre epizootias em primatas,",
+   "texto": "com ação imediata diante de macaco doente ou morto, sem esperar o laboratório, busca de não vacinados e notificação em até 24 h. A OPAS conta 15 casos humanos no Brasil em 2026, 11 deles em São Paulo."
   },
   {
    "nivel": "a",
-   "titulo": "Dose única de azitromicina protege crianças que moram com paciente com cólera,",
-   "texto": "em ensaio randomizado em Bangladesh (NEJM): infecção em 8,6% contra 21,4% com placebo, sem cepa resistente. Útil como referência para surtos de cólera."
+   "titulo": "Coqueluche grave nos EUA: bebês com menos de 2 meses são 1% dos casos e metade das internações em UTI,",
+   "texto": "segundo o MMWR (2016 a 2024). 68% das mães desses bebês internados não tomaram dTpa na gestação. Reforço para a dTpa em toda gestante."
   },
   {
-   "nivel": "i",
-   "titulo": "Reativação pulmonar de HSV-1 e CMV no doente ventilado com COVID-19 ou influenza grave se associa a mais mortes,",
-   "texto": "em coorte de três UTIs europeias (CMI): HSV-1 em 51% e CMV em 38% dos lavados, com risco de morte em 90 dias 1,5 e 1,9 vez maior e mais aspergilose associada à ventilação."
+   "nivel": "a",
+   "titulo": "Dengue no Peru: casos 250% acima de 2025, com o El Niño no pico,",
+   "texto": "segundo a OPAS: 125.811 casos e 154 mortes até a SE 46, e chuva acima do normal prevista até fevereiro. País vizinho com voos diretos para SP, onde a dengue segue no nível laranja do InfoDengue (SE 48)."
   }
  ],
  "artigos": [
   {
-   "id": "a1211-1",
+   "id": "a1216-1",
    "dia": true,
    "semana": false,
-   "tema": "Arboviroses",
-   "fonte": "Nature",
-   "tipo": "Análise de séries de vigilância (143 países, 1990 a 2024)",
-   "titulo": "Dengue notificada cresceu 34 vezes desde 1990, num ritmo 60% maior que o estimado antes",
-   "resumo": "Os autores reconstruíram os casos mensais notificados de dengue em 143 países de 1990 a 2024 (base OpenDengue e outras fontes, com imputação bayesiana). Foram 74 milhões de casos notificados no período, 10,7 milhões fora das bases digitais da OMS. Os casos subiram 33,9 vezes, ou 9% ao ano, cerca de 60% acima da estimativa global anterior. O crescimento foi mais rápido na África (24,4% ao ano), Oriente Médio (19%) e Sul da Ásia (15,3%). As epidemias anuais e plurianuais ficaram mais sincronizadas no mundo, e as maiores cruzaram os dois hemisférios.",
+   "tema": "IRAS",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Ensaio de não inferioridade antes e depois, prospectivo e multicêntrico (UTIs)",
+   "titulo": "Precaução de contato contra precaução padrão para Gram-negativos multirresistentes na UTI",
+   "resumo": "Ensaio prospectivo em várias UTIs que comparou manter a precaução de contato com usar só a precaução padrão em pacientes com bactérias Gram-negativas multirresistentes, medindo a transmissão. Publicado hoje (16/12); o resumo com os números ainda não estava nas bases abertas na consulta desta manhã. Vale abrir o artigo.",
    "relevancia": 3,
    "preprint": false,
-   "url": "https://doi.org/10.1038/s41586-026-11419-1",
-   "porque": "tema Arboviroses, que você marcou como útil; dado de tendência para o verão de SP, com a dengue no nível laranja"
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.009",
+   "porque": "tema IRAS, que você marcou como útil; decisão de rotina da CCIH sobre isolamento de MDR-GN"
   },
   {
-   "id": "a1211-2",
+   "id": "a1216-2",
    "dia": true,
    "semana": false,
-   "tema": "Resistência antimicrobiana",
-   "fonte": "N Engl J Med",
-   "tipo": "Ensaio randomizado duplo-cego por domicílio, com placebo",
-   "titulo": "Azitromicina em dose única reduz infecção por Vibrio cholerae em crianças contactantes de casos de cólera",
-   "resumo": "Domicílios de 402 pacientes com cólera atendidos no icddr,b, em Dhaka (Bangladesh), sorteados para azitromicina dose única ou placebo nas crianças de 1 a 15 anos, com swab retal diário por uma semana. Infecção por V. cholerae em 7 dias: 8,6% com azitromicina contra 21,4% com placebo (HR 0,41). Nas crianças sem colonização no início: 0,4% contra 11,0% (HR 0,03). Nenhuma infecção resistente à azitromicina. Genes de resistência a macrolídeos subiram nas fezes no dia 4 e a diferença sumiu em 6 meses. Um evento adverso grave, sem relação com o remédio.",
-   "relevancia": 2,
+   "tema": "Vacinas",
+   "fonte": "CDC (MMWR)",
+   "tipo": "Vigilância ampliada em 7 estados dos EUA, 2016 a 2024",
+   "titulo": "Coqueluche grave: bebês com menos de 2 meses concentram metade das internações em UTI",
+   "resumo": "427 de 12.002 casos (4%) foram internados. Internação em 62% dos bebês com menos de 2 meses, 16% dos de 2 a 11 meses e 14% dos adultos com 65 anos ou mais. Os menores de 2 meses foram cerca de 1% dos casos, 1 em 5 internações e metade das internações em UTI; 39% deles foram para a UTI e 88% não tinham doença de base. 68% das mães desses bebês não tomaram dTpa até 2 semanas antes do parto. Crianças com vacina atrasada tiveram 2,4 vezes mais risco de internação. Sete mortes: três bebês e quatro adultos acima de 60 anos.",
+   "relevancia": 3,
    "preprint": false,
-   "url": "https://doi.org/10.1056/NEJMoa2600885",
-   "porque": "profilaxia de contactantes com olhar para resistência, tema que você mais votou; ensaio grande, mas em cenário endêmico, longe da rotina de SP"
+   "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a3.htm",
+   "porque": "dado direto para pediatria, maternidade e orientação de dTpa na gestação"
   },
   {
-   "id": "a1211-3",
-   "dia": true,
-   "semana": false,
-   "tema": "Respiratórios",
-   "fonte": "Clin Microbiol Infect",
-   "tipo": "Coorte retrospectiva multicêntrica (3 UTIs europeias)",
-   "titulo": "Reativação de HSV-1 e CMV no pulmão do paciente ventilado com COVID-19 ou influenza grave aumenta o risco de morte",
-   "resumo": "Adultos em ventilação mecânica por pneumonia por COVID-19 ou influenza, soropositivos e com lavado broncoalveolar. HSV-1 detectado no lavado em 250 de 492 (51%) e CMV em 144 de 379 (38%). HSV-1 se associou a mais cultura bacteriana positiva e a aspergilose associada à ventilação; CMV, só à aspergilose. Mortalidade em 90 dias: HR ajustado de 1,52 (IC 95% 1,12 a 2,06) para HSV-1 e 1,88 (1,34 a 2,62) para CMV. Carga de HSV-1 subindo mais rápido nos que morreram; a de CMV não mudou com o desfecho.",
-   "relevancia": 2,
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.cmi.2026.12.004",
-   "porque": "tema Respiratórios, com a COVID-19 em alta em SP; ajuda a pensar quando pesquisar herpesvírus no lavado do paciente grave na UTI"
-  },
-  {
-   "id": "a1211-4",
+   "id": "a1216-3",
    "dia": true,
    "semana": false,
    "tema": "Micoses",
    "fonte": "Clin Infect Dis",
-   "tipo": "Comunicação breve (coorte hospitalar nos EUA)",
-   "titulo": "Meningite criptocócica em quem não tem HIV nem transplante: indução com anfotericina B dura em mediana 14 dias",
-   "resumo": "978 pacientes internados nos EUA, sem HIV e sem transplante. A indução com anfotericina B durou em mediana 14 dias (IIQ 7 a 19), com grande variação entre os casos. Cursos mais longos se ligaram sobretudo à gravidade neurológica e ao manejo da pressão intracraniana, não ao tipo de hospedeiro.",
+   "tipo": "Análise de dois ensaios de registro (FDA)",
+   "titulo": "Aspergilose invasiva: desfecho DOOR não mostra diferença entre isavuconazol, posaconazol e voriconazol",
+   "resumo": "Pesquisadores da FDA aplicaram um desfecho ordinal (DOOR), que junta morte, falta de resposta clínica, complicações infecciosas, eventos adversos graves e suspensão por toxicidade, aos ensaios de fase 3 de isavuconazol e posaconazol contra voriconazol. Probabilidade DOOR do braço novo: isavuconazol 54,3% no dia 42 (IC 95% 49,6 a 59,0) e posaconazol 50,1% (45,6 a 54,7), sem diferença significativa. Sinal de menos suspensões por toxicidade com isavuconazol até o dia 84.",
    "relevancia": 2,
    "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag784",
-   "porque": "tema Micoses, que você marcou como útil; grupo de pacientes em que as diretrizes têm pouca evidência sobre a duração da indução"
+   "url": "https://doi.org/10.1093/cid/ciag789",
+   "porque": "tema Micoses, que você marcou como útil; reforça que a escolha do azólico na aspergilose pesa mais na tolerância"
   },
   {
-   "id": "a1211-5",
+   "id": "a1216-4",
    "dia": true,
    "semana": false,
    "tema": "HIV e IST",
    "fonte": "Clin Infect Dis",
-   "tipo": "Comunicação breve (2 casos)",
-   "titulo": "Duas infecções por HIV apesar de um ano de cabotegravir injetável em dia na PrEP",
-   "resumo": "Dois casos de infecção por HIV em pessoas com um ano de cabotegravir de longa ação aplicado a cada dois meses, sem atraso documentado. O diagnóstico foi difícil nos dois. Os vírus tinham características parecidas e não tinham as mutações de resistência à integrase esperadas.",
+   "tipo": "Análise secundária de ensaio randomizado (ANRS DOXYVAC)",
+   "titulo": "Doxi-PEP reduz o rendimento da cultura de gonococo na urina, o que atrapalha a vigilância de resistência",
+   "resumo": "12.479 amostras de 545 HSH em PrEP, testadas a cada 3 meses. NAAT positivo para gonococo em 678 (5,4%), mas a cultura cresceu em só 15,3% delas: 25,4% no ânus, 25,9% na urina e 5,5% na faringe. Com doxi-PEP, a cultura positiva em urina NAAT positiva caiu de 50,0% para 10,7%; no ânus e na faringe não mudou. Menos isolados significa menos teste de sensibilidade.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag783",
+   "porque": "doxi-PEP entra na discussão do ambulatório de PrEP; impacto na vigilância de resistência do gonococo"
+  },
+  {
+   "id": "a1216-5",
+   "dia": true,
+   "semana": false,
+   "tema": "Zoonoses",
+   "fonte": "CDC (MMWR)",
+   "tipo": "Relato de investigação de saúde pública",
+   "titulo": "Antraz após necropsia de vaca em Utah: profilaxia em cinco trabalhadores, sem nenhum caso",
+   "resumo": "Necropsia feita sem suspeita de antraz, com equipe só de macacão e luvas; PCR confirmou B. anthracis virulento (Ct 16). Cinco expostos (quatro com possível exposição inalatória) começaram antibiótico em até um dia: doxiciclina ou ciprofloxacino por 42 a 60 dias com 2 doses de vacina, ou 10 dias de doxiciclina só para exposição cutânea. Nenhum adoeceu e não houve evento adverso. Bacilos atipicamente longos (6 a 10 μm) atrasaram a suspeita.",
    "relevancia": 1,
    "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag788",
-   "porque": "item de exploração: tema HIV e IST, ainda sem votos seus; relevante com a chegada do cabotegravir injetável à PrEP"
+   "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a1.htm",
+   "porque": "item de exploração (tema com pouco peso); roteiro prático de profilaxia pós-exposição ao antraz"
+  },
+  {
+   "id": "a1216-6",
+   "dia": true,
+   "semana": false,
+   "tema": "Hepatites",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte retrospectiva com dados de plano de saúde (778.310 gestações, EUA)",
+   "titulo": "Hepatite C na gestação: triagem subiu para 74%, mas menos de 14% tratam em 2 anos",
+   "resumo": "Gestações com nascido vivo de 2016 a 2023 em plano de saúde privado nos EUA. A triagem de HCV na gestação passou de 19,0% (2016) para 73,6% (2024). 1,1% das triadas tinham diagnóstico de HCV. Antiviral de ação direta na gestação em 0,3%, e menos de 14% começaram tratamento em até 24 meses depois do parto. Estudo financiado pela Gilead.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag678",
+   "porque": "mostra onde a cascata de cuidado se perde: o encaminhamento depois do parto"
+  },
+  {
+   "id": "a1216-7",
+   "dia": true,
+   "semana": false,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Revisão sistemática",
+   "titulo": "Duração do antibiótico na faringite estreptocócica em crianças: meta-análise dose-resposta por duração",
+   "resumo": "Revisão sistemática com meta-análise que modela o efeito de cada dia a mais de antibiótico na faringite por estreptococo do grupo A em crianças, em vez de comparar só curso curto contra 10 dias. Publicada em 14/12; o resumo com os números ainda não estava nas bases abertas na consulta desta manhã.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.007",
+   "porque": "revisão do dia; ajuda a discutir cursos mais curtos no programa de antimicrobianos"
   }
  ],
  "diretrizes": [
+  {
+   "id": "d1216-1",
+   "orgao": "ESCMID",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "14 dez",
+   "titulo": "Diretriz ESCMID/ESOT: vacinação do adulto receptor de transplante de órgão sólido",
+   "mudancas": [
+    "Diretriz conjunta da ESCMID e da sociedade europeia de transplante, publicada no CMI",
+    "Recomendações por vacina, antes e depois do transplante, estão no texto completo (resumo ainda não disponível nas bases abertas)"
+   ],
+   "impacto": "Ambulatório de pré e pós-transplante e calendário vacinal do imunossuprimido",
+   "url": "https://doi.org/10.1016/j.cmi.2026.07.015"
+  },
+  {
+   "id": "d1216-2",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "red",
+   "data": "8 dez",
+   "titulo": "NT nº 86/2026-CGARB: prevenção e investigação de epizootias em primatas para reduzir a febre amarela humana",
+   "mudancas": [
+    "Agir diante de qualquer primata doente ou morto sem esperar resultado de laboratório: buscar não vacinados no local e em áreas rurais e de mata, e casos febris dos 15 dias anteriores",
+    "Vacinar quem não tem vacina, comprovante ou esquema completo; meta de 95% de cobertura",
+    "Notificação imediata, em até 24 h da suspeita, no SISS-Geo e no Sinan"
+   ],
+   "impacto": "Vigilância e vacinação de febre amarela; 11 dos 15 casos humanos do país em 2026 foram em SP (OPAS)",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-86-2026.pdf/view"
+  },
   {
    "id": "d1208-1",
    "orgao": "IDSA",
@@ -190,9 +247,9 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP. Dengue e chikungunya na SE 48 (29 nov a 5 dez), última publicada pelo InfoDengue (consulta em 11/12). Vírus respiratórios no InfoGripe da SE 47: o boletim da SE 48 não estava disponível na consulta de hoje. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Dengue segue no nível laranja em SP; COVID-19 em alta",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 29 a 48 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 48. A SE 48 é estimativa (nowcast, IC 958 a 6.167 casos) e pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 11/12.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 48 (29 nov a 5 dez), ainda a última publicada pelo InfoDengue (consulta em 16/12). Vírus respiratórios pelo InfoGripe de 11/12 (dados até a SE 48) e pelo informe do Ministério da Saúde da SE 48. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue segue no nível laranja em SP; COVID-19 já responde por 58% das mortes por SRAG",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 29 a 48 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 48. A SE 48 é estimativa (nowcast, IC 958 a 6.167 casos) e pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 16/12.",
   "serie": {
    "inicioSE": 29,
    "limiar": null,
@@ -242,7 +299,7 @@
     "unidade": "",
     "nivel": "Atenção",
     "classe": "amb",
-    "nota": "29,8% dos positivos e 50,4% dos óbitos com vírus em 4 semanas; alta em SP · InfoGripe SE 47"
+    "nota": "35,7% dos casos e 58% dos óbitos de SRAG com vírus em 4 semanas; SP com positividade acima de 25% e alta em síndrome gripal · InfoGripe e MS, SE 48"
    },
    {
     "nome": "SRAG por influenza",
@@ -250,7 +307,7 @@
     "unidade": "",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "5,7% (A) e 2,9% (B) dos positivos no país em 4 semanas · InfoGripe"
+    "nota": "7,2% (A) e 2,9% (B) dos positivos no país em 4 semanas; influenza A em leve alta há 5 semanas · InfoGripe e MS, SE 48"
    },
    {
     "nome": "SRAG por VSR",
@@ -258,15 +315,15 @@
     "unidade": "",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "queda ou estabilidade; 6,2% dos positivos · InfoGripe"
+    "nota": "em queda, perto do mínimo; 5,6% dos positivos · InfoGripe SE 48"
    },
    {
     "nome": "Rinovírus",
-    "valor": "38,9%",
+    "valor": "35,5%",
     "unidade": "dos positivos",
     "nivel": "Predomina",
     "classe": "ok",
-    "nota": "vírus mais frequente em SRAG nas últimas 4 semanas · InfoGripe"
+    "nota": "segundo vírus mais frequente em SRAG, puxa a alta em menores de 2 anos · InfoGripe SE 48"
    },
    {
     "nome": "Sarampo",
@@ -298,6 +355,15 @@
    "url": "https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf"
   },
   {
+   "id": "s1216-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Dengue no Peru e no Equador em alta com o El Niño",
+   "fontes": "OPAS",
+   "motivo": "Peru com 125.811 casos e 154 mortes até a SE 46 (alta de 250% nos casos frente a 2025) e Equador com 52.134 casos. O El Niño deve ter o pico agora e seguir forte até fevereiro. País vizinho com voos diretos para SP; no Brasil, a OPAS vê aumentos locais de dengue e chikungunya e conta 15 casos de febre amarela, 11 em SP.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/phsa-elnino-regional-update-8dec-2026-por.pdf"
+  },
+  {
    "id": "s1207-2",
    "risco": "Médio",
    "classe": "amb",
@@ -319,9 +385,9 @@
    "id": "s1208-2",
    "risco": "Médio",
    "classe": "amb",
-   "titulo": "Sarampo nos EUA: 6.943 casos e 12 mortes em 2026, e alerta HAN antes das viagens de fim de ano",
+   "titulo": "Sarampo nos EUA: 7.828 casos e 17 mortes em 2026",
    "fontes": "CDC, Ministério da Saúde",
-   "motivo": "Maior número de casos em cerca de 35 anos, em 47 jurisdições e 43 surtos novos; 95% dos casos ligados a surto (CDC, dados até 3/12). O Ministério da Saúde já alertou para quem viajou ao Peru em novembro. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
+   "motivo": "Dados do CDC até 10/12: 44 surtos em 47 jurisdições, 96% dos casos ligados a surto; Wisconsin passou a Pensilvânia como estado com mais casos. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
    "url": "https://www.cdc.gov/measles/data-research/index.html"
   },
   {
@@ -337,10 +403,10 @@
    "id": "s1207-3",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC segue como emergência de saúde pública internacional",
-   "fontes": "OMS",
-   "motivo": "Recomendações temporárias atualizadas pela OMS no fim de novembro: avaliar viajantes possivelmente expostos, sem restringir voos, e reforçar a prevenção de transmissão em serviços de saúde. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
-   "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: 13.309 casos confirmados e 6.639 mortes",
+   "fontes": "CDC",
+   "motivo": "Dados do CDC até 13/12, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos fora da RDC e de Uganda). Combates chegaram a um campo de deslocados em Ituri. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
   },
   {
    "id": "s1207-4",
