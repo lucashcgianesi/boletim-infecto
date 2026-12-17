@@ -1,125 +1,140 @@
 {
- "data": "2026-12-16",
- "dataExtenso": "Quarta, 16 de dezembro de 2026",
+ "data": "2026-12-17",
+ "dataExtenso": "Quinta, 17 de dezembro de 2026",
  "se": 50,
  "destaques": [
   {
    "nivel": "a",
-   "titulo": "Febre amarela: Ministério da Saúde publica nota sobre epizootias em primatas,",
-   "texto": "com ação imediata diante de macaco doente ou morto, sem esperar o laboratório, busca de não vacinados e notificação em até 24 h. A OPAS conta 15 casos humanos no Brasil em 2026, 11 deles em São Paulo."
+   "titulo": "Rotavírus em bebês internados: o Ministério da Saúde amplia as idades para vacinar na UTI neonatal e na pediatria,",
+   "texto": "com 1ª dose até 11 meses e 29 dias e 2ª até 23 meses e 29 dias (NT 130/2026), idade cronológica no prematuro. A vacina sai nas fezes: a nota pede higiene das mãos e manejo de fraldas com a CCIH."
   },
   {
    "nivel": "a",
-   "titulo": "Coqueluche grave nos EUA: bebês com menos de 2 meses são 1% dos casos e metade das internações em UTI,",
-   "texto": "segundo o MMWR (2016 a 2024). 68% das mães desses bebês internados não tomaram dTpa na gestação. Reforço para a dTpa em toda gestante."
+   "titulo": "Dengue segue no nível laranja na cidade de SP pela 5ª semana seguida,",
+   "texto": "com 16,7 casos por 100 mil na SE 49 (6 a 12/12), estimativa do InfoDengue que ainda pode subir. Chikungunya voltou ao verde."
   },
   {
-   "nivel": "a",
-   "titulo": "Dengue no Peru: casos 250% acima de 2025, com o El Niño no pico,",
-   "texto": "segundo a OPAS: 125.811 casos e 154 mortes até a SE 46, e chuva acima do normal prevista até fevereiro. País vizinho com voos diretos para SP, onde a dengue segue no nível laranja do InfoDengue (SE 48)."
+   "nivel": "i",
+   "titulo": "Ceftolozana-tazobactam com metronidazol empata com meropenem na infecção intra-abdominal complicada,",
+   "texto": "mas meta-análise de 7 ensaios (3.765 pacientes) achou mais eventos graves (RR 1,21) e mais mortes (RR 1,33). Os autores pedem cautela na leitura."
   }
  ],
  "artigos": [
   {
-   "id": "a1216-1",
-   "dia": true,
-   "semana": false,
-   "tema": "IRAS",
-   "fonte": "Clin Microbiol Infect",
-   "tipo": "Ensaio de não inferioridade antes e depois, prospectivo e multicêntrico (UTIs)",
-   "titulo": "Precaução de contato contra precaução padrão para Gram-negativos multirresistentes na UTI",
-   "resumo": "Ensaio prospectivo em várias UTIs que comparou manter a precaução de contato com usar só a precaução padrão em pacientes com bactérias Gram-negativas multirresistentes, medindo a transmissão. Publicado hoje (16/12); o resumo com os números ainda não estava nas bases abertas na consulta desta manhã. Vale abrir o artigo.",
-   "relevancia": 3,
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.cmi.2026.12.009",
-   "porque": "tema IRAS, que você marcou como útil; decisão de rotina da CCIH sobre isolamento de MDR-GN"
-  },
-  {
-   "id": "a1216-2",
-   "dia": true,
-   "semana": false,
-   "tema": "Vacinas",
-   "fonte": "CDC (MMWR)",
-   "tipo": "Vigilância ampliada em 7 estados dos EUA, 2016 a 2024",
-   "titulo": "Coqueluche grave: bebês com menos de 2 meses concentram metade das internações em UTI",
-   "resumo": "427 de 12.002 casos (4%) foram internados. Internação em 62% dos bebês com menos de 2 meses, 16% dos de 2 a 11 meses e 14% dos adultos com 65 anos ou mais. Os menores de 2 meses foram cerca de 1% dos casos, 1 em 5 internações e metade das internações em UTI; 39% deles foram para a UTI e 88% não tinham doença de base. 68% das mães desses bebês não tomaram dTpa até 2 semanas antes do parto. Crianças com vacina atrasada tiveram 2,4 vezes mais risco de internação. Sete mortes: três bebês e quatro adultos acima de 60 anos.",
-   "relevancia": 3,
-   "preprint": false,
-   "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a3.htm",
-   "porque": "dado direto para pediatria, maternidade e orientação de dTpa na gestação"
-  },
-  {
-   "id": "a1216-3",
-   "dia": true,
-   "semana": false,
-   "tema": "Micoses",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Análise de dois ensaios de registro (FDA)",
-   "titulo": "Aspergilose invasiva: desfecho DOOR não mostra diferença entre isavuconazol, posaconazol e voriconazol",
-   "resumo": "Pesquisadores da FDA aplicaram um desfecho ordinal (DOOR), que junta morte, falta de resposta clínica, complicações infecciosas, eventos adversos graves e suspensão por toxicidade, aos ensaios de fase 3 de isavuconazol e posaconazol contra voriconazol. Probabilidade DOOR do braço novo: isavuconazol 54,3% no dia 42 (IC 95% 49,6 a 59,0) e posaconazol 50,1% (45,6 a 54,7), sem diferença significativa. Sinal de menos suspensões por toxicidade com isavuconazol até o dia 84.",
-   "relevancia": 2,
-   "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag789",
-   "porque": "tema Micoses, que você marcou como útil; reforça que a escolha do azólico na aspergilose pesa mais na tolerância"
-  },
-  {
-   "id": "a1216-4",
-   "dia": true,
-   "semana": false,
-   "tema": "HIV e IST",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Análise secundária de ensaio randomizado (ANRS DOXYVAC)",
-   "titulo": "Doxi-PEP reduz o rendimento da cultura de gonococo na urina, o que atrapalha a vigilância de resistência",
-   "resumo": "12.479 amostras de 545 HSH em PrEP, testadas a cada 3 meses. NAAT positivo para gonococo em 678 (5,4%), mas a cultura cresceu em só 15,3% delas: 25,4% no ânus, 25,9% na urina e 5,5% na faringe. Com doxi-PEP, a cultura positiva em urina NAAT positiva caiu de 50,0% para 10,7%; no ânus e na faringe não mudou. Menos isolados significa menos teste de sensibilidade.",
-   "relevancia": 2,
-   "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag783",
-   "porque": "doxi-PEP entra na discussão do ambulatório de PrEP; impacto na vigilância de resistência do gonococo"
-  },
-  {
-   "id": "a1216-5",
-   "dia": true,
-   "semana": false,
-   "tema": "Zoonoses",
-   "fonte": "CDC (MMWR)",
-   "tipo": "Relato de investigação de saúde pública",
-   "titulo": "Antraz após necropsia de vaca em Utah: profilaxia em cinco trabalhadores, sem nenhum caso",
-   "resumo": "Necropsia feita sem suspeita de antraz, com equipe só de macacão e luvas; PCR confirmou B. anthracis virulento (Ct 16). Cinco expostos (quatro com possível exposição inalatória) começaram antibiótico em até um dia: doxiciclina ou ciprofloxacino por 42 a 60 dias com 2 doses de vacina, ou 10 dias de doxiciclina só para exposição cutânea. Nenhum adoeceu e não houve evento adverso. Bacilos atipicamente longos (6 a 10 μm) atrasaram a suspeita.",
-   "relevancia": 1,
-   "preprint": false,
-   "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a1.htm",
-   "porque": "item de exploração (tema com pouco peso); roteiro prático de profilaxia pós-exposição ao antraz"
-  },
-  {
-   "id": "a1216-6",
-   "dia": true,
-   "semana": false,
-   "tema": "Hepatites",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Coorte retrospectiva com dados de plano de saúde (778.310 gestações, EUA)",
-   "titulo": "Hepatite C na gestação: triagem subiu para 74%, mas menos de 14% tratam em 2 anos",
-   "resumo": "Gestações com nascido vivo de 2016 a 2023 em plano de saúde privado nos EUA. A triagem de HCV na gestação passou de 19,0% (2016) para 73,6% (2024). 1,1% das triadas tinham diagnóstico de HCV. Antiviral de ação direta na gestação em 0,3%, e menos de 14% começaram tratamento em até 24 meses depois do parto. Estudo financiado pela Gilead.",
-   "relevancia": 1,
-   "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag678",
-   "porque": "mostra onde a cascata de cuidado se perde: o encaminhamento depois do parto"
-  },
-  {
-   "id": "a1216-7",
+   "id": "a1217-1",
    "dia": true,
    "semana": false,
    "tema": "Resistência antimicrobiana",
-   "fonte": "Clin Microbiol Infect",
-   "tipo": "Revisão sistemática",
-   "titulo": "Duração do antibiótico na faringite estreptocócica em crianças: meta-análise dose-resposta por duração",
-   "resumo": "Revisão sistemática com meta-análise que modela o efeito de cada dia a mais de antibiótico na faringite por estreptococo do grupo A em crianças, em vez de comparar só curso curto contra 10 dias. Publicada em 14/12; o resumo com os números ainda não estava nas bases abertas na consulta desta manhã.",
+   "fonte": "BMC Infect Dis (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise de ensaios clínicos",
+   "titulo": "Ceftolozana-tazobactam com metronidazol contra meropenem na infecção intra-abdominal complicada",
+   "resumo": "Sete ensaios randomizados, 3.765 pacientes. Cura clínica igual (RR 0,99; IC 95% 0,96 a 1,02) e erradicação microbiológica igual (RR 0,97). Mais eventos adversos graves (RR 1,21; IC 1,02 a 1,43) e maior mortalidade (RR 1,33; IC 1,04 a 1,70) com ceftolozana-tazobactam. Os autores dizem que o achado não prova causa e pedem cautela.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1186/s12879-026-14414-z",
+   "porque": "tema resistência, que você marcou como útil; ajuda a decidir poupar carbapenêmico na infecção abdominal"
+  },
+  {
+   "id": "a1217-2",
+   "dia": true,
+   "semana": false,
+   "tema": "Vacinas",
+   "fonte": "N Engl J Med",
+   "tipo": "Carta (seguimento de 5 anos de ensaio randomizado)",
+   "titulo": "Vacinas contra ebola Zaire: anticorpos ainda presentes 5 anos depois em adultos e crianças",
+   "resumo": "Seguimento de 5 anos do ensaio PREVAC (1.401 adultos e 1.401 crianças na África Ocidental) com rVSV-ZEBOV (Ervebo), com ou sem reforço, e Ad26.ZEBOV/MVA-BN-Filo. Na versão anterior do estudo, os anticorpos caíram um pouco entre 12 e 24 meses e ficaram estáveis até 60 meses, mais altos com rVSV que com Ad26/MVA. O nível de anticorpo que protege ainda não é conhecido.",
    "relevancia": 2,
    "preprint": false,
-   "url": "https://doi.org/10.1016/j.cmi.2026.12.007",
-   "porque": "revisão do dia; ajuda a discutir cursos mais curtos no programa de antimicrobianos"
+   "url": "https://doi.org/10.1056/NEJMc2609139",
+   "porque": "surto de ebola na RDC em andamento; orienta vacinação de profissionais que viajam para a região"
+  },
+  {
+   "id": "a1217-3",
+   "dia": true,
+   "semana": false,
+   "tema": "Tuberculose",
+   "fonte": "Nature",
+   "tipo": "Estudo de laboratório (descoberta de antibiótico)",
+   "titulo": "Saskemicina: novo antibiótico de bactéria do solo que atinge um ponto inédito do ribossomo da micobactéria",
+   "resumo": "Produzido por um Streptomyces achado num campo agrícola no Canadá, liga-se à subunidade 30S num sítio que nenhum antibiótico de uso clínico usa. Na versão preliminar, era muito potente contra micobactérias, poupava quase toda a microbiota humana testada e não era tóxico para células humanas; agia contra M. tuberculosis em macrófagos, melhor na forma lipossomal. Ainda é pesquisa de bancada, longe da clínica.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1038/s41586-026-11422-6",
+   "porque": "tema tuberculose, que você marcou como útil; nova classe de alvo contra TB"
+  },
+  {
+   "id": "a1217-4",
+   "dia": true,
+   "semana": false,
+   "tema": "Neonatologia",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Ensaio randomizado personalizado (seguimento de neurodesenvolvimento)",
+   "titulo": "Esquemas de antibiótico na sepse neonatal tardia e o neurodesenvolvimento na infância",
+   "resumo": "Ensaio randomizado que comparou esquemas de antibiótico na sepse neonatal de início tardio e seguiu as crianças para avaliar o neurodesenvolvimento. Publicado em 16/12; o resumo com os números ainda não estava nas bases abertas na consulta desta manhã. Vale abrir o artigo.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.008",
+   "porque": "escolha empírica na UTI neonatal, decisão frequente da CCIH"
+  },
+  {
+   "id": "a1217-5",
+   "dia": true,
+   "semana": false,
+   "tema": "Bacteremia",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Análise post hoc de coorte prospectiva",
+   "titulo": "Mulheres chegam mais graves ao diagnóstico de bacteremia por Staphylococcus aureus?",
+   "resumo": "Análise secundária de uma coorte prospectiva que avaliou se o sexo feminino se associa a doença mais grave no momento do diagnóstico da bacteremia por S. aureus. Publicado em 16/12; o resumo ainda não estava nas bases abertas na consulta desta manhã.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.011",
+   "porque": "bacteremia por S. aureus é rotina do infectologista hospitalar; possível viés de reconhecimento"
+  },
+  {
+   "id": "a1217-6",
+   "dia": true,
+   "semana": false,
+   "tema": "Arboviroses",
+   "fonte": "Health Sci Rep (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise",
+   "titulo": "Manifestações neurológicas da dengue: encefalite em 5% nos estudos reunidos",
+   "resumo": "26 estudos, mais de 390 mil participantes. Prevalência combinada: encefalite 5% (IC 95% 3 a 7%), encefalopatia 3%, Guillain-Barré 1%, ADEM 0,2% e AVC 0,24%. Heterogeneidade alta entre estudos; os autores pedem estudos prospectivos com critérios padronizados.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1002/hsr2.73669",
+   "porque": "tema arboviroses, que você marcou como útil; dengue no nível laranja em SP"
+  },
+  {
+   "id": "a1217-7",
+   "dia": true,
+   "semana": false,
+   "tema": "Infecções intestinais",
+   "fonte": "CDC (MMWR)",
+   "tipo": "Vigilância (surtos notificados, 2018 a 2024)",
+   "titulo": "Criptosporidiose nos EUA: 295 surtos em 7 anos, piscinas e contato com gado na frente",
+   "resumo": "3.928 casos, 96 internações e 1 morte. Água respondeu por 57% dos casos (piscinas tratadas em 52 surtos), contato com animais por 30% dos surtos e creches por 42 surtos. Álcool gel não basta: lavar as mãos com água e sabão; afastar quem tem diarreia de piscina por 2 semanas após o fim dos sintomas; peróxido de hidrogênio a 3% na limpeza durante surtos.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://www.cdc.gov/mmwr/volumes/75/ss/ss7509a1.htm",
+   "porque": "orientação prática de controle (álcool gel não inativa Cryptosporidium)"
   }
  ],
  "diretrizes": [
+  {
+   "id": "d1217-1",
+   "orgao": "Ministério da Saúde",
+   "status": "Atualizada",
+   "classe": "red",
+   "data": "15 dez",
+   "titulo": "NT nº 130/2026-CGICI/DPNI: vacina rotavírus em crianças internadas em unidades neonatais e pediátricas",
+   "mudancas": [
+    "Amplia as idades em relação à NT 193/2024: 1ª dose de 1 mês e 15 dias a 11 meses e 29 dias; 2ª dose de 3 meses e 15 dias a 23 meses e 29 dias. No prematuro vale a idade cronológica",
+    "Internação não impede vacinar: avaliar estabilidade clínica, condição intestinal e imunológica e imunossupressores; intervalo de 60 dias (mínimo 30); não repetir dose se vomitar",
+    "Vírus vacinal sai nas fezes: higiene das mãos, manejo de fraldas e limpeza combinados com a CCIH/SCIH"
+   ],
+   "impacto": "Rotina de vacinação na UTI neonatal e pediátrica e protocolo de precauções da CCIH",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-130-2026-cgici-dpni-svsa-ms.pdf/view"
+  },
   {
    "id": "d1216-1",
    "orgao": "ESCMID",
@@ -247,14 +262,13 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP. Dengue e chikungunya na SE 48 (29 nov a 5 dez), ainda a última publicada pelo InfoDengue (consulta em 16/12). Vírus respiratórios pelo InfoGripe de 11/12 (dados até a SE 48) e pelo informe do Ministério da Saúde da SE 48. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Dengue segue no nível laranja em SP; COVID-19 já responde por 58% das mortes por SRAG",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 29 a 48 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 48. A SE 48 é estimativa (nowcast, IC 958 a 6.167 casos) e pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 16/12.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 49 (6 a 12 dez), última publicada pelo InfoDengue (consulta em 17/12). Vírus respiratórios pelo InfoGripe de 11/12 (dados até a SE 48) e pelo informe do Ministério da Saúde da SE 48; o novo InfoGripe sai hoje à tarde. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue no nível laranja em SP pela 5ª semana; COVID-19 ainda lidera as mortes por SRAG",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 30 a 49 (20 semanas). Nível laranja do InfoDengue nas SE 40 a 43 e 45 a 49. A SE 49 é estimativa (nowcast, IC 899 a 6.672 casos) e pode mudar; as SE anteriores foram revisadas para cima. Fonte: InfoDengue (Fiocruz/FGV), consulta em 17/12.",
   "serie": {
-   "inicioSE": 29,
+   "inicioSE": 30,
    "limiar": null,
    "valores": [
-    9.2,
     9.4,
     9.8,
     9.0,
@@ -262,36 +276,37 @@
     8.9,
     8.5,
     7.9,
-    8.2,
-    9.6,
+    8.3,
+    9.8,
     10.8,
-    10.5,
+    10.4,
     11.6,
     12.2,
     10.9,
-    15.1,
-    13.5,
-    16.6,
-    16.7,
-    16.6
+    15.4,
+    13.8,
+    17.5,
+    17.6,
+    17.5,
+    16.7
    ]
   },
   "cards": [
    {
     "nome": "Dengue",
-    "valor": "16,6",
+    "valor": "16,7",
     "unidade": "/100 mil",
     "nivel": "Laranja",
     "classe": "amb",
-    "nota": "SE 48 estimada, cerca de 2.000 casos (IC 958 a 6.167); 535 notificados até agora · InfoDengue"
+    "nota": "SE 49 estimada, cerca de 2.030 casos (IC 899 a 6.672); 473 notificados até agora · InfoDengue"
    },
    {
     "nome": "Chikungunya",
-    "valor": "0,04",
+    "valor": "0,06",
     "unidade": "/100 mil",
-    "nivel": "Amarelo",
-    "classe": "amb",
-    "nota": "5 casos estimados na SE 48; amarelo por clima favorável ao vetor, sem transmissão sustentada · InfoDengue"
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "7 casos estimados na SE 49 (IC 2 a 20); sem transmissão sustentada · InfoDengue"
    },
    {
     "nome": "SRAG por COVID-19",

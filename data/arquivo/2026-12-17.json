@@ -1,0 +1,445 @@
+{
+ "data": "2026-12-17",
+ "dataExtenso": "Quinta, 17 de dezembro de 2026",
+ "se": 50,
+ "destaques": [
+  {
+   "nivel": "a",
+   "titulo": "Rotavírus em bebês internados: o Ministério da Saúde amplia as idades para vacinar na UTI neonatal e na pediatria,",
+   "texto": "com 1ª dose até 11 meses e 29 dias e 2ª até 23 meses e 29 dias (NT 130/2026), idade cronológica no prematuro. A vacina sai nas fezes: a nota pede higiene das mãos e manejo de fraldas com a CCIH."
+  },
+  {
+   "nivel": "a",
+   "titulo": "Dengue segue no nível laranja na cidade de SP pela 5ª semana seguida,",
+   "texto": "com 16,7 casos por 100 mil na SE 49 (6 a 12/12), estimativa do InfoDengue que ainda pode subir. Chikungunya voltou ao verde."
+  },
+  {
+   "nivel": "i",
+   "titulo": "Ceftolozana-tazobactam com metronidazol empata com meropenem na infecção intra-abdominal complicada,",
+   "texto": "mas meta-análise de 7 ensaios (3.765 pacientes) achou mais eventos graves (RR 1,21) e mais mortes (RR 1,33). Os autores pedem cautela na leitura."
+  }
+ ],
+ "artigos": [
+  {
+   "id": "a1217-1",
+   "dia": true,
+   "semana": false,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "BMC Infect Dis (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise de ensaios clínicos",
+   "titulo": "Ceftolozana-tazobactam com metronidazol contra meropenem na infecção intra-abdominal complicada",
+   "resumo": "Sete ensaios randomizados, 3.765 pacientes. Cura clínica igual (RR 0,99; IC 95% 0,96 a 1,02) e erradicação microbiológica igual (RR 0,97). Mais eventos adversos graves (RR 1,21; IC 1,02 a 1,43) e maior mortalidade (RR 1,33; IC 1,04 a 1,70) com ceftolozana-tazobactam. Os autores dizem que o achado não prova causa e pedem cautela.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1186/s12879-026-14414-z",
+   "porque": "tema resistência, que você marcou como útil; ajuda a decidir poupar carbapenêmico na infecção abdominal"
+  },
+  {
+   "id": "a1217-2",
+   "dia": true,
+   "semana": false,
+   "tema": "Vacinas",
+   "fonte": "N Engl J Med",
+   "tipo": "Carta (seguimento de 5 anos de ensaio randomizado)",
+   "titulo": "Vacinas contra ebola Zaire: anticorpos ainda presentes 5 anos depois em adultos e crianças",
+   "resumo": "Seguimento de 5 anos do ensaio PREVAC (1.401 adultos e 1.401 crianças na África Ocidental) com rVSV-ZEBOV (Ervebo), com ou sem reforço, e Ad26.ZEBOV/MVA-BN-Filo. Na versão anterior do estudo, os anticorpos caíram um pouco entre 12 e 24 meses e ficaram estáveis até 60 meses, mais altos com rVSV que com Ad26/MVA. O nível de anticorpo que protege ainda não é conhecido.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1056/NEJMc2609139",
+   "porque": "surto de ebola na RDC em andamento; orienta vacinação de profissionais que viajam para a região"
+  },
+  {
+   "id": "a1217-3",
+   "dia": true,
+   "semana": false,
+   "tema": "Tuberculose",
+   "fonte": "Nature",
+   "tipo": "Estudo de laboratório (descoberta de antibiótico)",
+   "titulo": "Saskemicina: novo antibiótico de bactéria do solo que atinge um ponto inédito do ribossomo da micobactéria",
+   "resumo": "Produzido por um Streptomyces achado num campo agrícola no Canadá, liga-se à subunidade 30S num sítio que nenhum antibiótico de uso clínico usa. Na versão preliminar, era muito potente contra micobactérias, poupava quase toda a microbiota humana testada e não era tóxico para células humanas; agia contra M. tuberculosis em macrófagos, melhor na forma lipossomal. Ainda é pesquisa de bancada, longe da clínica.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1038/s41586-026-11422-6",
+   "porque": "tema tuberculose, que você marcou como útil; nova classe de alvo contra TB"
+  },
+  {
+   "id": "a1217-4",
+   "dia": true,
+   "semana": false,
+   "tema": "Neonatologia",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Ensaio randomizado personalizado (seguimento de neurodesenvolvimento)",
+   "titulo": "Esquemas de antibiótico na sepse neonatal tardia e o neurodesenvolvimento na infância",
+   "resumo": "Ensaio randomizado que comparou esquemas de antibiótico na sepse neonatal de início tardio e seguiu as crianças para avaliar o neurodesenvolvimento. Publicado em 16/12; o resumo com os números ainda não estava nas bases abertas na consulta desta manhã. Vale abrir o artigo.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.008",
+   "porque": "escolha empírica na UTI neonatal, decisão frequente da CCIH"
+  },
+  {
+   "id": "a1217-5",
+   "dia": true,
+   "semana": false,
+   "tema": "Bacteremia",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Análise post hoc de coorte prospectiva",
+   "titulo": "Mulheres chegam mais graves ao diagnóstico de bacteremia por Staphylococcus aureus?",
+   "resumo": "Análise secundária de uma coorte prospectiva que avaliou se o sexo feminino se associa a doença mais grave no momento do diagnóstico da bacteremia por S. aureus. Publicado em 16/12; o resumo ainda não estava nas bases abertas na consulta desta manhã.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.011",
+   "porque": "bacteremia por S. aureus é rotina do infectologista hospitalar; possível viés de reconhecimento"
+  },
+  {
+   "id": "a1217-6",
+   "dia": true,
+   "semana": false,
+   "tema": "Arboviroses",
+   "fonte": "Health Sci Rep (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise",
+   "titulo": "Manifestações neurológicas da dengue: encefalite em 5% nos estudos reunidos",
+   "resumo": "26 estudos, mais de 390 mil participantes. Prevalência combinada: encefalite 5% (IC 95% 3 a 7%), encefalopatia 3%, Guillain-Barré 1%, ADEM 0,2% e AVC 0,24%. Heterogeneidade alta entre estudos; os autores pedem estudos prospectivos com critérios padronizados.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1002/hsr2.73669",
+   "porque": "tema arboviroses, que você marcou como útil; dengue no nível laranja em SP"
+  },
+  {
+   "id": "a1217-7",
+   "dia": true,
+   "semana": false,
+   "tema": "Infecções intestinais",
+   "fonte": "CDC (MMWR)",
+   "tipo": "Vigilância (surtos notificados, 2018 a 2024)",
+   "titulo": "Criptosporidiose nos EUA: 295 surtos em 7 anos, piscinas e contato com gado na frente",
+   "resumo": "3.928 casos, 96 internações e 1 morte. Água respondeu por 57% dos casos (piscinas tratadas em 52 surtos), contato com animais por 30% dos surtos e creches por 42 surtos. Álcool gel não basta: lavar as mãos com água e sabão; afastar quem tem diarreia de piscina por 2 semanas após o fim dos sintomas; peróxido de hidrogênio a 3% na limpeza durante surtos.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://www.cdc.gov/mmwr/volumes/75/ss/ss7509a1.htm",
+   "porque": "orientação prática de controle (álcool gel não inativa Cryptosporidium)"
+  }
+ ],
+ "diretrizes": [
+  {
+   "id": "d1217-1",
+   "orgao": "Ministério da Saúde",
+   "status": "Atualizada",
+   "classe": "red",
+   "data": "15 dez",
+   "titulo": "NT nº 130/2026-CGICI/DPNI: vacina rotavírus em crianças internadas em unidades neonatais e pediátricas",
+   "mudancas": [
+    "Amplia as idades em relação à NT 193/2024: 1ª dose de 1 mês e 15 dias a 11 meses e 29 dias; 2ª dose de 3 meses e 15 dias a 23 meses e 29 dias. No prematuro vale a idade cronológica",
+    "Internação não impede vacinar: avaliar estabilidade clínica, condição intestinal e imunológica e imunossupressores; intervalo de 60 dias (mínimo 30); não repetir dose se vomitar",
+    "Vírus vacinal sai nas fezes: higiene das mãos, manejo de fraldas e limpeza combinados com a CCIH/SCIH"
+   ],
+   "impacto": "Rotina de vacinação na UTI neonatal e pediátrica e protocolo de precauções da CCIH",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-130-2026-cgici-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "id": "d1216-1",
+   "orgao": "ESCMID",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "14 dez",
+   "titulo": "Diretriz ESCMID/ESOT: vacinação do adulto receptor de transplante de órgão sólido",
+   "mudancas": [
+    "Diretriz conjunta da ESCMID e da sociedade europeia de transplante, publicada no CMI",
+    "Recomendações por vacina, antes e depois do transplante, estão no texto completo (resumo ainda não disponível nas bases abertas)"
+   ],
+   "impacto": "Ambulatório de pré e pós-transplante e calendário vacinal do imunossuprimido",
+   "url": "https://doi.org/10.1016/j.cmi.2026.07.015"
+  },
+  {
+   "id": "d1216-2",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "red",
+   "data": "8 dez",
+   "titulo": "NT nº 86/2026-CGARB: prevenção e investigação de epizootias em primatas para reduzir a febre amarela humana",
+   "mudancas": [
+    "Agir diante de qualquer primata doente ou morto sem esperar resultado de laboratório: buscar não vacinados no local e em áreas rurais e de mata, e casos febris dos 15 dias anteriores",
+    "Vacinar quem não tem vacina, comprovante ou esquema completo; meta de 95% de cobertura",
+    "Notificação imediata, em até 24 h da suspeita, no SISS-Geo e no Sinan"
+   ],
+   "impacto": "Vigilância e vacinação de febre amarela; 11 dos 15 casos humanos do país em 2026 foram em SP (OPAS)",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-86-2026.pdf/view"
+  },
+  {
+   "id": "d1208-1",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "7 dez",
+   "titulo": "Diretriz IDSA 2026: antivirais para COVID-19 leve a moderada em lactentes, crianças e adolescentes",
+   "mudancas": [
+    "Alto risco de progressão: recomenda nirmatrelvir/ritonavir (12 a 17 anos) ou remdesivir (qualquer idade) em vez de nenhum antiviral (forte, certeza moderada)",
+    "Vários fatores de risco intermediário: sugere antiviral; lactente com qualquer fator de risco: sugere remdesivir (condicional, certeza baixa)",
+    "Sem fator de risco, ou só um em crianças e adolescentes: sugere não usar antiviral (condicional)"
+   ],
+   "impacto": "Pronto-socorro e internação pediátrica com a COVID-19 em alta em SP",
+   "url": "https://doi.org/10.1093/cid/ciag616"
+  },
+  {
+   "id": "d1208-2",
+   "orgao": "CDC",
+   "status": "Atualizada",
+   "classe": "amb",
+   "data": "4 dez",
+   "titulo": "Alerta HAN 00534: sarampo nos EUA antes das viagens de fim de ano",
+   "mudancas": [
+    "6.943 casos em 2026 em 47 jurisdições, maior número em cerca de 35 anos; EUA perderam o status de eliminação (OPAS, novembro)",
+    "Suspeita: isolamento em quarto com pressão negativa ou porta fechada, respirador para a equipe, RT-PCR de swab NP ou OP e notificação imediata",
+    "Pós-exposição: vacina tríplice viral em até 72 h ou imunoglobulina em até 6 dias; vacinar viajantes pelo menos 2 semanas antes"
+   ],
+   "impacto": "Pronto-socorro e CCIH: febre com exantema em quem volta dos EUA",
+   "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+  },
+  {
+   "id": "d2",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "30 nov",
+   "titulo": "Consenso IDSA 2026: tratamento antifúngico inicial da histoplasmose grave em adultos, crianças e gestantes",
+   "mudancas": [
+    "Documento de consenso publicado no Clin Infect Dis; doses e duração da indução estão no texto"
+   ],
+   "impacto": "Histoplasmose disseminada no HIV avançado e no imunossuprimido",
+   "url": "https://doi.org/10.1093/cid/ciag632"
+  },
+  {
+   "id": "d7",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "2 dez",
+   "titulo": "NT nº 87/2026: áreas prioritárias para vigilância e vacinação de febre amarela, julho de 2026 a junho de 2027",
+   "mudancas": [
+    "Classificação feita pelo grupo de modelagem de febre amarela (GRUMFA); a lista de áreas está no PDF"
+   ],
+   "impacto": "Orientação de vacina para viajantes e vigilância de epizootias",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-87-2026.pdf/view"
+  },
+  {
+   "id": "d8",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "1 dez",
+   "titulo": "NT Conjunta nº 10/2026 DATHI/DPNI/SVSA: ampliação da vacina HPV quadrivalente",
+   "mudancas": [
+    "Pessoas vivendo com HIV/aids e usuários de PrEP acima de 45 anos passam a poder receber a vacina HPV no SUS",
+    "Esquema e data de início estão no PDF da nota"
+   ],
+   "impacto": "Ambulatório de HIV e PrEP",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "id": "d9",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "ok",
+   "data": "20 nov",
+   "titulo": "Diretriz IDSA 2026: prevenção de aspergilose invasiva em transplante de órgão sólido",
+   "mudancas": [
+    "Publicada em partes: pulmão e coração; fígado, rim e pâncreas"
+   ],
+   "impacto": "Profilaxia antifúngica no transplante",
+   "url": "https://doi.org/10.1093/cid/ciag430"
+  },
+  {
+   "id": "d10",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "17 nov",
+   "titulo": "NT Conjunta nº 405/2026: alerta de sarampo para viajantes aos eventos da visita do Papa ao Peru",
+   "mudancas": [
+    "Recomendações de prevenção, vigilância e resposta para quem viajou ao Peru entre 11 e 17 de novembro"
+   ],
+   "impacto": "Atenção a exantema febril com viagem recente ao Peru",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4052026-cgvdi-cgici-dpni-svsa-ms.pdf/view"
+  }
+ ],
+ "painel": {
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 49 (6 a 12 dez), última publicada pelo InfoDengue (consulta em 17/12). Vírus respiratórios pelo InfoGripe de 11/12 (dados até a SE 48) e pelo informe do Ministério da Saúde da SE 48; o novo InfoGripe sai hoje à tarde. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue no nível laranja em SP pela 5ª semana; COVID-19 ainda lidera as mortes por SRAG",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 30 a 49 (20 semanas). Nível laranja do InfoDengue nas SE 40 a 43 e 45 a 49. A SE 49 é estimativa (nowcast, IC 899 a 6.672 casos) e pode mudar; as SE anteriores foram revisadas para cima. Fonte: InfoDengue (Fiocruz/FGV), consulta em 17/12.",
+  "serie": {
+   "inicioSE": 30,
+   "limiar": null,
+   "valores": [
+    9.4,
+    9.8,
+    9.0,
+    10.4,
+    8.9,
+    8.5,
+    7.9,
+    8.3,
+    9.8,
+    10.8,
+    10.4,
+    11.6,
+    12.2,
+    10.9,
+    15.4,
+    13.8,
+    17.5,
+    17.6,
+    17.5,
+    16.7
+   ]
+  },
+  "cards": [
+   {
+    "nome": "Dengue",
+    "valor": "16,7",
+    "unidade": "/100 mil",
+    "nivel": "Laranja",
+    "classe": "amb",
+    "nota": "SE 49 estimada, cerca de 2.030 casos (IC 899 a 6.672); 473 notificados até agora · InfoDengue"
+   },
+   {
+    "nome": "Chikungunya",
+    "valor": "0,06",
+    "unidade": "/100 mil",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "7 casos estimados na SE 49 (IC 2 a 20); sem transmissão sustentada · InfoDengue"
+   },
+   {
+    "nome": "SRAG por COVID-19",
+    "valor": "Em alta",
+    "unidade": "",
+    "nivel": "Atenção",
+    "classe": "amb",
+    "nota": "35,7% dos casos e 58% dos óbitos de SRAG com vírus em 4 semanas; SP com positividade acima de 25% e alta em síndrome gripal · InfoGripe e MS, SE 48"
+   },
+   {
+    "nome": "SRAG por influenza",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "7,2% (A) e 2,9% (B) dos positivos no país em 4 semanas; influenza A em leve alta há 5 semanas · InfoGripe e MS, SE 48"
+   },
+   {
+    "nome": "SRAG por VSR",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "em queda, perto do mínimo; 5,6% dos positivos · InfoGripe SE 48"
+   },
+   {
+    "nome": "Rinovírus",
+    "valor": "35,5%",
+    "unidade": "dos positivos",
+    "nivel": "Predomina",
+    "classe": "ok",
+    "nota": "segundo vírus mais frequente em SRAG, puxa a alta em menores de 2 anos · InfoGripe SE 48"
+   },
+   {
+    "nome": "Sarampo",
+    "valor": "41",
+    "unidade": "casos no estado em 2026",
+    "nivel": "Surto encerrado",
+    "classe": "ok",
+    "nota": "encerrado em 24/11 após 12 semanas sem casos · SES-SP"
+   }
+  ]
+ },
+ "surtos": [
+  {
+   "id": "s1208-1",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Mpox: 2.371 casos confirmados no Brasil em 2026, mais que o dobro de 2025, e duas mortes",
+   "fontes": "Ministério da Saúde",
+   "motivo": "Dados do Ministério da Saúde até 7/12: 2.371 casos em 2026 contra 1.081 em todo o ano de 2025, com SP e Rio na frente. Clado Ib já circula no país (43 casos até a SE 46, segundo a OPAS). Pedir PCR em lesão suspeita, oferecer teste de HIV e a segunda dose da vacina a quem tem indicação.",
+   "url": "https://www.jornaldocomercio.com/geral/2026/12/1273455-casos-confirmados-de-mpox-no-brasil-mais-que-dobram-em-2026.html"
+  },
+  {
+   "id": "s2",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Enterobacterales com duas ou três carbapenemases se espalham na América Latina",
+   "fontes": "OPAS",
+   "motivo": "KPC + NDM já estabelecida na região e cepa com KPC, NDM, OXA-181 e mcr-8 no Equador. Transferências entre hospitais e pacientes vindos de países vizinhos trazem o risco para dentro da UTI.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf"
+  },
+  {
+   "id": "s1216-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Dengue no Peru e no Equador em alta com o El Niño",
+   "fontes": "OPAS",
+   "motivo": "Peru com 125.811 casos e 154 mortes até a SE 46 (alta de 250% nos casos frente a 2025) e Equador com 52.134 casos. O El Niño deve ter o pico agora e seguir forte até fevereiro. País vizinho com voos diretos para SP; no Brasil, a OPAS vê aumentos locais de dengue e chikungunya e conta 15 casos de febre amarela, 11 em SP.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/phsa-elnino-regional-update-8dec-2026-por.pdf"
+  },
+  {
+   "id": "s1207-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Arboviroses: OMS vê risco global moderado e alerta para o El Niño",
+   "fontes": "OMS",
+   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. Chuva e calor do El Niño podem aumentar o Aedes no verão. Em SP a dengue voltou ao nível laranja do InfoDengue na SE 48, antes do pico do verão.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+  },
+  {
+   "id": "s3",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "COVID-19: OMS monitora a variante PJ.2.1, em alta nos EUA e Canadá",
+   "fontes": "OMS",
+   "motivo": "SRAG por COVID-19 já sobe em SP. A PJ.2.1 (linhagem JN.1) liga melhor ao receptor ACE2 mas não parece escapar mais da imunidade; OMS classifica o risco adicional como baixo.",
+   "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+  },
+  {
+   "id": "s1208-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Sarampo nos EUA: 7.828 casos e 17 mortes em 2026",
+   "fontes": "CDC, Ministério da Saúde",
+   "motivo": "Dados do CDC até 10/12: 44 surtos em 47 jurisdições, 96% dos casos ligados a surto; Wisconsin passou a Pensilvânia como estado com mais casos. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
+   "url": "https://www.cdc.gov/measles/data-research/index.html"
+  },
+  {
+   "id": "s1209-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Gripe sazonal acelera nos EUA: 30 estados com atividade alta ou muito alta",
+   "fontes": "CDC (FluView)",
+   "motivo": "Na semana anterior, a positividade subiu de 11,8% para 16,9% e as internações de 3,5 para 5,5 por 100 mil, com 30 estados em atividade alta ou muito alta. Viajantes voltando do hemisfério norte nas festas podem trazer influenza fora da nossa sazonalidade.",
+   "url": "https://www.cdc.gov/fluview/surveillance/index.html"
+  },
+  {
+   "id": "s1207-3",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: 13.309 casos confirmados e 6.639 mortes",
+   "fontes": "CDC",
+   "motivo": "Dados do CDC até 13/12, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos fora da RDC e de Uganda). Combates chegaram a um campo de deslocados em Ituri. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+  },
+  {
+   "id": "s1207-4",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Febre hemorrágica por vírus Chapare na Bolívia: 13 casos e 6 óbitos em 2026",
+   "fontes": "OPAS",
+   "motivo": "País vizinho, mas os casos estão em La Paz e sem transmissão a profissionais de saúde neste surto. Lembrar em febre hemorrágica com exposição rural a roedores.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026124pheepiupdatearenavirushemorrhagicfeversfinalen.pdf"
+  },
+  {
+   "id": "s6",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Influenza aviária H5N1: OPAS alerta para o período de maior risco nas Américas",
+   "fontes": "OPAS",
+   "motivo": "Casos humanos em trabalhadores de laticínios nos EUA já passam o total de 2025, sem transmissão entre pessoas. A migração de aves do hemisfério norte para a América do Sul começa agora. Perguntar exposição a aves e animais em síndrome gripal grave.",
+   "url": "https://www.paho.org/en/documents/epiemiological-alert-epidemiological-alert-avian-influenza-ah5n1-americas-region-24"
+  }
+ ]
+}
