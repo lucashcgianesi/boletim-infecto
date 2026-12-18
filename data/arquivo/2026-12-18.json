@@ -1,0 +1,419 @@
+{
+ "data": "2026-12-18",
+ "dataExtenso": "Sexta, 18 de dezembro de 2026",
+ "se": 50,
+ "destaques": [
+  {
+   "nivel": "a",
+   "titulo": "Oseltamivir não reduziu mortes na UTI e pode ter piorado o desfecho no REMAP-CAP,",
+   "texto": "com 19,4% de óbito em 90 dias contra 13,7% sem antiviral (442 pacientes graves com influenza; probabilidade de dano acima de 98%). Ensaio aberto, grupos desequilibrados e poucos óbitos: comentário na própria Lancet chama a evidência de inconclusiva."
+  },
+  {
+   "nivel": "i",
+   "titulo": "Lavar a loja e o implante mamário com gentamicina, cefazolina e vancomicina reduz a perda do implante em um terço,",
+   "texto": "7,4% contra 11,0% com placebo no BREAST-AB (1.007 mulheres, 6 hospitais na Dinamarca); infecção de sítio cirúrgico 11% contra 17%. Efeito sobre resistência ainda não estudado."
+  },
+  {
+   "nivel": "i",
+   "titulo": "Ministério da Saúde publica nota de manejo de síndrome gripal e SRAG em territórios indígenas,",
+   "texto": "com oseltamivir já na suspeita clínica em quem tem fator de risco ou sinal de alarme, sem esperar exame, e novos critérios de remoção (NT 27/2026, 16/12)."
+  }
+ ],
+ "artigos": [
+  {
+   "id": "a1218-1",
+   "dia": true,
+   "semana": false,
+   "tema": "Vírus respiratórios",
+   "fonte": "The Lancet",
+   "tipo": "Ensaio randomizado aberto, plataforma adaptativa (REMAP-CAP)",
+   "titulo": "Oseltamivir no paciente crítico com influenza: sem benefício e sinal de dano em 90 dias",
+   "resumo": "Adultos e adolescentes (12 anos ou mais) com influenza confirmada na UTI, em ventilação ou com vasopressor, sorteados para oseltamivir ou nenhum antiviral; 442 pacientes. Mortalidade em 90 dias de 19,4% com oseltamivir e 13,7% sem antiviral; probabilidade menor que 2% de benefício e maior que 98% de dano, e o braço foi fechado por inferioridade. Especialistas apontam limites: ensaio aberto, grupo do oseltamivir mais grave, poucos óbitos, metade dos hospitais sem aceitar sortear 'sem antiviral'. Não responde se tratar cedo evita a forma grave. Na mesma edição, um comentário chama a evidência de inconclusiva.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/S0140-6736(26)02249-X",
+   "porque": "mexe numa conduta diária da UTI e do protocolo de influenza do hospital; o MS ainda recomenda oseltamivir na SRAG"
+  },
+  {
+   "id": "a1218-2",
+   "dia": true,
+   "semana": false,
+   "tema": "IRAS",
+   "fonte": "The Lancet",
+   "tipo": "Ensaio randomizado duplo-cego controlado por placebo, multicêntrico (BREAST-AB)",
+   "titulo": "Antibiótico local na reconstrução mamária com implante: um terço menos perda do implante",
+   "resumo": "1.007 mulheres (1.476 mamas) em 6 hospitais da Dinamarca. Implante embebido e loja irrigada com gentamicina, cefazolina e vancomicina contra soro fisiológico, além da profilaxia sistêmica de rotina; nas 469 com reconstrução bilateral, um lado recebeu antibiótico e o outro placebo. Perda do implante em 6 meses: 7,4% contra 11,0% (cerca de 1 perda evitada a cada 20 mulheres). Infecção de sítio cirúrgico tratada com antibiótico: 11% contra 17%; reoperação por infecção: 6% contra 9%. Sem reações alérgicas sistêmicas. Efeito em longo prazo e sobre resistência não foi avaliado.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/S0140-6736(26)02283-X",
+   "porque": "tema IRAS, que você marcou como útil; infecção de sítio cirúrgico em implante é pauta da CCIH com a cirurgia plástica e a mastologia"
+  },
+  {
+   "id": "a1218-3",
+   "dia": true,
+   "semana": false,
+   "tema": "Vírus respiratórios",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Ensaio randomizado duplo-cego controlado por placebo (STAR)",
+   "titulo": "Arbidol (umifenovir) somado ao oseltamivir na influenza grave com insuficiência respiratória",
+   "resumo": "Ensaio randomizado, duplo-cego, que testou umifenovir contra placebo, ambos com oseltamivir, em pacientes com insuficiência respiratória por influenza grave. Publicado em 18/12; o resumo com os números ainda não estava nas bases abertas na consulta desta manhã. Vale abrir junto com o REMAP-CAP.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cmi.2026.11.043",
+   "porque": "mesmo tema do REMAP-CAP: o que funciona como antiviral na influenza grave"
+  },
+  {
+   "id": "a1218-4",
+   "dia": true,
+   "semana": false,
+   "tema": "Hepatites virais",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte observacional em 3 ondas (ETHOS Engage)",
+   "titulo": "Hepatite C em quem usa drogas injetáveis na Austrália caiu de 24% para 9% com antiviral sem restrição",
+   "resumo": "3.565 pessoas em serviços de tratamento de dependência e troca de seringas, com teste de RNA no ponto de atendimento e elastografia. Infecção atual caiu de 24% (2018-19) para 15% (2019-21) e 9% (2023-25); tratamento prévio subiu de 66% para 89%; doença hepática avançada caiu de 12% para 6%. Na análise ajustada, OR 0,30 (IC 95% 0,23 a 0,38) na última onda frente à primeira.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag739",
+   "porque": "mostra o efeito de testar e tratar no próprio serviço, modelo útil para a eliminação da hepatite C no Brasil"
+  },
+  {
+   "id": "a1218-5",
+   "dia": true,
+   "semana": false,
+   "tema": "HIV",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte (NA-ACCORD, EUA e Canadá, 2005 a 2024)",
+   "titulo": "Câncer em pessoas com HIV: Kaposi, linfoma e pulmão caem, próstata continua alta",
+   "resumo": "126.329 pessoas com HIV. Comparando 2020-24 com 2005-09 (risco acumulado dos 20 aos 80 anos): Kaposi em homens de 5,9% para 1,4%; linfoma não Hodgkin de 6,6% para 2,5% em homens e de 4,5% para 1,6% em mulheres; pulmão em homens de 10,5% para 5,8%; fígado de 4,4% para 2,2%. Anal, colo do útero, mama e próstata sem mudança; próstata em homens negros com risco de 17%. As diferenças raciais diminuíram.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag781",
+   "porque": "rastreamento de câncer no ambulatório de HIV: anal, colo e próstata seguem como prioridade"
+  }
+ ],
+ "diretrizes": [
+  {
+   "id": "d1218-1",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "16 dez",
+   "titulo": "NT nº 27/2026-COVISI/SESAI: manejo, classificação de risco e remoção de síndrome gripal e SRAG em territórios indígenas",
+   "mudancas": [
+    "Adota as definições de caso da NT 11/2026 e cria a categoria 'síndrome gripal com sinal de alarme (suspeita de SRAG)' para quem ainda não foi internado",
+    "Oseltamivir imediato na suspeita clínica de influenza em grupos de risco, sinal de alarme e SRAG, sem esperar exame; morar em aldeia ou ter acesso difícil conta como fator de risco. Nirmatrelvir/ritonavir na COVID-19 confirmada em até 5 dias",
+    "Critérios de remoção: SpO2 persistente ≤ 94%, oxigênio contínuo, instabilidade, alteração de consciência, desnutrição grave; meta de RT-PCR em 70% dos casos e óbitos de SRAG"
+   ],
+   "impacto": "Pacientes indígenas transferidos para o hospital e protocolo de influenza; lembrar que o REMAP-CAP de hoje questiona o oseltamivir no paciente crítico",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-272026-covisicggasdapsisesaims.pdf"
+  },
+  {
+   "id": "d1217-1",
+   "orgao": "Ministério da Saúde",
+   "status": "Atualizada",
+   "classe": "red",
+   "data": "15 dez",
+   "titulo": "NT nº 130/2026-CGICI/DPNI: vacina rotavírus em crianças internadas em unidades neonatais e pediátricas",
+   "mudancas": [
+    "Amplia as idades em relação à NT 193/2024: 1ª dose de 1 mês e 15 dias a 11 meses e 29 dias; 2ª dose de 3 meses e 15 dias a 23 meses e 29 dias. No prematuro vale a idade cronológica",
+    "Internação não impede vacinar: avaliar estabilidade clínica, condição intestinal e imunológica e imunossupressores; intervalo de 60 dias (mínimo 30); não repetir dose se vomitar",
+    "Vírus vacinal sai nas fezes: higiene das mãos, manejo de fraldas e limpeza combinados com a CCIH/SCIH"
+   ],
+   "impacto": "Rotina de vacinação na UTI neonatal e pediátrica e protocolo de precauções da CCIH",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-130-2026-cgici-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "id": "d1216-1",
+   "orgao": "ESCMID",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "14 dez",
+   "titulo": "Diretriz ESCMID/ESOT: vacinação do adulto receptor de transplante de órgão sólido",
+   "mudancas": [
+    "Diretriz conjunta da ESCMID e da sociedade europeia de transplante, publicada no CMI",
+    "Recomendações por vacina, antes e depois do transplante, estão no texto completo (resumo ainda não disponível nas bases abertas)"
+   ],
+   "impacto": "Ambulatório de pré e pós-transplante e calendário vacinal do imunossuprimido",
+   "url": "https://doi.org/10.1016/j.cmi.2026.07.015"
+  },
+  {
+   "id": "d1216-2",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "red",
+   "data": "8 dez",
+   "titulo": "NT nº 86/2026-CGARB: prevenção e investigação de epizootias em primatas para reduzir a febre amarela humana",
+   "mudancas": [
+    "Agir diante de qualquer primata doente ou morto sem esperar resultado de laboratório: buscar não vacinados no local e em áreas rurais e de mata, e casos febris dos 15 dias anteriores",
+    "Vacinar quem não tem vacina, comprovante ou esquema completo; meta de 95% de cobertura",
+    "Notificação imediata, em até 24 h da suspeita, no SISS-Geo e no Sinan"
+   ],
+   "impacto": "Vigilância e vacinação de febre amarela; 11 dos 15 casos humanos do país em 2026 foram em SP (OPAS)",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-86-2026.pdf/view"
+  },
+  {
+   "id": "d1208-1",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "7 dez",
+   "titulo": "Diretriz IDSA 2026: antivirais para COVID-19 leve a moderada em lactentes, crianças e adolescentes",
+   "mudancas": [
+    "Alto risco de progressão: recomenda nirmatrelvir/ritonavir (12 a 17 anos) ou remdesivir (qualquer idade) em vez de nenhum antiviral (forte, certeza moderada)",
+    "Vários fatores de risco intermediário: sugere antiviral; lactente com qualquer fator de risco: sugere remdesivir (condicional, certeza baixa)",
+    "Sem fator de risco, ou só um em crianças e adolescentes: sugere não usar antiviral (condicional)"
+   ],
+   "impacto": "Pronto-socorro e internação pediátrica com a COVID-19 em alta em SP",
+   "url": "https://doi.org/10.1093/cid/ciag616"
+  },
+  {
+   "id": "d1208-2",
+   "orgao": "CDC",
+   "status": "Atualizada",
+   "classe": "amb",
+   "data": "4 dez",
+   "titulo": "Alerta HAN 00534: sarampo nos EUA antes das viagens de fim de ano",
+   "mudancas": [
+    "6.943 casos em 2026 em 47 jurisdições, maior número em cerca de 35 anos; EUA perderam o status de eliminação (OPAS, novembro)",
+    "Suspeita: isolamento em quarto com pressão negativa ou porta fechada, respirador para a equipe, RT-PCR de swab NP ou OP e notificação imediata",
+    "Pós-exposição: vacina tríplice viral em até 72 h ou imunoglobulina em até 6 dias; vacinar viajantes pelo menos 2 semanas antes"
+   ],
+   "impacto": "Pronto-socorro e CCIH: febre com exantema em quem volta dos EUA",
+   "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+  },
+  {
+   "id": "d2",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "30 nov",
+   "titulo": "Consenso IDSA 2026: tratamento antifúngico inicial da histoplasmose grave em adultos, crianças e gestantes",
+   "mudancas": [
+    "Documento de consenso publicado no Clin Infect Dis; doses e duração da indução estão no texto"
+   ],
+   "impacto": "Histoplasmose disseminada no HIV avançado e no imunossuprimido",
+   "url": "https://doi.org/10.1093/cid/ciag632"
+  },
+  {
+   "id": "d7",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "2 dez",
+   "titulo": "NT nº 87/2026: áreas prioritárias para vigilância e vacinação de febre amarela, julho de 2026 a junho de 2027",
+   "mudancas": [
+    "Classificação feita pelo grupo de modelagem de febre amarela (GRUMFA); a lista de áreas está no PDF"
+   ],
+   "impacto": "Orientação de vacina para viajantes e vigilância de epizootias",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-87-2026.pdf/view"
+  },
+  {
+   "id": "d8",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "1 dez",
+   "titulo": "NT Conjunta nº 10/2026 DATHI/DPNI/SVSA: ampliação da vacina HPV quadrivalente",
+   "mudancas": [
+    "Pessoas vivendo com HIV/aids e usuários de PrEP acima de 45 anos passam a poder receber a vacina HPV no SUS",
+    "Esquema e data de início estão no PDF da nota"
+   ],
+   "impacto": "Ambulatório de HIV e PrEP",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "id": "d9",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "ok",
+   "data": "20 nov",
+   "titulo": "Diretriz IDSA 2026: prevenção de aspergilose invasiva em transplante de órgão sólido",
+   "mudancas": [
+    "Publicada em partes: pulmão e coração; fígado, rim e pâncreas"
+   ],
+   "impacto": "Profilaxia antifúngica no transplante",
+   "url": "https://doi.org/10.1093/cid/ciag430"
+  }
+ ],
+ "painel": {
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 49 (6 a 12 dez), ainda a última publicada pelo InfoDengue (consulta em 18/12; a SE 50 não saiu). Vírus respiratórios pelo InfoGripe de 11/12 (dados até a SE 48) e informe do Ministério da Saúde da SE 48: o boletim InfoGripe de 17/12 diz que a SRAG por COVID-19 segue em alta no país, mas a página não abriu hoje para trazer os números. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue no nível laranja em SP pela 5ª semana; COVID-19 ainda lidera as mortes por SRAG",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 30 a 49 (20 semanas). Nível laranja do InfoDengue nas SE 40 a 43 e 45 a 49. A SE 49 é estimativa (nowcast, IC 899 a 6.672 casos) e pode mudar; as SE anteriores foram revisadas para cima. Fonte: InfoDengue (Fiocruz/FGV), consulta em 18/12.",
+  "serie": {
+   "inicioSE": 30,
+   "limiar": null,
+   "valores": [
+    9.4,
+    9.8,
+    9.0,
+    10.4,
+    8.9,
+    8.5,
+    7.9,
+    8.3,
+    9.8,
+    10.8,
+    10.4,
+    11.6,
+    12.2,
+    10.9,
+    15.4,
+    13.8,
+    17.5,
+    17.6,
+    17.5,
+    16.7
+   ]
+  },
+  "cards": [
+   {
+    "nome": "Dengue",
+    "valor": "16,7",
+    "unidade": "/100 mil",
+    "nivel": "Laranja",
+    "classe": "amb",
+    "nota": "SE 49 estimada, cerca de 2.030 casos (IC 899 a 6.672); 473 notificados até agora · InfoDengue"
+   },
+   {
+    "nome": "Chikungunya",
+    "valor": "0,06",
+    "unidade": "/100 mil",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "7 casos estimados na SE 49 (IC 2 a 20); sem transmissão sustentada · InfoDengue"
+   },
+   {
+    "nome": "SRAG por COVID-19",
+    "valor": "Em alta",
+    "unidade": "",
+    "nivel": "Atenção",
+    "classe": "amb",
+    "nota": "35,7% dos casos e 58% dos óbitos de SRAG com vírus em 4 semanas; SP com positividade acima de 25% e alta em síndrome gripal · InfoGripe e MS, SE 48"
+   },
+   {
+    "nome": "SRAG por influenza",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "7,2% (A) e 2,9% (B) dos positivos no país em 4 semanas; influenza A em leve alta há 5 semanas · InfoGripe e MS, SE 48"
+   },
+   {
+    "nome": "SRAG por VSR",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "em queda, perto do mínimo; 5,6% dos positivos · InfoGripe SE 48"
+   },
+   {
+    "nome": "Rinovírus",
+    "valor": "35,5%",
+    "unidade": "dos positivos",
+    "nivel": "Predomina",
+    "classe": "ok",
+    "nota": "segundo vírus mais frequente em SRAG, puxa a alta em menores de 2 anos · InfoGripe SE 48"
+   },
+   {
+    "nome": "Sarampo",
+    "valor": "41",
+    "unidade": "casos no estado em 2026",
+    "nivel": "Surto encerrado",
+    "classe": "ok",
+    "nota": "encerrado em 24/11 após 12 semanas sem casos · SES-SP"
+   }
+  ]
+ },
+ "surtos": [
+  {
+   "id": "s1208-1",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Mpox: 2.371 casos confirmados no Brasil em 2026, mais que o dobro de 2025, e duas mortes",
+   "fontes": "Ministério da Saúde",
+   "motivo": "Dados do Ministério da Saúde até 7/12: 2.371 casos em 2026 contra 1.081 em todo o ano de 2025, com SP e Rio na frente. Clado Ib já circula no país (43 casos até a SE 46, segundo a OPAS). Pedir PCR em lesão suspeita, oferecer teste de HIV e a segunda dose da vacina a quem tem indicação.",
+   "url": "https://www.jornaldocomercio.com/geral/2026/12/1273455-casos-confirmados-de-mpox-no-brasil-mais-que-dobram-em-2026.html"
+  },
+  {
+   "id": "s2",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Enterobacterales com duas ou três carbapenemases se espalham na América Latina",
+   "fontes": "OPAS",
+   "motivo": "KPC + NDM já estabelecida na região e cepa com KPC, NDM, OXA-181 e mcr-8 no Equador. Transferências entre hospitais e pacientes vindos de países vizinhos trazem o risco para dentro da UTI.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf"
+  },
+  {
+   "id": "s1216-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Dengue no Peru e no Equador em alta com o El Niño",
+   "fontes": "OPAS",
+   "motivo": "Peru com 125.811 casos e 154 mortes até a SE 46 (alta de 250% nos casos frente a 2025) e Equador com 52.134 casos. O El Niño deve ter o pico agora e seguir forte até fevereiro. País vizinho com voos diretos para SP; no Brasil, a OPAS vê aumentos locais de dengue e chikungunya e conta 15 casos de febre amarela, 11 em SP.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/phsa-elnino-regional-update-8dec-2026-por.pdf"
+  },
+  {
+   "id": "s1207-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Arboviroses: OMS vê risco global moderado e alerta para o El Niño",
+   "fontes": "OMS",
+   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. Chuva e calor do El Niño podem aumentar o Aedes no verão. Em SP a dengue voltou ao nível laranja do InfoDengue na SE 48, antes do pico do verão.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+  },
+  {
+   "id": "s3",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "COVID-19: OMS monitora a variante PJ.2.1, em alta nos EUA e Canadá",
+   "fontes": "OMS",
+   "motivo": "SRAG por COVID-19 já sobe em SP. A PJ.2.1 (linhagem JN.1) liga melhor ao receptor ACE2 mas não parece escapar mais da imunidade; OMS classifica o risco adicional como baixo.",
+   "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+  },
+  {
+   "id": "s1208-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Sarampo nos EUA: 7.828 casos e 17 mortes em 2026",
+   "fontes": "CDC, Ministério da Saúde",
+   "motivo": "Dados do CDC até 10/12: 44 surtos em 47 jurisdições, 96% dos casos ligados a surto; Wisconsin passou a Pensilvânia como estado com mais casos. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
+   "url": "https://www.cdc.gov/measles/data-research/index.html"
+  },
+  {
+   "id": "s1209-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Gripe sazonal acelera nos EUA: 30 estados com atividade alta ou muito alta",
+   "fontes": "CDC (FluView)",
+   "motivo": "Na semana anterior, a positividade subiu de 11,8% para 16,9% e as internações de 3,5 para 5,5 por 100 mil, com 30 estados em atividade alta ou muito alta. Viajantes voltando do hemisfério norte nas festas podem trazer influenza fora da nossa sazonalidade.",
+   "url": "https://www.cdc.gov/fluview/surveillance/index.html"
+  },
+  {
+   "id": "s1207-3",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: 13.423 casos confirmados e 6.714 mortes",
+   "fontes": "CDC",
+   "motivo": "Dados do CDC até 15/12: já é o segundo maior surto de ebola da história, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos em Uganda e França desde julho). Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+  },
+  {
+   "id": "s1207-4",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Febre hemorrágica por vírus Chapare na Bolívia: 13 casos e 6 óbitos em 2026",
+   "fontes": "OPAS",
+   "motivo": "País vizinho, mas os casos estão em La Paz e sem transmissão a profissionais de saúde neste surto. Lembrar em febre hemorrágica com exposição rural a roedores.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026124pheepiupdatearenavirushemorrhagicfeversfinalen.pdf"
+  },
+  {
+   "id": "s6",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Influenza aviária H5N1: OPAS alerta para o período de maior risco nas Américas",
+   "fontes": "OPAS",
+   "motivo": "Casos humanos em trabalhadores de laticínios nos EUA já passam o total de 2025, sem transmissão entre pessoas. A migração de aves do hemisfério norte para a América do Sul começa agora. Perguntar exposição a aves e animais em síndrome gripal grave.",
+   "url": "https://www.paho.org/en/documents/epiemiological-alert-epidemiological-alert-avian-influenza-ah5n1-americas-region-24"
+  }
+ ]
+}

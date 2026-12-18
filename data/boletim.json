@@ -1,125 +1,112 @@
 {
- "data": "2026-12-17",
- "dataExtenso": "Quinta, 17 de dezembro de 2026",
+ "data": "2026-12-18",
+ "dataExtenso": "Sexta, 18 de dezembro de 2026",
  "se": 50,
  "destaques": [
   {
    "nivel": "a",
-   "titulo": "Rotavírus em bebês internados: o Ministério da Saúde amplia as idades para vacinar na UTI neonatal e na pediatria,",
-   "texto": "com 1ª dose até 11 meses e 29 dias e 2ª até 23 meses e 29 dias (NT 130/2026), idade cronológica no prematuro. A vacina sai nas fezes: a nota pede higiene das mãos e manejo de fraldas com a CCIH."
-  },
-  {
-   "nivel": "a",
-   "titulo": "Dengue segue no nível laranja na cidade de SP pela 5ª semana seguida,",
-   "texto": "com 16,7 casos por 100 mil na SE 49 (6 a 12/12), estimativa do InfoDengue que ainda pode subir. Chikungunya voltou ao verde."
+   "titulo": "Oseltamivir não reduziu mortes na UTI e pode ter piorado o desfecho no REMAP-CAP,",
+   "texto": "com 19,4% de óbito em 90 dias contra 13,7% sem antiviral (442 pacientes graves com influenza; probabilidade de dano acima de 98%). Ensaio aberto, grupos desequilibrados e poucos óbitos: comentário na própria Lancet chama a evidência de inconclusiva."
   },
   {
    "nivel": "i",
-   "titulo": "Ceftolozana-tazobactam com metronidazol empata com meropenem na infecção intra-abdominal complicada,",
-   "texto": "mas meta-análise de 7 ensaios (3.765 pacientes) achou mais eventos graves (RR 1,21) e mais mortes (RR 1,33). Os autores pedem cautela na leitura."
+   "titulo": "Lavar a loja e o implante mamário com gentamicina, cefazolina e vancomicina reduz a perda do implante em um terço,",
+   "texto": "7,4% contra 11,0% com placebo no BREAST-AB (1.007 mulheres, 6 hospitais na Dinamarca); infecção de sítio cirúrgico 11% contra 17%. Efeito sobre resistência ainda não estudado."
+  },
+  {
+   "nivel": "i",
+   "titulo": "Ministério da Saúde publica nota de manejo de síndrome gripal e SRAG em territórios indígenas,",
+   "texto": "com oseltamivir já na suspeita clínica em quem tem fator de risco ou sinal de alarme, sem esperar exame, e novos critérios de remoção (NT 27/2026, 16/12)."
   }
  ],
  "artigos": [
   {
-   "id": "a1217-1",
+   "id": "a1218-1",
    "dia": true,
    "semana": false,
-   "tema": "Resistência antimicrobiana",
-   "fonte": "BMC Infect Dis (via PubMed)",
-   "tipo": "Revisão sistemática e meta-análise de ensaios clínicos",
-   "titulo": "Ceftolozana-tazobactam com metronidazol contra meropenem na infecção intra-abdominal complicada",
-   "resumo": "Sete ensaios randomizados, 3.765 pacientes. Cura clínica igual (RR 0,99; IC 95% 0,96 a 1,02) e erradicação microbiológica igual (RR 0,97). Mais eventos adversos graves (RR 1,21; IC 1,02 a 1,43) e maior mortalidade (RR 1,33; IC 1,04 a 1,70) com ceftolozana-tazobactam. Os autores dizem que o achado não prova causa e pedem cautela.",
+   "tema": "Vírus respiratórios",
+   "fonte": "The Lancet",
+   "tipo": "Ensaio randomizado aberto, plataforma adaptativa (REMAP-CAP)",
+   "titulo": "Oseltamivir no paciente crítico com influenza: sem benefício e sinal de dano em 90 dias",
+   "resumo": "Adultos e adolescentes (12 anos ou mais) com influenza confirmada na UTI, em ventilação ou com vasopressor, sorteados para oseltamivir ou nenhum antiviral; 442 pacientes. Mortalidade em 90 dias de 19,4% com oseltamivir e 13,7% sem antiviral; probabilidade menor que 2% de benefício e maior que 98% de dano, e o braço foi fechado por inferioridade. Especialistas apontam limites: ensaio aberto, grupo do oseltamivir mais grave, poucos óbitos, metade dos hospitais sem aceitar sortear 'sem antiviral'. Não responde se tratar cedo evita a forma grave. Na mesma edição, um comentário chama a evidência de inconclusiva.",
    "relevancia": 3,
    "preprint": false,
-   "url": "https://doi.org/10.1186/s12879-026-14414-z",
-   "porque": "tema resistência, que você marcou como útil; ajuda a decidir poupar carbapenêmico na infecção abdominal"
+   "url": "https://doi.org/10.1016/S0140-6736(26)02249-X",
+   "porque": "mexe numa conduta diária da UTI e do protocolo de influenza do hospital; o MS ainda recomenda oseltamivir na SRAG"
   },
   {
-   "id": "a1217-2",
+   "id": "a1218-2",
    "dia": true,
    "semana": false,
-   "tema": "Vacinas",
-   "fonte": "N Engl J Med",
-   "tipo": "Carta (seguimento de 5 anos de ensaio randomizado)",
-   "titulo": "Vacinas contra ebola Zaire: anticorpos ainda presentes 5 anos depois em adultos e crianças",
-   "resumo": "Seguimento de 5 anos do ensaio PREVAC (1.401 adultos e 1.401 crianças na África Ocidental) com rVSV-ZEBOV (Ervebo), com ou sem reforço, e Ad26.ZEBOV/MVA-BN-Filo. Na versão anterior do estudo, os anticorpos caíram um pouco entre 12 e 24 meses e ficaram estáveis até 60 meses, mais altos com rVSV que com Ad26/MVA. O nível de anticorpo que protege ainda não é conhecido.",
+   "tema": "IRAS",
+   "fonte": "The Lancet",
+   "tipo": "Ensaio randomizado duplo-cego controlado por placebo, multicêntrico (BREAST-AB)",
+   "titulo": "Antibiótico local na reconstrução mamária com implante: um terço menos perda do implante",
+   "resumo": "1.007 mulheres (1.476 mamas) em 6 hospitais da Dinamarca. Implante embebido e loja irrigada com gentamicina, cefazolina e vancomicina contra soro fisiológico, além da profilaxia sistêmica de rotina; nas 469 com reconstrução bilateral, um lado recebeu antibiótico e o outro placebo. Perda do implante em 6 meses: 7,4% contra 11,0% (cerca de 1 perda evitada a cada 20 mulheres). Infecção de sítio cirúrgico tratada com antibiótico: 11% contra 17%; reoperação por infecção: 6% contra 9%. Sem reações alérgicas sistêmicas. Efeito em longo prazo e sobre resistência não foi avaliado.",
    "relevancia": 2,
    "preprint": false,
-   "url": "https://doi.org/10.1056/NEJMc2609139",
-   "porque": "surto de ebola na RDC em andamento; orienta vacinação de profissionais que viajam para a região"
+   "url": "https://doi.org/10.1016/S0140-6736(26)02283-X",
+   "porque": "tema IRAS, que você marcou como útil; infecção de sítio cirúrgico em implante é pauta da CCIH com a cirurgia plástica e a mastologia"
   },
   {
-   "id": "a1217-3",
+   "id": "a1218-3",
    "dia": true,
    "semana": false,
-   "tema": "Tuberculose",
-   "fonte": "Nature",
-   "tipo": "Estudo de laboratório (descoberta de antibiótico)",
-   "titulo": "Saskemicina: novo antibiótico de bactéria do solo que atinge um ponto inédito do ribossomo da micobactéria",
-   "resumo": "Produzido por um Streptomyces achado num campo agrícola no Canadá, liga-se à subunidade 30S num sítio que nenhum antibiótico de uso clínico usa. Na versão preliminar, era muito potente contra micobactérias, poupava quase toda a microbiota humana testada e não era tóxico para células humanas; agia contra M. tuberculosis em macrófagos, melhor na forma lipossomal. Ainda é pesquisa de bancada, longe da clínica.",
-   "relevancia": 1,
-   "preprint": false,
-   "url": "https://doi.org/10.1038/s41586-026-11422-6",
-   "porque": "tema tuberculose, que você marcou como útil; nova classe de alvo contra TB"
-  },
-  {
-   "id": "a1217-4",
-   "dia": true,
-   "semana": false,
-   "tema": "Neonatologia",
+   "tema": "Vírus respiratórios",
    "fonte": "Clin Microbiol Infect",
-   "tipo": "Ensaio randomizado personalizado (seguimento de neurodesenvolvimento)",
-   "titulo": "Esquemas de antibiótico na sepse neonatal tardia e o neurodesenvolvimento na infância",
-   "resumo": "Ensaio randomizado que comparou esquemas de antibiótico na sepse neonatal de início tardio e seguiu as crianças para avaliar o neurodesenvolvimento. Publicado em 16/12; o resumo com os números ainda não estava nas bases abertas na consulta desta manhã. Vale abrir o artigo.",
-   "relevancia": 2,
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.cmi.2026.12.008",
-   "porque": "escolha empírica na UTI neonatal, decisão frequente da CCIH"
-  },
-  {
-   "id": "a1217-5",
-   "dia": true,
-   "semana": false,
-   "tema": "Bacteremia",
-   "fonte": "Clin Microbiol Infect",
-   "tipo": "Análise post hoc de coorte prospectiva",
-   "titulo": "Mulheres chegam mais graves ao diagnóstico de bacteremia por Staphylococcus aureus?",
-   "resumo": "Análise secundária de uma coorte prospectiva que avaliou se o sexo feminino se associa a doença mais grave no momento do diagnóstico da bacteremia por S. aureus. Publicado em 16/12; o resumo ainda não estava nas bases abertas na consulta desta manhã.",
+   "tipo": "Ensaio randomizado duplo-cego controlado por placebo (STAR)",
+   "titulo": "Arbidol (umifenovir) somado ao oseltamivir na influenza grave com insuficiência respiratória",
+   "resumo": "Ensaio randomizado, duplo-cego, que testou umifenovir contra placebo, ambos com oseltamivir, em pacientes com insuficiência respiratória por influenza grave. Publicado em 18/12; o resumo com os números ainda não estava nas bases abertas na consulta desta manhã. Vale abrir junto com o REMAP-CAP.",
    "relevancia": 1,
    "preprint": false,
-   "url": "https://doi.org/10.1016/j.cmi.2026.12.011",
-   "porque": "bacteremia por S. aureus é rotina do infectologista hospitalar; possível viés de reconhecimento"
+   "url": "https://doi.org/10.1016/j.cmi.2026.11.043",
+   "porque": "mesmo tema do REMAP-CAP: o que funciona como antiviral na influenza grave"
   },
   {
-   "id": "a1217-6",
+   "id": "a1218-4",
    "dia": true,
    "semana": false,
-   "tema": "Arboviroses",
-   "fonte": "Health Sci Rep (via PubMed)",
-   "tipo": "Revisão sistemática e meta-análise",
-   "titulo": "Manifestações neurológicas da dengue: encefalite em 5% nos estudos reunidos",
-   "resumo": "26 estudos, mais de 390 mil participantes. Prevalência combinada: encefalite 5% (IC 95% 3 a 7%), encefalopatia 3%, Guillain-Barré 1%, ADEM 0,2% e AVC 0,24%. Heterogeneidade alta entre estudos; os autores pedem estudos prospectivos com critérios padronizados.",
-   "relevancia": 2,
-   "preprint": false,
-   "url": "https://doi.org/10.1002/hsr2.73669",
-   "porque": "tema arboviroses, que você marcou como útil; dengue no nível laranja em SP"
-  },
-  {
-   "id": "a1217-7",
-   "dia": true,
-   "semana": false,
-   "tema": "Infecções intestinais",
-   "fonte": "CDC (MMWR)",
-   "tipo": "Vigilância (surtos notificados, 2018 a 2024)",
-   "titulo": "Criptosporidiose nos EUA: 295 surtos em 7 anos, piscinas e contato com gado na frente",
-   "resumo": "3.928 casos, 96 internações e 1 morte. Água respondeu por 57% dos casos (piscinas tratadas em 52 surtos), contato com animais por 30% dos surtos e creches por 42 surtos. Álcool gel não basta: lavar as mãos com água e sabão; afastar quem tem diarreia de piscina por 2 semanas após o fim dos sintomas; peróxido de hidrogênio a 3% na limpeza durante surtos.",
+   "tema": "Hepatites virais",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte observacional em 3 ondas (ETHOS Engage)",
+   "titulo": "Hepatite C em quem usa drogas injetáveis na Austrália caiu de 24% para 9% com antiviral sem restrição",
+   "resumo": "3.565 pessoas em serviços de tratamento de dependência e troca de seringas, com teste de RNA no ponto de atendimento e elastografia. Infecção atual caiu de 24% (2018-19) para 15% (2019-21) e 9% (2023-25); tratamento prévio subiu de 66% para 89%; doença hepática avançada caiu de 12% para 6%. Na análise ajustada, OR 0,30 (IC 95% 0,23 a 0,38) na última onda frente à primeira.",
    "relevancia": 1,
    "preprint": false,
-   "url": "https://www.cdc.gov/mmwr/volumes/75/ss/ss7509a1.htm",
-   "porque": "orientação prática de controle (álcool gel não inativa Cryptosporidium)"
+   "url": "https://doi.org/10.1093/cid/ciag739",
+   "porque": "mostra o efeito de testar e tratar no próprio serviço, modelo útil para a eliminação da hepatite C no Brasil"
+  },
+  {
+   "id": "a1218-5",
+   "dia": true,
+   "semana": false,
+   "tema": "HIV",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte (NA-ACCORD, EUA e Canadá, 2005 a 2024)",
+   "titulo": "Câncer em pessoas com HIV: Kaposi, linfoma e pulmão caem, próstata continua alta",
+   "resumo": "126.329 pessoas com HIV. Comparando 2020-24 com 2005-09 (risco acumulado dos 20 aos 80 anos): Kaposi em homens de 5,9% para 1,4%; linfoma não Hodgkin de 6,6% para 2,5% em homens e de 4,5% para 1,6% em mulheres; pulmão em homens de 10,5% para 5,8%; fígado de 4,4% para 2,2%. Anal, colo do útero, mama e próstata sem mudança; próstata em homens negros com risco de 17%. As diferenças raciais diminuíram.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag781",
+   "porque": "rastreamento de câncer no ambulatório de HIV: anal, colo e próstata seguem como prioridade"
   }
  ],
  "diretrizes": [
+  {
+   "id": "d1218-1",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "16 dez",
+   "titulo": "NT nº 27/2026-COVISI/SESAI: manejo, classificação de risco e remoção de síndrome gripal e SRAG em territórios indígenas",
+   "mudancas": [
+    "Adota as definições de caso da NT 11/2026 e cria a categoria 'síndrome gripal com sinal de alarme (suspeita de SRAG)' para quem ainda não foi internado",
+    "Oseltamivir imediato na suspeita clínica de influenza em grupos de risco, sinal de alarme e SRAG, sem esperar exame; morar em aldeia ou ter acesso difícil conta como fator de risco. Nirmatrelvir/ritonavir na COVID-19 confirmada em até 5 dias",
+    "Critérios de remoção: SpO2 persistente ≤ 94%, oxigênio contínuo, instabilidade, alteração de consciência, desnutrição grave; meta de RT-PCR em 70% dos casos e óbitos de SRAG"
+   ],
+   "impacto": "Pacientes indígenas transferidos para o hospital e protocolo de influenza; lembrar que o REMAP-CAP de hoje questiona o oseltamivir no paciente crítico",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-272026-covisicggasdapsisesaims.pdf"
+  },
   {
    "id": "d1217-1",
    "orgao": "Ministério da Saúde",
@@ -246,25 +233,12 @@
    ],
    "impacto": "Profilaxia antifúngica no transplante",
    "url": "https://doi.org/10.1093/cid/ciag430"
-  },
-  {
-   "id": "d10",
-   "orgao": "Ministério da Saúde",
-   "status": "Nova",
-   "classe": "amb",
-   "data": "17 nov",
-   "titulo": "NT Conjunta nº 405/2026: alerta de sarampo para viajantes aos eventos da visita do Papa ao Peru",
-   "mudancas": [
-    "Recomendações de prevenção, vigilância e resposta para quem viajou ao Peru entre 11 e 17 de novembro"
-   ],
-   "impacto": "Atenção a exantema febril com viagem recente ao Peru",
-   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4052026-cgvdi-cgici-dpni-svsa-ms.pdf/view"
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP. Dengue e chikungunya na SE 49 (6 a 12 dez), última publicada pelo InfoDengue (consulta em 17/12). Vírus respiratórios pelo InfoGripe de 11/12 (dados até a SE 48) e pelo informe do Ministério da Saúde da SE 48; o novo InfoGripe sai hoje à tarde. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 49 (6 a 12 dez), ainda a última publicada pelo InfoDengue (consulta em 18/12; a SE 50 não saiu). Vírus respiratórios pelo InfoGripe de 11/12 (dados até a SE 48) e informe do Ministério da Saúde da SE 48: o boletim InfoGripe de 17/12 diz que a SRAG por COVID-19 segue em alta no país, mas a página não abriu hoje para trazer os números. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
   "titulo": "Dengue no nível laranja em SP pela 5ª semana; COVID-19 ainda lidera as mortes por SRAG",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 30 a 49 (20 semanas). Nível laranja do InfoDengue nas SE 40 a 43 e 45 a 49. A SE 49 é estimativa (nowcast, IC 899 a 6.672 casos) e pode mudar; as SE anteriores foram revisadas para cima. Fonte: InfoDengue (Fiocruz/FGV), consulta em 17/12.",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 30 a 49 (20 semanas). Nível laranja do InfoDengue nas SE 40 a 43 e 45 a 49. A SE 49 é estimativa (nowcast, IC 899 a 6.672 casos) e pode mudar; as SE anteriores foram revisadas para cima. Fonte: InfoDengue (Fiocruz/FGV), consulta em 18/12.",
   "serie": {
    "inicioSE": 30,
    "limiar": null,
@@ -418,9 +392,9 @@
    "id": "s1207-3",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC: 13.309 casos confirmados e 6.639 mortes",
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: 13.423 casos confirmados e 6.714 mortes",
    "fontes": "CDC",
-   "motivo": "Dados do CDC até 13/12, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos fora da RDC e de Uganda). Combates chegaram a um campo de deslocados em Ituri. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "motivo": "Dados do CDC até 15/12: já é o segundo maior surto de ebola da história, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos em Uganda e França desde julho). Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
    "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
   },
   {
