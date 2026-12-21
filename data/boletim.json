@@ -1,29 +1,99 @@
 {
- "data": "2026-12-18",
- "dataExtenso": "Sexta, 18 de dezembro de 2026",
- "se": 50,
+ "data": "2026-12-21",
+ "dataExtenso": "Segunda, 21 de dezembro de 2026",
+ "se": 51,
  "destaques": [
   {
+   "nivel": "r",
+   "titulo": "Ministério da Saúde amplia a vacina contra mpox para todas as pessoas com HIV, usuários de PrEP e técnicos de laboratório,",
+   "texto": "a partir de 18 anos, sem ordem de prioridade entre os grupos; CD4 abaixo de 200 segue com prioridade. Duas doses com 28 dias de intervalo, intradérmica (0,1 mL) ou subcutânea nos imunodeprimidos; pós-exposição de 18 a 49 anos até 14 dias (NT Conjunta 493/2026, 18/12)."
+  },
+  {
    "nivel": "a",
-   "titulo": "Oseltamivir não reduziu mortes na UTI e pode ter piorado o desfecho no REMAP-CAP,",
-   "texto": "com 19,4% de óbito em 90 dias contra 13,7% sem antiviral (442 pacientes graves com influenza; probabilidade de dano acima de 98%). Ensaio aberto, grupos desequilibrados e poucos óbitos: comentário na própria Lancet chama a evidência de inconclusiva."
+   "titulo": "Hepatite C em 26 pacientes de uma clínica cirúrgica de Nova York ligada ao desvio de medicamento controlado injetável por um profissional infectado,",
+   "texto": "24 deles em hemodiálise, detectados pela sorologia de rotina; 3.115 pacientes notificados e 45 casos no total. A clínica não tinha falha de controle de infecção: o elo foi o desvio de medicamento (MMWR, 17/12)."
   },
   {
    "nivel": "i",
-   "titulo": "Lavar a loja e o implante mamário com gentamicina, cefazolina e vancomicina reduz a perda do implante em um terço,",
-   "texto": "7,4% contra 11,0% com placebo no BREAST-AB (1.007 mulheres, 6 hospitais na Dinamarca); infecção de sítio cirúrgico 11% contra 17%. Efeito sobre resistência ainda não estudado."
-  },
-  {
-   "nivel": "i",
-   "titulo": "Ministério da Saúde publica nota de manejo de síndrome gripal e SRAG em territórios indígenas,",
-   "texto": "com oseltamivir já na suspeita clínica em quem tem fator de risco ou sinal de alarme, sem esperar exame, e novos critérios de remoção (NT 27/2026, 16/12)."
+   "titulo": "Reanálise do ensaio ABATE: banho universal de clorexidina com mupirocina dirigida reduz em 11% as culturas de multirresistentes fora da UTI,",
+   "texto": "e em 28% as infecções de corrente sanguínea em quem tem dispositivo (análise post hoc). O ensaio original de 2019 tinha dado resultado negativo (Clin Infect Dis, 17/12)."
   }
  ],
  "artigos": [
   {
-   "id": "a1218-1",
+   "id": "a1221-1",
    "dia": true,
    "semana": false,
+   "tema": "IRAS",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Reanálise de ensaio randomizado por cluster (ABATE Infection)",
+   "titulo": "Banho de clorexidina com mupirocina dirigida nas enfermarias: ABATE reanalisado mostra queda de multirresistentes",
+   "resumo": "O ABATE (53 hospitais dos EUA, enfermarias clínicas e cirúrgicas fora da UTI) comparou banho diário universal de clorexidina, com mupirocina nasal só para portadores de MRSA, contra o banho de rotina. O resultado original, de 2019, foi negativo. Com métodos estatísticos revistos, as culturas clínicas de organismos multirresistentes caíram 11,1% com a descolonização (HR 0,77 [0,72 a 0,82] contra 0,88 [0,82 a 0,95] no controle; P = 0,008). Em pacientes com dispositivo (cateter central, dreno), as infecções de corrente sanguínea caíram 28,3% (P = 0,001), mas essa análise é post hoc. Comunicação breve; o texto completo é fechado.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag743",
+   "porque": "tema IRAS, que você marcou como útil; reabre a discussão sobre descolonização fora da UTI, inclusive em quem tem cateter"
+  },
+  {
+   "id": "a1221-2",
+   "dia": true,
+   "semana": false,
+   "tema": "IRAS",
+   "fonte": "CDC (MMWR)",
+   "tipo": "Investigação de surto",
+   "titulo": "Surto de hepatite C ligado ao desvio de medicamento controlado injetável por profissional infectado em clínica cirúrgica",
+   "resumo": "Nova York, 2023 e 2024. A sorologia semestral de rotina em quatro centros de diálise achou 8 soroconversões em pacientes operados na mesma clínica. Foram 26 casos ligados ao surto (17 confirmados), 24 em hemodiálise, e 22 (85%) tinham passado por procedimento com sedação aplicada pelo mesmo profissional, que teve hepatite C aguda e foi denunciado por suspeita de desvio de controlados. Sequenciamento (GHOST) mostrou vírus quase idênticos em 17. A avaliação não achou falha de controle de infecção; houve falta de lidocaína no período. Com uma segunda clínica, 3.115 pacientes foram notificados e o total chegou a 45 casos. Nos pacientes de diálise, só 67% faziam a sorologia semestral recomendada.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7549a1.htm",
+   "porque": "desvio de medicamento como fonte de surto é risco real em centro cirúrgico; mostra o valor da sorologia de rotina na diálise"
+  },
+  {
+   "id": "a1221-3",
+   "dia": true,
+   "semana": false,
+   "tema": "IRAS",
+   "fonte": "BMC Pediatr (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise (5 ECR e 2 não randomizados)",
+   "titulo": "PICC ou cateter umbilical venoso no recém-nascido: sem diferença em infecção de corrente sanguínea",
+   "resumo": "7 estudos, 1.522 recém-nascidos. Nos ensaios randomizados, PICC e cateter umbilical venoso não diferiram em infecção de corrente sanguínea associada a cateter (RR 0,75; IC 95% 0,50 a 1,11) nem em mortalidade (RR 1,05; 0,58 a 1,90). Com PICC houve tendência a mais sepse tardia (RR 1,36; 0,97 a 1,91) e mais dias de internação, menos mau posicionamento (RR 0,65) e mais oclusão (RR 2,84). O PICC fica mais tempo, o que confunde a comparação. Conclusão dos autores: a evidência atual não mostra que o PICC reduza infecção, morte ou sepse tardia.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1186/s12887-026-07761-y",
+   "porque": "escolha de acesso venoso central na UTI neonatal é pauta frequente da CCIH"
+  },
+  {
+   "id": "a1221-4",
+   "dia": true,
+   "semana": false,
+   "tema": "Tuberculose",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Coorte prospectiva multicêntrica (Essuatíni, Moçambique e Tanzânia)",
+   "titulo": "Xpert Ultra nas fezes: resultado 'traço' ajuda a confirmar tuberculose, sobretudo em crianças",
+   "resumo": "776 participantes: 470 que iniciaram tratamento para tuberculose e 306 contatos domiciliares sem doença. O Xpert Ultra nas fezes detectou M. tuberculosis em 65,4% dos que tinham confirmação no escarro (10,4% como traço) e em 10,2% dos diagnosticados só pela clínica, dos quais 74% eram traço. Crianças de 0 a 9 anos tiveram muito mais resultado traço (OR 8,52; IC 95% 3,25 a 23,4). Entre contatos, 1,7% positivos, todos traço. Os autores sugerem que, com suspeita clínica alta, o traço nas fezes indica doença paucibacilar e apoia iniciar tratamento.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.012",
+   "porque": "amostra de fezes é alternativa quando a criança não escarra; útil para a pediatria e para a TB paucibacilar"
+  },
+  {
+   "id": "a1221-5",
+   "dia": true,
+   "semana": false,
+   "tema": "Micoses",
+   "fonte": "CDC (MMWR)",
+   "tipo": "Investigação de surto ocupacional",
+   "titulo": "Coccidioidomicose em operários de usina solar na Califórnia: todos tratados antes como pneumonia bacteriana",
+   "resumo": "7 casos confirmados e 6 prováveis entre 467 trabalhadores de obra em área endêmica (2024 e 2025); 5 internados e 1 óbito. Incidência de 1.499 por 100 mil pessoas-ano, 3,5 vezes a do condado mais afetado do estado. Poeira quase diária, cabines abertas e respirador opcional; nenhum confirmado usava respirador. O diagnóstico veio em mediana 21 dias após os sintomas. CDC pede história ocupacional e teste precoce em pneumonia que não melhora.",
+   "relevancia": 1,
+   "preprint": false,
+   "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7549a2.htm",
+   "porque": "tema com peso baixo, incluído para não sumir; lembra perguntar exposição a solo e obra em pneumonia arrastada (no Brasil, pensar em histoplasmose e paracoccidioidomicose)"
+  },
+  {
+   "id": "a1218-1",
+   "dia": false,
+   "semana": true,
    "tema": "Vírus respiratórios",
    "fonte": "The Lancet",
    "tipo": "Ensaio randomizado aberto, plataforma adaptativa (REMAP-CAP)",
@@ -35,63 +105,78 @@
    "porque": "mexe numa conduta diária da UTI e do protocolo de influenza do hospital; o MS ainda recomenda oseltamivir na SRAG"
   },
   {
-   "id": "a1218-2",
-   "dia": true,
-   "semana": false,
+   "id": "a1216-1",
+   "dia": false,
+   "semana": true,
    "tema": "IRAS",
-   "fonte": "The Lancet",
-   "tipo": "Ensaio randomizado duplo-cego controlado por placebo, multicêntrico (BREAST-AB)",
-   "titulo": "Antibiótico local na reconstrução mamária com implante: um terço menos perda do implante",
-   "resumo": "1.007 mulheres (1.476 mamas) em 6 hospitais da Dinamarca. Implante embebido e loja irrigada com gentamicina, cefazolina e vancomicina contra soro fisiológico, além da profilaxia sistêmica de rotina; nas 469 com reconstrução bilateral, um lado recebeu antibiótico e o outro placebo. Perda do implante em 6 meses: 7,4% contra 11,0% (cerca de 1 perda evitada a cada 20 mulheres). Infecção de sítio cirúrgico tratada com antibiótico: 11% contra 17%; reoperação por infecção: 6% contra 9%. Sem reações alérgicas sistêmicas. Efeito em longo prazo e sobre resistência não foi avaliado.",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Ensaio de não inferioridade antes e depois, prospectivo e multicêntrico (UTIs)",
+   "titulo": "Precaução de contato contra precaução padrão para Gram-negativos multirresistentes na UTI",
+   "resumo": "Ensaio prospectivo em várias UTIs que comparou manter a precaução de contato com usar só a precaução padrão em pacientes com bactérias Gram-negativas multirresistentes, medindo a transmissão. Publicado hoje (16/12); o resumo com os números ainda não estava nas bases abertas na consulta desta manhã. Vale abrir o artigo.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.009",
+   "porque": "tema IRAS, que você marcou como útil; decisão de rotina da CCIH sobre isolamento de MDR-GN"
+  },
+  {
+   "id": "a1216-2",
+   "dia": false,
+   "semana": true,
+   "tema": "Vacinas",
+   "fonte": "CDC (MMWR)",
+   "tipo": "Vigilância ampliada em 7 estados dos EUA, 2016 a 2024",
+   "titulo": "Coqueluche grave: bebês com menos de 2 meses concentram metade das internações em UTI",
+   "resumo": "427 de 12.002 casos (4%) foram internados. Internação em 62% dos bebês com menos de 2 meses, 16% dos de 2 a 11 meses e 14% dos adultos com 65 anos ou mais. Os menores de 2 meses foram cerca de 1% dos casos, 1 em 5 internações e metade das internações em UTI; 39% deles foram para a UTI e 88% não tinham doença de base. 68% das mães desses bebês não tomaram dTpa até 2 semanas antes do parto. Crianças com vacina atrasada tiveram 2,4 vezes mais risco de internação. Sete mortes: três bebês e quatro adultos acima de 60 anos.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a3.htm",
+   "porque": "dado direto para pediatria, maternidade e orientação de dTpa na gestação"
+  },
+  {
+   "id": "a1217-1",
+   "dia": false,
+   "semana": true,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "BMC Infect Dis (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise de ensaios clínicos",
+   "titulo": "Ceftolozana-tazobactam com metronidazol contra meropenem na infecção intra-abdominal complicada",
+   "resumo": "Sete ensaios randomizados, 3.765 pacientes. Cura clínica igual (RR 0,99; IC 95% 0,96 a 1,02) e erradicação microbiológica igual (RR 0,97). Mais eventos adversos graves (RR 1,21; IC 1,02 a 1,43) e maior mortalidade (RR 1,33; IC 1,04 a 1,70) com ceftolozana-tazobactam. Os autores dizem que o achado não prova causa e pedem cautela.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1186/s12879-026-14414-z",
+   "porque": "tema resistência, que você marcou como útil; ajuda a decidir poupar carbapenêmico na infecção abdominal"
+  },
+  {
+   "id": "a1216-3",
+   "dia": false,
+   "semana": true,
+   "tema": "Micoses",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Análise de dois ensaios de registro (FDA)",
+   "titulo": "Aspergilose invasiva: desfecho DOOR não mostra diferença entre isavuconazol, posaconazol e voriconazol",
+   "resumo": "Pesquisadores da FDA aplicaram um desfecho ordinal (DOOR), que junta morte, falta de resposta clínica, complicações infecciosas, eventos adversos graves e suspensão por toxicidade, aos ensaios de fase 3 de isavuconazol e posaconazol contra voriconazol. Probabilidade DOOR do braço novo: isavuconazol 54,3% no dia 42 (IC 95% 49,6 a 59,0) e posaconazol 50,1% (45,6 a 54,7), sem diferença significativa. Sinal de menos suspensões por toxicidade com isavuconazol até o dia 84.",
    "relevancia": 2,
    "preprint": false,
-   "url": "https://doi.org/10.1016/S0140-6736(26)02283-X",
-   "porque": "tema IRAS, que você marcou como útil; infecção de sítio cirúrgico em implante é pauta da CCIH com a cirurgia plástica e a mastologia"
-  },
-  {
-   "id": "a1218-3",
-   "dia": true,
-   "semana": false,
-   "tema": "Vírus respiratórios",
-   "fonte": "Clin Microbiol Infect",
-   "tipo": "Ensaio randomizado duplo-cego controlado por placebo (STAR)",
-   "titulo": "Arbidol (umifenovir) somado ao oseltamivir na influenza grave com insuficiência respiratória",
-   "resumo": "Ensaio randomizado, duplo-cego, que testou umifenovir contra placebo, ambos com oseltamivir, em pacientes com insuficiência respiratória por influenza grave. Publicado em 18/12; o resumo com os números ainda não estava nas bases abertas na consulta desta manhã. Vale abrir junto com o REMAP-CAP.",
-   "relevancia": 1,
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.cmi.2026.11.043",
-   "porque": "mesmo tema do REMAP-CAP: o que funciona como antiviral na influenza grave"
-  },
-  {
-   "id": "a1218-4",
-   "dia": true,
-   "semana": false,
-   "tema": "Hepatites virais",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Coorte observacional em 3 ondas (ETHOS Engage)",
-   "titulo": "Hepatite C em quem usa drogas injetáveis na Austrália caiu de 24% para 9% com antiviral sem restrição",
-   "resumo": "3.565 pessoas em serviços de tratamento de dependência e troca de seringas, com teste de RNA no ponto de atendimento e elastografia. Infecção atual caiu de 24% (2018-19) para 15% (2019-21) e 9% (2023-25); tratamento prévio subiu de 66% para 89%; doença hepática avançada caiu de 12% para 6%. Na análise ajustada, OR 0,30 (IC 95% 0,23 a 0,38) na última onda frente à primeira.",
-   "relevancia": 1,
-   "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag739",
-   "porque": "mostra o efeito de testar e tratar no próprio serviço, modelo útil para a eliminação da hepatite C no Brasil"
-  },
-  {
-   "id": "a1218-5",
-   "dia": true,
-   "semana": false,
-   "tema": "HIV",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Coorte (NA-ACCORD, EUA e Canadá, 2005 a 2024)",
-   "titulo": "Câncer em pessoas com HIV: Kaposi, linfoma e pulmão caem, próstata continua alta",
-   "resumo": "126.329 pessoas com HIV. Comparando 2020-24 com 2005-09 (risco acumulado dos 20 aos 80 anos): Kaposi em homens de 5,9% para 1,4%; linfoma não Hodgkin de 6,6% para 2,5% em homens e de 4,5% para 1,6% em mulheres; pulmão em homens de 10,5% para 5,8%; fígado de 4,4% para 2,2%. Anal, colo do útero, mama e próstata sem mudança; próstata em homens negros com risco de 17%. As diferenças raciais diminuíram.",
-   "relevancia": 1,
-   "preprint": false,
-   "url": "https://doi.org/10.1093/cid/ciag781",
-   "porque": "rastreamento de câncer no ambulatório de HIV: anal, colo e próstata seguem como prioridade"
+   "url": "https://doi.org/10.1093/cid/ciag789",
+   "porque": "tema Micoses, que você marcou como útil; reforça que a escolha do azólico na aspergilose pesa mais na tolerância"
   }
  ],
  "diretrizes": [
+  {
+   "id": "d1221-1",
+   "orgao": "Ministério da Saúde",
+   "status": "Atualizada",
+   "classe": "red",
+   "data": "18 dez",
+   "titulo": "NT Conjunta nº 493/2026-DPNI/DATHI/SVSA: ampliação da vacinação contra mpox",
+   "mudancas": [
+    "Pré-exposição a partir de 18 anos, ao mesmo tempo e sem prioridade entre os grupos: todas as pessoas vivendo com HIV (qualquer CD4), usuários de PrEP e técnicos de laboratório que manipulam amostras de mpox; CD4 abaixo de 200 segue com prioridade em qualquer momento",
+    "Duas doses com 28 dias de intervalo. Intradérmica (0,1 mL) para HIV com CD4 acima de 200, PrEP e técnicos; subcutânea (0,5 mL) para CD4 abaixo de 200 ou outra imunodepressão. Vias intercambiáveis; atraso não reinicia o esquema",
+    "Pós-exposição de 18 a 49 anos após contato de alto risco, de preferência em até 4 dias e no máximo 14, sem sintomas. Frasco aberto para uso intradérmico vale 8 h em geladeira; não aplicar junto com vacina de COVID-19"
+   ],
+   "impacto": "Ambulatório de HIV e PrEP e serviço de saúde ocupacional do laboratório; com 2.371 casos no país em 2026, vale revisar quem ainda não completou o esquema",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf/view"
+  },
   {
    "id": "d1218-1",
    "orgao": "Ministério da Saúde",
@@ -220,25 +305,12 @@
    ],
    "impacto": "Ambulatório de HIV e PrEP",
    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view"
-  },
-  {
-   "id": "d9",
-   "orgao": "IDSA",
-   "status": "Nova",
-   "classe": "ok",
-   "data": "20 nov",
-   "titulo": "Diretriz IDSA 2026: prevenção de aspergilose invasiva em transplante de órgão sólido",
-   "mudancas": [
-    "Publicada em partes: pulmão e coração; fígado, rim e pâncreas"
-   ],
-   "impacto": "Profilaxia antifúngica no transplante",
-   "url": "https://doi.org/10.1093/cid/ciag430"
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP. Dengue e chikungunya na SE 49 (6 a 12 dez), ainda a última publicada pelo InfoDengue (consulta em 18/12; a SE 50 não saiu). Vírus respiratórios pelo InfoGripe de 11/12 (dados até a SE 48) e informe do Ministério da Saúde da SE 48: o boletim InfoGripe de 17/12 diz que a SRAG por COVID-19 segue em alta no país, mas a página não abriu hoje para trazer os números. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Dengue no nível laranja em SP pela 5ª semana; COVID-19 ainda lidera as mortes por SRAG",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 30 a 49 (20 semanas). Nível laranja do InfoDengue nas SE 40 a 43 e 45 a 49. A SE 49 é estimativa (nowcast, IC 899 a 6.672 casos) e pode mudar; as SE anteriores foram revisadas para cima. Fonte: InfoDengue (Fiocruz/FGV), consulta em 18/12.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 49 (6 a 12 dez), ainda a última publicada pelo InfoDengue (consulta em 21/12; a SE 50 não saiu). Vírus respiratórios pelo informe de síndromes gripais do Ministério da Saúde da SE 49 (dados até 15/12). Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "COVID-19 responde por 63% das mortes por SRAG com vírus identificado; dengue segue laranja em SP",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 30 a 49 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49. A SE 49 é estimativa (nowcast, IC 899 a 6.672 casos) e pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 21/12.",
   "serie": {
    "inicioSE": 30,
    "limiar": null,
@@ -288,7 +360,7 @@
     "unidade": "",
     "nivel": "Atenção",
     "classe": "amb",
-    "nota": "35,7% dos casos e 58% dos óbitos de SRAG com vírus em 4 semanas; SP com positividade acima de 25% e alta em síndrome gripal · InfoGripe e MS, SE 48"
+    "nota": "36% dos casos e 63% dos óbitos de SRAG com vírus nas SE 46 a 49; SP com síndrome gripal por COVID-19 em alta (probabilidade acima de 95%); PJ.2.1 cresce no Sudeste · MS, SE 49"
    },
    {
     "nome": "SRAG por influenza",
@@ -296,7 +368,7 @@
     "unidade": "",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "7,2% (A) e 2,9% (B) dos positivos no país em 4 semanas; influenza A em leve alta há 5 semanas · InfoGripe e MS, SE 48"
+    "nota": "9% dos casos e 14% dos óbitos de SRAG com vírus nas SE 46 a 49; influenza A em leve alta fora de época, puxada pelo RJ; influenza B em queda · MS, SE 49"
    },
    {
     "nome": "SRAG por VSR",
@@ -304,15 +376,15 @@
     "unidade": "",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "em queda, perto do mínimo; 5,6% dos positivos · InfoGripe SE 48"
+    "nota": "positividade nos níveis mínimos, dentro do esperado · MS, SE 49"
    },
    {
     "nome": "Rinovírus",
-    "valor": "35,5%",
+    "valor": "29%",
     "unidade": "dos positivos",
     "nivel": "Predomina",
     "classe": "ok",
-    "nota": "segundo vírus mais frequente em SRAG, puxa a alta em menores de 2 anos · InfoGripe SE 48"
+    "nota": "segundo vírus mais frequente em SRAG nas SE 46 a 49 · MS, SE 49"
    },
    {
     "nome": "Sarampo",
@@ -374,9 +446,9 @@
    "id": "s1208-2",
    "risco": "Médio",
    "classe": "amb",
-   "titulo": "Sarampo nos EUA: 7.828 casos e 17 mortes em 2026",
+   "titulo": "Sarampo nos EUA passa de 9 mil casos em 2026, com 22 mortes",
    "fontes": "CDC, Ministério da Saúde",
-   "motivo": "Dados do CDC até 10/12: 44 surtos em 47 jurisdições, 96% dos casos ligados a surto; Wisconsin passou a Pensilvânia como estado com mais casos. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
+   "motivo": "Dados do CDC até 17/12: 9.210 casos, 44 surtos em 47 jurisdições, 96% ligados a surto; 1.382 casos novos na última semana, Wisconsin à frente (2.725). 41% dos casos em adultos. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
    "url": "https://www.cdc.gov/measles/data-research/index.html"
   },
   {
@@ -392,10 +464,19 @@
    "id": "s1207-3",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC: 13.423 casos confirmados e 6.714 mortes",
+   "titulo": "Ebola (vírus Bundibugyo) na RDC: 13.524 casos confirmados e 6.771 mortes",
    "fontes": "CDC",
-   "motivo": "Dados do CDC até 15/12: já é o segundo maior surto de ebola da história, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos em Uganda e França desde julho). Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "motivo": "Dados do CDC até 17/12: segundo maior surto de ebola da história, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos em Uganda e França). Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
    "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+  },
+  {
+   "id": "s1221-1",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Nipah na Índia: primeiro surto em Telangana, com 5 mortes em 6 casos",
+   "fontes": "The Lancet (notícia, 17/12), imprensa",
+   "motivo": "Até 10/12: 6 positivos entre 64 testados, 5 óbitos, quase 700 pessoas em quarentena ou isolamento; origem provável em vinho de palma contaminado numa festa em Jagtial. Estados vizinhos reforçaram a vigilância; a Lancet relatou mais casos em 17/12. Sem vetor nem morcego reservatório no Brasil; perguntar viagem à Índia ou Bangladesh em encefalite febril.",
+   "url": "https://www.thestar.com.my/news/world/2026/12/10/nipah-virus-death-toll-in-southern-india-rises-to-5-states-step-up-surveillance"
   },
   {
    "id": "s1207-4",
@@ -415,5 +496,9 @@
    "motivo": "Casos humanos em trabalhadores de laticínios nos EUA já passam o total de 2025, sem transmissão entre pessoas. A migração de aves do hemisfério norte para a América do Sul começa agora. Perguntar exposição a aves e animais em síndrome gripal grave.",
    "url": "https://www.paho.org/en/documents/epiemiological-alert-epidemiological-alert-avian-influenza-ah5n1-americas-region-24"
   }
- ]
+ ],
+ "resumoSemanal": {
+  "periodo": "Semana de 14 a 18 de dezembro",
+  "texto": "Não houve votos novos na semana (as edições de 14 e 15 não saíram), então os cinco itens foram escolhidos pela relevância: oseltamivir sem benefício e com sinal de dano no paciente crítico com influenza (REMAP-CAP, Lancet), precaução de contato contra precaução padrão para Gram-negativos multirresistentes na UTI (CMI), coqueluche grave concentrada em bebês com menos de 2 meses (MMWR), ceftolozana-tazobactam com metronidazol contra meropenem na infecção intra-abdominal e o desfecho DOOR na aspergilose invasiva (CID). Pesos de tema seguem os mesmos: Resistência antimicrobiana e Arboviroses com ajuste manual, IRAS em alta pelos votos. Nenhuma sugestão ou pulso novo na planilha."
+ }
 }
