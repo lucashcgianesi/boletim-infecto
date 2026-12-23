@@ -1,64 +1,92 @@
 {
- "data": "2026-12-22",
- "dataExtenso": "Terça, 22 de dezembro de 2026",
+ "data": "2026-12-23",
+ "dataExtenso": "Quarta, 23 de dezembro de 2026",
  "se": 51,
  "destaques": [
   {
-   "nivel": "r",
-   "titulo": "Gentamicina injetável: conferir no estoque quatro lotes de Hytamicina (Hypofarma) suspensos pela Anvisa por partículas estranhas,",
-   "texto": "25091503, 25101513, 25111514 e 25111737. Também saíram o lote DFF4088A de amoxicilina-clavulanato (Ranbaxy) e o 26081432 de dobutamina (Hypofarma). A medida é de 7/12 e ainda não tinha saído neste boletim (RE 4.730 e 4.731/2026)."
+   "nivel": "a",
+   "titulo": "MERS na China: três casos em Urumqi, com uma morte e origem desconhecida (OMS, 20/12).",
+   "texto": "Nenhum dos três viajou nem teve contato relatado com camelos, e não há ligação conhecida entre eles. Sem casos secundários até agora entre 367 contatos, 81 deles profissionais de saúde. Risco baixo para o Brasil, mas vale perguntar viagem em pneumonia grave sem causa definida."
   },
   {
    "nivel": "a",
-   "titulo": "Mpox clado Ib já se espalha dentro dos EUA, alerta o CDC (HAN 00535, 21/12):",
-   "texto": "mais de 360 casos em 31 estados e Porto Rico, a maioria dos recentes sem história de viagem. No Brasil são 3.185 casos e 5 mortes em 2026; SP recebeu 3 mil frascos de vacina em 18/12."
+   "titulo": "Mpox: Brasil chega a 3.379 casos em 2026, com 1.024 no estado de SP e 628 na capital (Ministério da Saúde, 22/12).",
+   "texto": "São 5 mortes, 2 em SP. Os casos caem em SP e nos outros estados mais afetados, mas as internações seguem estáveis: 65 na última semana, 6 em UTI. O ministério reforça a prevenção para as festas."
   },
   {
    "nivel": "i",
-   "titulo": "Testes rápidos para infecção bacteriana não reduziram a mortalidade em meta-análise de 43 estudos e 26.628 pacientes,",
-   "texto": "todos sobre infecção de corrente sanguínea ou pneumonia (diferença de risco 0,00; IC 95% -0,01 a 0,01). Os autores pedem o teste dentro de um fluxo de decisão definido (Clin Microbiol Infect, dezembro)."
+   "titulo": "Conitec recomenda PCR multiplex rápido no SUS para paciente de UTI com hemocultura positiva e suspeita de sepse.",
+   "texto": "A decisão é de 4/12 e falta o Ministério da Saúde formalizar. Contraponto: a meta-análise de testes rápidos de ontem não viu efeito na mortalidade. Correção sobre ela: a versão final tem 26.068 pacientes, e não 26.628, número que era do preprint; o resultado não muda."
   }
  ],
  "artigos": [
   {
-   "id": "a1222-1",
-   "tema": "Resistência antimicrobiana",
-   "fonte": "Clin Microbiol Infect",
+   "id": "a1223-1",
+   "tema": "IRAS",
+   "fonte": "Can J Anaesth (via PubMed)",
    "tipo": "Revisão sistemática e meta-análise",
-   "titulo": "Testes rápidos para infecção bacteriana: sem efeito na mortalidade em infecção de corrente sanguínea e pneumonia",
-   "resumo": "43 estudos (randomizados e comparativos não randomizados), 26.628 pacientes. Mortalidade igual à do método convencional (diferença de risco 0,00; IC 95% -0,01 a 0,01). Internação, eventos adversos do antibiótico e reinternação também sem diferença clara, com certeza de moderada a muito baixa. Nenhum estudo sobre meningite, infecção urinária ou abdominal. Os autores defendem testar o exame dentro de fluxos de diagnóstico e tratamento já definidos. Os números vêm da versão preliminar do mesmo trabalho (SSRN, agosto), porque o resumo da versão final ainda não está aberto; vale conferir no artigo.",
+   "titulo": "Descontaminação intestinal no paciente em ventilação mecânica: menos bacteremia, menos PAV e menor mortalidade hospitalar",
+   "resumo": "39 ensaios randomizados (37.449 pacientes) e 24 coortes. Mortalidade hospitalar menor (RR 0,92; IC 95% 0,86 a 0,97; certeza moderada), com o benefício puxado pelos esquemas que incluem antibiótico venoso, e não só tópico. Infecção de corrente sanguínea: RR 0,68 (0,57 a 0,80; certeza alta). PAV: RR 0,44 (0,35 a 0,54; moderada). Ventilação 0,91 dia mais curta. Provavelmente sem aumento de resistência no paciente ou na unidade, mas com certeza baixa a moderada. Antes de aplicar, vale checar no texto quanto dos dados vem de UTIs com muita resistência, como as nossas. Publicada em 16/12.",
    "relevancia": 3,
+   "url": "https://doi.org/10.1007/s12630-026-03245-w",
+   "porque": "tema IRAS, que você marcou como útil; conduta discutida em UTI e CCIH, com muitos ensaios randomizados",
    "preprint": false,
-   "url": "https://doi.org/10.1016/j.cmi.2026.12.016",
-   "porque": "tema resistência, com ajuste manual seu; ajuda a decidir se e como investir em painel rápido no hospital",
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1222-2",
+   "id": "a1223-2",
    "tema": "Resistência antimicrobiana",
-   "fonte": "Antibiotics (Basel)",
+   "fonte": "BMC Infect Dis (via PubMed)",
    "tipo": "Revisão sistemática e meta-análise",
-   "titulo": "Klebsiella resistente a carbapenêmico na corrente sanguínea: uso prévio de carbapenêmico e passagem por UTI são os fatores mais fortes",
-   "resumo": "27 estudos, 7.170 pacientes com bacteremia por K. pneumoniae, 32,7% com cepa resistente a carbapenêmico. Risco maior com exposição a carbapenêmico (RR 4,21; IC 95% 3,37 a 5,26), internação prévia em UTI (RR 3,68; 2,64 a 5,13) e antimicrobiano prévio (RR 2,90; 2,01 a 4,19). Ventilação mecânica e internação prévia não foram significativas. Limites: 26 estudos retrospectivos, 23 da Ásia, nenhum do Brasil, sem dado do tipo de carbapenemase e com sinal de viés de publicação para carbapenêmico. Publicada em 10/12.",
+   "titulo": "Infecção urinária no idoso: 44% com bactéria multirresistente, e morar em instituição ou ter usado antibiótico quase triplica a chance",
+   "resumo": "19 estudos de 11 países, publicados de 2016 a 2026. Prevalência conjunta de multirresistência de 44,3%. Fatores associados: residir em instituição de longa permanência (OR 2,82) e antibiótico prévio (OR 2,72). E. coli foi 24,2% dos isolados multirresistentes e K. pneumoniae, 8,1%. A variação entre estudos é enorme (intervalo de predição de 9,1% a 86,3%), então o número não substitui o antibiograma local. Dados conforme a matéria do CIDRAP, porque o artigo não abriu na consulta de hoje.",
    "relevancia": 2,
+   "url": "https://doi.org/10.1186/s12879-026-14764-8",
+   "porque": "tema resistência, com ajuste manual seu; ajuda na escolha empírica no pronto-socorro e na enfermaria",
    "preprint": false,
-   "url": "https://www.mdpi.com/2079-6382/15/12/1258",
-   "porque": "tema resistência, com ajuste manual seu; reforça o stewardship de carbapenêmico e ajuda na escolha empírica",
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1222-3",
-   "tema": "Arboviroses",
-   "fonte": "Open Forum Infect Dis (via PubMed)",
-   "tipo": "Revisão sistemática e meta-análise",
-   "titulo": "Febre amarela grave: INR, creatinina e AST são os exames mais ligados a morte no hospital",
-   "resumo": "11 estudos, todos do Brasil, em adultos com febre amarela confirmada; letalidade de 24% a 66%. Quem morreu tinha INR mais alto (diferença média padronizada 1,42; IC 95% 1,19 a 1,66), creatinina mais alta (2,42; 1,89 a 2,94) e AST mais alta (1,28; 0,94 a 1,61). Plaquetas não diferiram. Certeza baixa a muito baixa: poucos estudos, coortes que podem se sobrepor e pouco ajuste para gravidade. Os autores tratam os exames como candidatos, ainda sem validação. Publicada em 26/11, trazida agora por causa da temporada.",
+   "id": "a1223-3",
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Antimicrob Resist Infect Control (via PubMed)",
+   "tipo": "Revisão de literatura",
+   "titulo": "Quanto custa um surto hospitalar por multirresistente: de 57 mil a mais de 1,2 milhão de euros",
+   "resumo": "Oito estudos (Holanda, Reino Unido, Dinamarca, França e Austrália) de surtos relatados entre 2014 e 2024. Custo por paciente de 3.437 a 89.869 euros, maior com Gram-negativos resistentes a carbapenêmico e Candida auris, e em UTI e neurocirurgia. Entre os custos diretos pesam mais os exames (cerca de 41%) e a equipe (34%). Leito bloqueado e internação perdida somam perto de 47% do gasto total. Limites: poucos estudos, métodos diferentes, só países ricos, sem ajuste pela inflação. Publicada em 16/12.",
    "relevancia": 2,
+   "url": "https://doi.org/10.1186/s13756-026-01885-7",
+   "porque": "tema resistência, com ajuste manual seu; dá argumento para defender vigilância e contenção precoce junto à gestão",
    "preprint": false,
-   "url": "https://doi.org/10.1093/ofid/ofag752",
-   "porque": "tema arboviroses, com ajuste manual seu; dados só brasileiros, úteis antes do verão, com casos humanos em SP em 2026",
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1223-4",
+   "tema": "Tuberculose",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte (investigação de contatos)",
+   "titulo": "Tuberculose assintomática: contato domiciliar só tem mais infecção quando o escarro do caso índice é positivo",
+   "resumo": "Japão, 2021 a 2023: 3.200 casos índice de TB pulmonar e 7.117 contatos domiciliares. IGRA positivo em 6,1% dos contatos de casos assintomáticos e em 13,2% dos contatos de casos com sintoma respiratório. Frente a um grupo de baixa exposição, o caso assintomático com baciloscopia positiva teve razão de prevalência de 2,23 (IC 95% 1,34 a 3,77); com baciloscopia negativa, 0,86 (0,48 a 1,56), intervalo largo que não exclui um aumento pequeno. O contexto é de baixa incidência, diferente do Brasil. Publicada em 22/12.",
+   "relevancia": 2,
+   "url": "https://doi.org/10.1093/cid/ciag749",
+   "porque": "tema tuberculose, que você marcou como útil; ajuda a priorizar a investigação de contatos",
+   "preprint": false,
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1223-5",
+   "tema": "Vírus respiratórios",
+   "fonte": "The Lancet",
+   "tipo": "Coorte populacional (registros do NHS)",
+   "titulo": "Inglaterra: 1.381 doenças de base ligadas a maior risco de morte por COVID-19",
+   "resumo": "Registros de 57 milhões de pessoas, 5.249 doenças e 109.580 mortes por COVID-19. Em 153 doenças o risco foi mais de cinco vezes o da média da população, ajustado por idade e sexo. Doenças neurológicas e pulmonares tiveram ligação mais forte que as cardíacas. Limites: observacional, seguimento da fase inicial da pandemia (até 2021), e uma em cada cinco pessoas não tinha registro hospitalar. Publicada on-line em 16/12.",
+   "relevancia": 1,
+   "url": "https://doi.org/10.1016/S0140-6736(26)01478-9",
+   "porque": "COVID-19 em alta em SP; lembra que doença neurológica e pulmonar também define grupo de risco para vacina e antiviral",
+   "preprint": false,
    "dia": true,
    "semana": false
   },
@@ -84,7 +112,7 @@
    "fonte": "Clin Microbiol Infect",
    "tipo": "Ensaio de não inferioridade antes e depois, prospectivo e multicêntrico (UTIs)",
    "titulo": "Precaução de contato contra precaução padrão para Gram-negativos multirresistentes na UTI",
-   "resumo": "Ensaio prospectivo em várias UTIs que comparou manter a precaução de contato com usar só a precaução padrão em pacientes com bactérias Gram-negativas multirresistentes, medindo a transmissão. Publicado hoje (16/12); o resumo com os números ainda não estava nas bases abertas na consulta desta manhã. Vale abrir o artigo.",
+   "resumo": "Ensaio prospectivo em várias UTIs que comparou manter a precaução de contato com usar só a precaução padrão em pacientes com bactérias Gram-negativas multirresistentes, medindo a transmissão. Publicado em 16/12; o resumo com os números ainda não abriu na consulta de 23/12. Vale abrir o artigo.",
    "relevancia": 3,
    "preprint": false,
    "url": "https://doi.org/10.1016/j.cmi.2026.12.009",
@@ -134,6 +162,21 @@
   }
  ],
  "diretrizes": [
+  {
+   "id": "d1223-1",
+   "orgao": "SBI / Conitec",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "4 dez",
+   "titulo": "Conitec recomenda incorporar ao SUS o PCR multiplex rápido para sepse",
+   "mudancas": [
+    "Para paciente internado em UTI com hemocultura positiva e suspeita de sepse ou infecção de corrente sanguínea; proposta apresentada pela SBI",
+    "Painel em sistema fechado, feito direto do frasco positivo: identifica bactérias, leveduras e alguns genes de resistência em cerca de 2 horas",
+    "Passou pela Consulta Pública nº 99/2026 (240 contribuições); ainda depende de formalização pelo Ministério da Saúde"
+   ],
+   "impacto": "Laboratório, UTI e stewardship: já dá para planejar quem recebe o resultado e como ele muda o antibiótico",
+   "url": "https://infectologia.org.br/noticias/conitec-recomenda-incorporacao-do-pcr-multiplex-rapido-para-diagnostico-de-sepse-no-sus/"
+  },
   {
    "id": "d1222-1",
    "orgao": "CDC",
@@ -324,9 +367,9 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP. Dengue e chikungunya na SE 50 (13 a 19 dez), publicada pelo InfoDengue (consulta em 22/12). Vírus respiratórios ainda na SE 49: informe do Ministério da Saúde (dados até 15/12). Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Dengue passa de laranja para verde na SE 50, mas os casos estimados seguem no mesmo patamar",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 31 a 50 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49; verde na SE 50, com Rt estimado de 0,98. A SE 50 é estimativa (nowcast, IC 920 a 6.404 casos) e o nível pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 22/12.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 50 (13 a 19 dez), InfoDengue, sem mudança desde ontem (consulta em 23/12). Mpox atualizada pelo Ministério da Saúde em 22/12. Vírus respiratórios na SE 49: informe do Ministério da Saúde e InfoGripe. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue segue em verde na SE 50, com casos estimados estáveis; COVID-19 continua subindo no estado",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 31 a 50 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49; verde na SE 50, com Rt estimado de 0,98. A SE 50 é estimativa (nowcast, IC 920 a 6.404 casos) e o nível pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 23/12.",
   "serie": {
    "inicioSE": 31,
    "limiar": null,
@@ -372,11 +415,11 @@
    },
    {
     "nome": "Mpox",
-    "valor": "956",
+    "valor": "1.024",
     "unidade": "casos no estado em 2026",
     "nivel": "Atenção",
     "classe": "amb",
-    "nota": "2 mortes no estado; notificações em queda desde o pico da SE 47 · MS, 18/12"
+    "nota": "628 na capital; 2 mortes no estado; SP está entre os cinco estados mais afetados, todos em queda · MS, 22/12"
    },
    {
     "nome": "SRAG por COVID-19",
@@ -384,7 +427,7 @@
     "unidade": "",
     "nivel": "Atenção",
     "classe": "amb",
-    "nota": "36% dos casos e 63% dos óbitos de SRAG com vírus nas SE 46 a 49; SP com síndrome gripal por COVID-19 em alta (probabilidade acima de 95%); PJ.2.1 cresce no Sudeste · MS, SE 49"
+    "nota": "36% dos casos e 63% dos óbitos de SRAG com vírus no país nas SE 46 a 49; InfoGripe lista SP entre os estados com SRAG por COVID-19 em alta · MS e InfoGripe, SE 49"
    },
    {
     "nome": "SRAG por influenza",
@@ -425,10 +468,10 @@
    "id": "s1208-1",
    "risco": "Alto",
    "classe": "red",
-   "titulo": "Mpox: 3.185 casos confirmados no Brasil em 2026 e cinco mortes",
-   "fontes": "Ministério da Saúde, Rádio Senado",
-   "motivo": "Dados do Ministério da Saúde divulgados em 21/12. SP é o estado com mais casos (956 até 18/12, 2 mortes); o Rio teve 3 mortes. As notificações caem desde o pico da SE 47. Clado Ib já circula no país. Pedir PCR em lesão suspeita, oferecer teste de HIV e completar a segunda dose de quem tem indicação.",
-   "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/21/mpox-ultrapassa-3-mil-casos-no-brasil-e-vacina-chega-a-grupos-prioritarios"
+   "titulo": "Mpox: 3.379 casos confirmados no Brasil em 2026 e cinco mortes",
+   "fontes": "Ministério da Saúde (via Agência Brasil)",
+   "motivo": "Dados de 22/12: SP tem 1.024 casos (628 na capital) e 2 mortes; o Rio, 894 casos e 3 mortes. Nos cinco estados mais afetados, a soma semanal caiu de 441 (22 a 28/11) para 226 (6 a 12/12), mas há alta em parte do Nordeste e no Rio Grande do Sul. 33% vivem com HIV e 24% são imunossuprimidos. Pedir PCR em lesão suspeita, oferecer teste de HIV e completar a segunda dose de quem tem indicação.",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao"
   },
   {
    "id": "s2",
@@ -494,12 +537,21 @@
    "url": "https://www.cdc.gov/fluview/surveillance/index.html"
   },
   {
+   "id": "s1223-1",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "MERS na China: três casos em Urumqi (Xinjiang), uma morte e fonte de infecção desconhecida",
+   "fontes": "OMS (DON638, 20/12)",
+   "motivo": "Pacientes com mais de 50 anos e doença de base, internados entre 17 e 21/11, sem viagem nem contato relatado com camelos. Dois estiveram no mesmo hospital, em andares diferentes, sem ligação identificada. São 367 contatos (81 profissionais de saúde); 281 já completaram 14 dias, sem caso secundário. O vírus de um deles é 99,87% parecido com o de camelos do Cazaquistão. A OMS não recomenda restringir viagens. Em pneumonia grave com viagem a Xinjiang ou à Península Arábica: isolar, colher amostra respiratória baixa e notificar.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+  },
+  {
    "id": "s1207-3",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC: 13.524 casos confirmados e 6.771 mortes",
+   "titulo": "Ebola (vírus Bundibugyo) na RDC e outros países: 13.668 casos confirmados e 6.847 mortes",
    "fontes": "CDC",
-   "motivo": "Dados do CDC até 17/12: segundo maior surto de ebola da história, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos em Uganda e França). Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "motivo": "Dados do CDC até 19/12: segundo maior surto de ebola da história, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos em Uganda e França). Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
    "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
   },
   {

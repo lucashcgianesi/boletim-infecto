@@ -1,0 +1,589 @@
+{
+ "data": "2026-12-23",
+ "dataExtenso": "Quarta, 23 de dezembro de 2026",
+ "se": 51,
+ "destaques": [
+  {
+   "nivel": "a",
+   "titulo": "MERS na China: três casos em Urumqi, com uma morte e origem desconhecida (OMS, 20/12).",
+   "texto": "Nenhum dos três viajou nem teve contato relatado com camelos, e não há ligação conhecida entre eles. Sem casos secundários até agora entre 367 contatos, 81 deles profissionais de saúde. Risco baixo para o Brasil, mas vale perguntar viagem em pneumonia grave sem causa definida."
+  },
+  {
+   "nivel": "a",
+   "titulo": "Mpox: Brasil chega a 3.379 casos em 2026, com 1.024 no estado de SP e 628 na capital (Ministério da Saúde, 22/12).",
+   "texto": "São 5 mortes, 2 em SP. Os casos caem em SP e nos outros estados mais afetados, mas as internações seguem estáveis: 65 na última semana, 6 em UTI. O ministério reforça a prevenção para as festas."
+  },
+  {
+   "nivel": "i",
+   "titulo": "Conitec recomenda PCR multiplex rápido no SUS para paciente de UTI com hemocultura positiva e suspeita de sepse.",
+   "texto": "A decisão é de 4/12 e falta o Ministério da Saúde formalizar. Contraponto: a meta-análise de testes rápidos de ontem não viu efeito na mortalidade. Correção sobre ela: a versão final tem 26.068 pacientes, e não 26.628, número que era do preprint; o resultado não muda."
+  }
+ ],
+ "artigos": [
+  {
+   "id": "a1223-1",
+   "tema": "IRAS",
+   "fonte": "Can J Anaesth (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise",
+   "titulo": "Descontaminação intestinal no paciente em ventilação mecânica: menos bacteremia, menos PAV e menor mortalidade hospitalar",
+   "resumo": "39 ensaios randomizados (37.449 pacientes) e 24 coortes. Mortalidade hospitalar menor (RR 0,92; IC 95% 0,86 a 0,97; certeza moderada), com o benefício puxado pelos esquemas que incluem antibiótico venoso, e não só tópico. Infecção de corrente sanguínea: RR 0,68 (0,57 a 0,80; certeza alta). PAV: RR 0,44 (0,35 a 0,54; moderada). Ventilação 0,91 dia mais curta. Provavelmente sem aumento de resistência no paciente ou na unidade, mas com certeza baixa a moderada. Antes de aplicar, vale checar no texto quanto dos dados vem de UTIs com muita resistência, como as nossas. Publicada em 16/12.",
+   "relevancia": 3,
+   "url": "https://doi.org/10.1007/s12630-026-03245-w",
+   "porque": "tema IRAS, que você marcou como útil; conduta discutida em UTI e CCIH, com muitos ensaios randomizados",
+   "preprint": false,
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1223-2",
+   "tema": "Resistência antimicrobiana",
+   "fonte": "BMC Infect Dis (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise",
+   "titulo": "Infecção urinária no idoso: 44% com bactéria multirresistente, e morar em instituição ou ter usado antibiótico quase triplica a chance",
+   "resumo": "19 estudos de 11 países, publicados de 2016 a 2026. Prevalência conjunta de multirresistência de 44,3%. Fatores associados: residir em instituição de longa permanência (OR 2,82) e antibiótico prévio (OR 2,72). E. coli foi 24,2% dos isolados multirresistentes e K. pneumoniae, 8,1%. A variação entre estudos é enorme (intervalo de predição de 9,1% a 86,3%), então o número não substitui o antibiograma local. Dados conforme a matéria do CIDRAP, porque o artigo não abriu na consulta de hoje.",
+   "relevancia": 2,
+   "url": "https://doi.org/10.1186/s12879-026-14764-8",
+   "porque": "tema resistência, com ajuste manual seu; ajuda na escolha empírica no pronto-socorro e na enfermaria",
+   "preprint": false,
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1223-3",
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Antimicrob Resist Infect Control (via PubMed)",
+   "tipo": "Revisão de literatura",
+   "titulo": "Quanto custa um surto hospitalar por multirresistente: de 57 mil a mais de 1,2 milhão de euros",
+   "resumo": "Oito estudos (Holanda, Reino Unido, Dinamarca, França e Austrália) de surtos relatados entre 2014 e 2024. Custo por paciente de 3.437 a 89.869 euros, maior com Gram-negativos resistentes a carbapenêmico e Candida auris, e em UTI e neurocirurgia. Entre os custos diretos pesam mais os exames (cerca de 41%) e a equipe (34%). Leito bloqueado e internação perdida somam perto de 47% do gasto total. Limites: poucos estudos, métodos diferentes, só países ricos, sem ajuste pela inflação. Publicada em 16/12.",
+   "relevancia": 2,
+   "url": "https://doi.org/10.1186/s13756-026-01885-7",
+   "porque": "tema resistência, com ajuste manual seu; dá argumento para defender vigilância e contenção precoce junto à gestão",
+   "preprint": false,
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1223-4",
+   "tema": "Tuberculose",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte (investigação de contatos)",
+   "titulo": "Tuberculose assintomática: contato domiciliar só tem mais infecção quando o escarro do caso índice é positivo",
+   "resumo": "Japão, 2021 a 2023: 3.200 casos índice de TB pulmonar e 7.117 contatos domiciliares. IGRA positivo em 6,1% dos contatos de casos assintomáticos e em 13,2% dos contatos de casos com sintoma respiratório. Frente a um grupo de baixa exposição, o caso assintomático com baciloscopia positiva teve razão de prevalência de 2,23 (IC 95% 1,34 a 3,77); com baciloscopia negativa, 0,86 (0,48 a 1,56), intervalo largo que não exclui um aumento pequeno. O contexto é de baixa incidência, diferente do Brasil. Publicada em 22/12.",
+   "relevancia": 2,
+   "url": "https://doi.org/10.1093/cid/ciag749",
+   "porque": "tema tuberculose, que você marcou como útil; ajuda a priorizar a investigação de contatos",
+   "preprint": false,
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1223-5",
+   "tema": "Vírus respiratórios",
+   "fonte": "The Lancet",
+   "tipo": "Coorte populacional (registros do NHS)",
+   "titulo": "Inglaterra: 1.381 doenças de base ligadas a maior risco de morte por COVID-19",
+   "resumo": "Registros de 57 milhões de pessoas, 5.249 doenças e 109.580 mortes por COVID-19. Em 153 doenças o risco foi mais de cinco vezes o da média da população, ajustado por idade e sexo. Doenças neurológicas e pulmonares tiveram ligação mais forte que as cardíacas. Limites: observacional, seguimento da fase inicial da pandemia (até 2021), e uma em cada cinco pessoas não tinha registro hospitalar. Publicada on-line em 16/12.",
+   "relevancia": 1,
+   "url": "https://doi.org/10.1016/S0140-6736(26)01478-9",
+   "porque": "COVID-19 em alta em SP; lembra que doença neurológica e pulmonar também define grupo de risco para vacina e antiviral",
+   "preprint": false,
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1218-1",
+   "dia": false,
+   "semana": true,
+   "tema": "Vírus respiratórios",
+   "fonte": "The Lancet",
+   "tipo": "Ensaio randomizado aberto, plataforma adaptativa (REMAP-CAP)",
+   "titulo": "Oseltamivir no paciente crítico com influenza: sem benefício e sinal de dano em 90 dias",
+   "resumo": "Adultos e adolescentes (12 anos ou mais) com influenza confirmada na UTI, em ventilação ou com vasopressor, sorteados para oseltamivir ou nenhum antiviral; 442 pacientes. Mortalidade em 90 dias de 19,4% com oseltamivir e 13,7% sem antiviral; probabilidade menor que 2% de benefício e maior que 98% de dano, e o braço foi fechado por inferioridade. Especialistas apontam limites: ensaio aberto, grupo do oseltamivir mais grave, poucos óbitos, metade dos hospitais sem aceitar sortear 'sem antiviral'. Não responde se tratar cedo evita a forma grave. Na mesma edição, um comentário chama a evidência de inconclusiva.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/S0140-6736(26)02249-X",
+   "porque": "mexe numa conduta diária da UTI e do protocolo de influenza do hospital; o MS ainda recomenda oseltamivir na SRAG"
+  },
+  {
+   "id": "a1216-1",
+   "dia": false,
+   "semana": true,
+   "tema": "IRAS",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Ensaio de não inferioridade antes e depois, prospectivo e multicêntrico (UTIs)",
+   "titulo": "Precaução de contato contra precaução padrão para Gram-negativos multirresistentes na UTI",
+   "resumo": "Ensaio prospectivo em várias UTIs que comparou manter a precaução de contato com usar só a precaução padrão em pacientes com bactérias Gram-negativas multirresistentes, medindo a transmissão. Publicado em 16/12; o resumo com os números ainda não abriu na consulta de 23/12. Vale abrir o artigo.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.009",
+   "porque": "tema IRAS, que você marcou como útil; decisão de rotina da CCIH sobre isolamento de MDR-GN"
+  },
+  {
+   "id": "a1216-2",
+   "dia": false,
+   "semana": true,
+   "tema": "Vacinas",
+   "fonte": "CDC (MMWR)",
+   "tipo": "Vigilância ampliada em 7 estados dos EUA, 2016 a 2024",
+   "titulo": "Coqueluche grave: bebês com menos de 2 meses concentram metade das internações em UTI",
+   "resumo": "427 de 12.002 casos (4%) foram internados. Internação em 62% dos bebês com menos de 2 meses, 16% dos de 2 a 11 meses e 14% dos adultos com 65 anos ou mais. Os menores de 2 meses foram cerca de 1% dos casos, 1 em 5 internações e metade das internações em UTI; 39% deles foram para a UTI e 88% não tinham doença de base. 68% das mães desses bebês não tomaram dTpa até 2 semanas antes do parto. Crianças com vacina atrasada tiveram 2,4 vezes mais risco de internação. Sete mortes: três bebês e quatro adultos acima de 60 anos.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a3.htm",
+   "porque": "dado direto para pediatria, maternidade e orientação de dTpa na gestação"
+  },
+  {
+   "id": "a1217-1",
+   "dia": false,
+   "semana": true,
+   "tema": "Resistência antimicrobiana",
+   "fonte": "BMC Infect Dis (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise de ensaios clínicos",
+   "titulo": "Ceftolozana-tazobactam com metronidazol contra meropenem na infecção intra-abdominal complicada",
+   "resumo": "Sete ensaios randomizados, 3.765 pacientes. Cura clínica igual (RR 0,99; IC 95% 0,96 a 1,02) e erradicação microbiológica igual (RR 0,97). Mais eventos adversos graves (RR 1,21; IC 1,02 a 1,43) e maior mortalidade (RR 1,33; IC 1,04 a 1,70) com ceftolozana-tazobactam. Os autores dizem que o achado não prova causa e pedem cautela.",
+   "relevancia": 3,
+   "preprint": false,
+   "url": "https://doi.org/10.1186/s12879-026-14414-z",
+   "porque": "tema resistência, que você marcou como útil; ajuda a decidir poupar carbapenêmico na infecção abdominal"
+  },
+  {
+   "id": "a1216-3",
+   "dia": false,
+   "semana": true,
+   "tema": "Micoses",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Análise de dois ensaios de registro (FDA)",
+   "titulo": "Aspergilose invasiva: desfecho DOOR não mostra diferença entre isavuconazol, posaconazol e voriconazol",
+   "resumo": "Pesquisadores da FDA aplicaram um desfecho ordinal (DOOR), que junta morte, falta de resposta clínica, complicações infecciosas, eventos adversos graves e suspensão por toxicidade, aos ensaios de fase 3 de isavuconazol e posaconazol contra voriconazol. Probabilidade DOOR do braço novo: isavuconazol 54,3% no dia 42 (IC 95% 49,6 a 59,0) e posaconazol 50,1% (45,6 a 54,7), sem diferença significativa. Sinal de menos suspensões por toxicidade com isavuconazol até o dia 84.",
+   "relevancia": 2,
+   "preprint": false,
+   "url": "https://doi.org/10.1093/cid/ciag789",
+   "porque": "tema Micoses, que você marcou como útil; reforça que a escolha do azólico na aspergilose pesa mais na tolerância"
+  }
+ ],
+ "diretrizes": [
+  {
+   "id": "d1223-1",
+   "orgao": "SBI / Conitec",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "4 dez",
+   "titulo": "Conitec recomenda incorporar ao SUS o PCR multiplex rápido para sepse",
+   "mudancas": [
+    "Para paciente internado em UTI com hemocultura positiva e suspeita de sepse ou infecção de corrente sanguínea; proposta apresentada pela SBI",
+    "Painel em sistema fechado, feito direto do frasco positivo: identifica bactérias, leveduras e alguns genes de resistência em cerca de 2 horas",
+    "Passou pela Consulta Pública nº 99/2026 (240 contribuições); ainda depende de formalização pelo Ministério da Saúde"
+   ],
+   "impacto": "Laboratório, UTI e stewardship: já dá para planejar quem recebe o resultado e como ele muda o antibiótico",
+   "url": "https://infectologia.org.br/noticias/conitec-recomenda-incorporacao-do-pcr-multiplex-rapido-para-diagnostico-de-sepse-no-sus/"
+  },
+  {
+   "id": "d1222-1",
+   "orgao": "CDC",
+   "status": "Nova",
+   "classe": "red",
+   "data": "21 dez",
+   "titulo": "Alerta HAN 00535: transmissão doméstica crescente de mpox clado Ib nos EUA",
+   "mudancas": [
+    "Mais de 360 casos de clado Ib desde novembro de 2024, mais de 300 deles desde junho de 2026, a maioria dos recentes sem viagem. O CDC ainda não sabe se a gravidade difere da do clado II",
+    "Pensar em mpox em qualquer exantema, localizado ou difuso; examinar pele e mucosas, inclusive anogenital, e testar HIV e outras IST. Coletar dois swabs de cada uma de 2 a 3 lesões, sem remover o teto da lesão, e isolar enquanto espera o resultado",
+    "Vacina pós-exposição em até 14 dias, de preferência em até 4. Tecovirimat isolado não encurtou a doença nos ensaios; o CDC recomenda terapia dupla (com brincidofovir ou cidofovir) só para pacientes elegíveis"
+   ],
+   "impacto": "Pronto-socorro, ambulatório de IST e CCIH: ausência de viagem não afasta clado Ib; ele também já circula no Brasil",
+   "url": "https://www.cdc.gov/han/php/notices/han00535.html"
+  },
+  {
+   "id": "d1222-2",
+   "orgao": "ANVISA",
+   "status": "Nova",
+   "classe": "red",
+   "data": "7 dez",
+   "titulo": "RE 4.730 e 4.731/2026: suspensão e recolhimento de lotes de gentamicina, amoxicilina-clavulanato e dobutamina",
+   "mudancas": [
+    "Hytamicina (gentamicina 40 mg/mL injetável, Hypofarma): lotes 25091503, 25101513, 25111514 e 25111737, por partículas estranhas; uso suspenso",
+    "Amoxicilina 500 mg + clavulanato 125 mg (Ranbaxy): lote DFF4088A, por alteração de cor e resultados fora da especificação",
+    "Dobutamina 12,5 mg/mL (Hypofarma): lote 26081432, por partículas em suspensão"
+   ],
+   "impacto": "Farmácia hospitalar e CCIH: conferir e segregar os lotes. Em setembro a Anvisa já tinha recolhido outros três lotes de Hytamicina",
+   "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-suspende-lotes-de-dois-antibioticos"
+  },
+  {
+   "id": "d1221-1",
+   "orgao": "Ministério da Saúde",
+   "status": "Atualizada",
+   "classe": "red",
+   "data": "18 dez",
+   "titulo": "NT Conjunta nº 493/2026-DPNI/DATHI/SVSA: ampliação da vacinação contra mpox",
+   "mudancas": [
+    "Pré-exposição a partir de 18 anos, ao mesmo tempo e sem prioridade entre os grupos: todas as pessoas vivendo com HIV (qualquer CD4), usuários de PrEP e técnicos de laboratório que manipulam amostras de mpox; CD4 abaixo de 200 segue com prioridade em qualquer momento",
+    "Duas doses com 28 dias de intervalo. Intradérmica (0,1 mL) para HIV com CD4 acima de 200, PrEP e técnicos; subcutânea (0,5 mL) para CD4 abaixo de 200 ou outra imunodepressão. Vias intercambiáveis; atraso não reinicia o esquema",
+    "Pós-exposição de 18 a 49 anos após contato de alto risco, de preferência em até 4 dias e no máximo 14, sem sintomas. Frasco aberto para uso intradérmico vale 8 h em geladeira; não aplicar junto com vacina de COVID-19"
+   ],
+   "impacto": "Ambulatório de HIV e PrEP e saúde ocupacional do laboratório. SP recebeu 3 mil frascos em 18/12 (cada um rende até 4 doses intradérmicas); mais doses previstas para janeiro, para a segunda dose",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf/view"
+  },
+  {
+   "id": "d1218-1",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "16 dez",
+   "titulo": "NT nº 27/2026-COVISI/SESAI: manejo, classificação de risco e remoção de síndrome gripal e SRAG em territórios indígenas",
+   "mudancas": [
+    "Adota as definições de caso da NT 11/2026 e cria a categoria 'síndrome gripal com sinal de alarme (suspeita de SRAG)' para quem ainda não foi internado",
+    "Oseltamivir imediato na suspeita clínica de influenza em grupos de risco, sinal de alarme e SRAG, sem esperar exame; morar em aldeia ou ter acesso difícil conta como fator de risco. Nirmatrelvir/ritonavir na COVID-19 confirmada em até 5 dias",
+    "Critérios de remoção: SpO2 persistente ≤ 94%, oxigênio contínuo, instabilidade, alteração de consciência, desnutrição grave; meta de RT-PCR em 70% dos casos e óbitos de SRAG"
+   ],
+   "impacto": "Pacientes indígenas transferidos para o hospital e protocolo de influenza; lembrar que o REMAP-CAP (Lancet) questiona o oseltamivir no paciente crítico",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-272026-covisicggasdapsisesaims.pdf"
+  },
+  {
+   "id": "d1222-3",
+   "orgao": "SBI",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "11 dez",
+   "titulo": "Carta de alerta da SBI: aumento dos casos de COVID-19 no Brasil",
+   "mudancas": [
+    "Priorizar a vacinação de idosos, gestantes, crianças pequenas, imunossuprimidos e pessoas com doença crônica; a formulação disponível no país é eficaz, segundo a carta",
+    "Lembra que há antiviral gratuito para grupos de risco; idosos são 68% das mortes por COVID-19 em 2026"
+   ],
+   "impacto": "Revisar vacinação e acesso ao antiviral nos pacientes de risco antes das festas",
+   "url": "https://infectologia.org.br/noticias/sbi-alerta-para-aumento-dos-casos-de-covid-19/"
+  },
+  {
+   "id": "d1217-1",
+   "orgao": "Ministério da Saúde",
+   "status": "Atualizada",
+   "classe": "red",
+   "data": "15 dez",
+   "titulo": "NT nº 130/2026-CGICI/DPNI: vacina rotavírus em crianças internadas em unidades neonatais e pediátricas",
+   "mudancas": [
+    "Amplia as idades em relação à NT 193/2024: 1ª dose de 1 mês e 15 dias a 11 meses e 29 dias; 2ª dose de 3 meses e 15 dias a 23 meses e 29 dias. No prematuro vale a idade cronológica",
+    "Internação não impede vacinar: avaliar estabilidade clínica, condição intestinal e imunológica e imunossupressores; intervalo de 60 dias (mínimo 30); não repetir dose se vomitar",
+    "Vírus vacinal sai nas fezes: higiene das mãos, manejo de fraldas e limpeza combinados com a CCIH/SCIH"
+   ],
+   "impacto": "Rotina de vacinação na UTI neonatal e pediátrica e protocolo de precauções da CCIH",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-130-2026-cgici-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "id": "d1216-1",
+   "orgao": "ESCMID",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "14 dez",
+   "titulo": "Diretriz ESCMID/ESOT: vacinação do adulto receptor de transplante de órgão sólido",
+   "mudancas": [
+    "Diretriz conjunta da ESCMID e da sociedade europeia de transplante, publicada no CMI",
+    "Recomendações por vacina, antes e depois do transplante, estão no texto completo (resumo ainda não disponível nas bases abertas)"
+   ],
+   "impacto": "Ambulatório de pré e pós-transplante e calendário vacinal do imunossuprimido",
+   "url": "https://doi.org/10.1016/j.cmi.2026.07.015"
+  },
+  {
+   "id": "d1216-2",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "red",
+   "data": "8 dez",
+   "titulo": "NT nº 86/2026-CGARB: prevenção e investigação de epizootias em primatas para reduzir a febre amarela humana",
+   "mudancas": [
+    "Agir diante de qualquer primata doente ou morto sem esperar resultado de laboratório: buscar não vacinados no local e em áreas rurais e de mata, e casos febris dos 15 dias anteriores",
+    "Vacinar quem não tem vacina, comprovante ou esquema completo; meta de 95% de cobertura",
+    "Notificação imediata, em até 24 h da suspeita, no SISS-Geo e no Sinan"
+   ],
+   "impacto": "Vigilância e vacinação de febre amarela; 11 dos 15 casos humanos do país em 2026 foram em SP (OPAS)",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-86-2026.pdf/view"
+  },
+  {
+   "id": "d1208-1",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "7 dez",
+   "titulo": "Diretriz IDSA 2026: antivirais para COVID-19 leve a moderada em lactentes, crianças e adolescentes",
+   "mudancas": [
+    "Alto risco de progressão: recomenda nirmatrelvir/ritonavir (12 a 17 anos) ou remdesivir (qualquer idade) em vez de nenhum antiviral (forte, certeza moderada)",
+    "Vários fatores de risco intermediário: sugere antiviral; lactente com qualquer fator de risco: sugere remdesivir (condicional, certeza baixa)",
+    "Sem fator de risco, ou só um em crianças e adolescentes: sugere não usar antiviral (condicional)"
+   ],
+   "impacto": "Pronto-socorro e internação pediátrica com a COVID-19 em alta em SP",
+   "url": "https://doi.org/10.1093/cid/ciag616"
+  },
+  {
+   "id": "d1208-2",
+   "orgao": "CDC",
+   "status": "Atualizada",
+   "classe": "amb",
+   "data": "4 dez",
+   "titulo": "Alerta HAN 00534: sarampo nos EUA antes das viagens de fim de ano",
+   "mudancas": [
+    "6.943 casos em 2026 em 47 jurisdições, maior número em cerca de 35 anos; EUA perderam o status de eliminação (OPAS, novembro)",
+    "Suspeita: isolamento em quarto com pressão negativa ou porta fechada, respirador para a equipe, RT-PCR de swab NP ou OP e notificação imediata",
+    "Pós-exposição: vacina tríplice viral em até 72 h ou imunoglobulina em até 6 dias; vacinar viajantes pelo menos 2 semanas antes"
+   ],
+   "impacto": "Pronto-socorro e CCIH: febre com exantema em quem volta dos EUA",
+   "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+  },
+  {
+   "id": "d2",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "30 nov",
+   "titulo": "Consenso IDSA 2026: tratamento antifúngico inicial da histoplasmose grave em adultos, crianças e gestantes",
+   "mudancas": [
+    "Documento de consenso publicado no Clin Infect Dis; doses e duração da indução estão no texto"
+   ],
+   "impacto": "Histoplasmose disseminada no HIV avançado e no imunossuprimido",
+   "url": "https://doi.org/10.1093/cid/ciag632"
+  },
+  {
+   "id": "d7",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "2 dez",
+   "titulo": "NT nº 87/2026: áreas prioritárias para vigilância e vacinação de febre amarela, julho de 2026 a junho de 2027",
+   "mudancas": [
+    "Classificação feita pelo grupo de modelagem de febre amarela (GRUMFA); a lista de áreas está no PDF"
+   ],
+   "impacto": "Orientação de vacina para viajantes e vigilância de epizootias",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-87-2026.pdf/view"
+  },
+  {
+   "id": "d8",
+   "orgao": "Ministério da Saúde",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "1 dez",
+   "titulo": "NT Conjunta nº 10/2026 DATHI/DPNI/SVSA: ampliação da vacina HPV quadrivalente",
+   "mudancas": [
+    "Pessoas vivendo com HIV/aids e usuários de PrEP acima de 45 anos passam a poder receber a vacina HPV no SUS",
+    "Esquema e data de início estão no PDF da nota"
+   ],
+   "impacto": "Ambulatório de HIV e PrEP",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view"
+  }
+ ],
+ "painel": {
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 50 (13 a 19 dez), InfoDengue, sem mudança desde ontem (consulta em 23/12). Mpox atualizada pelo Ministério da Saúde em 22/12. Vírus respiratórios na SE 49: informe do Ministério da Saúde e InfoGripe. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue segue em verde na SE 50, com casos estimados estáveis; COVID-19 continua subindo no estado",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 31 a 50 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49; verde na SE 50, com Rt estimado de 0,98. A SE 50 é estimativa (nowcast, IC 920 a 6.404 casos) e o nível pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 23/12.",
+  "serie": {
+   "inicioSE": 31,
+   "limiar": null,
+   "valores": [
+    9.8,
+    9.0,
+    10.4,
+    8.9,
+    8.5,
+    7.9,
+    8.3,
+    9.8,
+    10.8,
+    10.4,
+    11.6,
+    12.2,
+    10.9,
+    15.4,
+    13.8,
+    17.5,
+    17.6,
+    17.5,
+    16.7,
+    17.5
+   ]
+  },
+  "cards": [
+   {
+    "nome": "Dengue",
+    "valor": "17,5",
+    "unidade": "/100 mil",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "SE 50 estimada, cerca de 2.140 casos (IC 920 a 6.404); 471 notificados até agora. Era laranja na SE 49; a incidência não caiu · InfoDengue"
+   },
+   {
+    "nome": "Chikungunya",
+    "valor": "0,07",
+    "unidade": "/100 mil",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "8 casos estimados na SE 50 (IC 2 a 24); sem transmissão sustentada · InfoDengue"
+   },
+   {
+    "nome": "Mpox",
+    "valor": "1.024",
+    "unidade": "casos no estado em 2026",
+    "nivel": "Atenção",
+    "classe": "amb",
+    "nota": "628 na capital; 2 mortes no estado; SP está entre os cinco estados mais afetados, todos em queda · MS, 22/12"
+   },
+   {
+    "nome": "SRAG por COVID-19",
+    "valor": "Em alta",
+    "unidade": "",
+    "nivel": "Atenção",
+    "classe": "amb",
+    "nota": "36% dos casos e 63% dos óbitos de SRAG com vírus no país nas SE 46 a 49; InfoGripe lista SP entre os estados com SRAG por COVID-19 em alta · MS e InfoGripe, SE 49"
+   },
+   {
+    "nome": "SRAG por influenza",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "9% dos casos e 14% dos óbitos de SRAG com vírus nas SE 46 a 49; influenza A em leve alta fora de época, puxada pelo RJ; influenza B em queda · MS, SE 49"
+   },
+   {
+    "nome": "SRAG por VSR",
+    "valor": "Baixa",
+    "unidade": "",
+    "nivel": "Verde",
+    "classe": "ok",
+    "nota": "positividade nos níveis mínimos, dentro do esperado · MS, SE 49"
+   },
+   {
+    "nome": "Rinovírus",
+    "valor": "29%",
+    "unidade": "dos positivos",
+    "nivel": "Predomina",
+    "classe": "ok",
+    "nota": "segundo vírus mais frequente em SRAG nas SE 46 a 49 · MS, SE 49"
+   },
+   {
+    "nome": "Sarampo",
+    "valor": "41",
+    "unidade": "casos no estado em 2026",
+    "nivel": "Surto encerrado",
+    "classe": "ok",
+    "nota": "encerrado em 24/11 após 12 semanas sem casos · SES-SP"
+   }
+  ]
+ },
+ "surtos": [
+  {
+   "id": "s1208-1",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Mpox: 3.379 casos confirmados no Brasil em 2026 e cinco mortes",
+   "fontes": "Ministério da Saúde (via Agência Brasil)",
+   "motivo": "Dados de 22/12: SP tem 1.024 casos (628 na capital) e 2 mortes; o Rio, 894 casos e 3 mortes. Nos cinco estados mais afetados, a soma semanal caiu de 441 (22 a 28/11) para 226 (6 a 12/12), mas há alta em parte do Nordeste e no Rio Grande do Sul. 33% vivem com HIV e 24% são imunossuprimidos. Pedir PCR em lesão suspeita, oferecer teste de HIV e completar a segunda dose de quem tem indicação.",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao"
+  },
+  {
+   "id": "s2",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Enterobacterales com duas ou três carbapenemases se espalham na América Latina",
+   "fontes": "OPAS",
+   "motivo": "KPC + NDM já estabelecida na região e cepa com KPC, NDM, OXA-181 e mcr-8 no Equador. Transferências entre hospitais e pacientes vindos de países vizinhos trazem o risco para dentro da UTI.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf"
+  },
+  {
+   "id": "s1222-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Mpox clado Ib nos EUA: mais de 360 casos em 31 estados e Porto Rico, com transmissão local",
+   "fontes": "CDC (HAN 00535, 21/12)",
+   "motivo": "Mais de 300 casos desde junho de 2026 e a maioria dos recentes sem história de viagem. Voos diretos e viagens de fim de ano facilitam novas entradas em SP, onde o clado Ib já circula. Homens que fazem sexo com homens são os mais atingidos fora das áreas endêmicas; imunossupressão aumenta o risco de forma grave.",
+   "url": "https://www.cdc.gov/han/php/notices/han00535.html"
+  },
+  {
+   "id": "s1216-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Dengue no Peru e no Equador em alta com o El Niño",
+   "fontes": "OPAS",
+   "motivo": "Peru com 125.811 casos e 154 mortes até a SE 46 (alta de 250% nos casos frente a 2025) e Equador com 52.134 casos. O El Niño deve ter o pico agora e seguir forte até fevereiro. País vizinho com voos diretos para SP; no Brasil, a OPAS vê aumentos locais de dengue e chikungunya e conta 15 casos de febre amarela, 11 em SP.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/phsa-elnino-regional-update-8dec-2026-por.pdf"
+  },
+  {
+   "id": "s1207-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Arboviroses: OMS vê risco global moderado e alerta para o El Niño",
+   "fontes": "OMS",
+   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. Chuva e calor do El Niño podem aumentar o Aedes no verão. Em SP o InfoDengue passou de laranja para verde na SE 50, mas a incidência estimada não caiu e o pico do verão ainda não chegou.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+  },
+  {
+   "id": "s3",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "COVID-19: OMS monitora a variante PJ.2.1, em alta nos EUA e Canadá",
+   "fontes": "OMS",
+   "motivo": "SRAG por COVID-19 já sobe em SP. A PJ.2.1 (linhagem JN.1) liga melhor ao receptor ACE2 mas não parece escapar mais da imunidade; OMS classifica o risco adicional como baixo.",
+   "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+  },
+  {
+   "id": "s1208-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Sarampo nos EUA passa de 9 mil casos em 2026, com 22 mortes",
+   "fontes": "CDC, Ministério da Saúde",
+   "motivo": "Dados do CDC até 17/12: 9.210 casos, 44 surtos em 47 jurisdições, 96% ligados a surto; 1.382 casos novos na última semana, Wisconsin à frente (2.725). 41% dos casos em adultos. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
+   "url": "https://www.cdc.gov/measles/data-research/index.html"
+  },
+  {
+   "id": "s1209-1",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Gripe sazonal nos EUA segue alta: 31 jurisdições com atividade alta ou muito alta e 25 mortes de crianças",
+   "fontes": "CDC (FluView)",
+   "motivo": "Dados do CDC da semana encerrada em 12/12: internações caíram de 22.607 para 20.340, mas houve 10 mortes de crianças na semana. O CDC estima 10 milhões de casos e 7.800 mortes na temporada. Viajantes voltando do hemisfério norte nas festas podem trazer influenza fora da nossa sazonalidade.",
+   "url": "https://www.cdc.gov/fluview/surveillance/index.html"
+  },
+  {
+   "id": "s1223-1",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "MERS na China: três casos em Urumqi (Xinjiang), uma morte e fonte de infecção desconhecida",
+   "fontes": "OMS (DON638, 20/12)",
+   "motivo": "Pacientes com mais de 50 anos e doença de base, internados entre 17 e 21/11, sem viagem nem contato relatado com camelos. Dois estiveram no mesmo hospital, em andares diferentes, sem ligação identificada. São 367 contatos (81 profissionais de saúde); 281 já completaram 14 dias, sem caso secundário. O vírus de um deles é 99,87% parecido com o de camelos do Cazaquistão. A OMS não recomenda restringir viagens. Em pneumonia grave com viagem a Xinjiang ou à Península Arábica: isolar, colher amostra respiratória baixa e notificar.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+  },
+  {
+   "id": "s1207-3",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Ebola (vírus Bundibugyo) na RDC e outros países: 13.668 casos confirmados e 6.847 mortes",
+   "fontes": "CDC",
+   "motivo": "Dados do CDC até 19/12: segundo maior surto de ebola da história, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos em Uganda e França). Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+  },
+  {
+   "id": "s1221-1",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Nipah na Índia: primeiro surto em Telangana, com 7 casos confirmados e 5 mortes",
+   "fontes": "OMS (19/12)",
+   "motivo": "Dados até 16/12: adultos de 25 a 52 anos, a maioria com quadro neurológico; 579 contatos em acompanhamento. Origem provável em vinho de palma, ainda em investigação. A OMS vê risco baixo nos níveis nacional, regional e global. Perguntar viagem à Índia ou Bangladesh em encefalite febril; usar precaução de contato e gotículas, e aerossóis nos procedimentos que os geram.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+  },
+  {
+   "id": "s1207-4",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Febre hemorrágica por vírus Chapare na Bolívia: 13 casos e 6 óbitos em 2026",
+   "fontes": "OPAS",
+   "motivo": "País vizinho, mas os casos estão em La Paz e sem transmissão a profissionais de saúde neste surto. Lembrar em febre hemorrágica com exposição rural a roedores.",
+   "url": "https://www.paho.org/sites/default/files/2026/12/2026124pheepiupdatearenavirushemorrhagicfeversfinalen.pdf"
+  },
+  {
+   "id": "s6",
+   "risco": "Baixo",
+   "classe": "ok",
+   "titulo": "Influenza aviária H5N1: OPAS alerta para o período de maior risco nas Américas",
+   "fontes": "OPAS",
+   "motivo": "Casos humanos em trabalhadores de laticínios nos EUA já passam o total de 2025, sem transmissão entre pessoas. A migração de aves do hemisfério norte para a América do Sul começa agora. Perguntar exposição a aves e animais em síndrome gripal grave.",
+   "url": "https://www.paho.org/en/documents/epiemiological-alert-epidemiological-alert-avian-influenza-ah5n1-americas-region-24"
+  }
+ ],
+ "resumoSemanal": {
+  "periodo": "Semana de 14 a 18 de dezembro",
+  "texto": "Não houve votos novos na semana (as edições de 14 e 15 não saíram), então os cinco itens foram escolhidos pela relevância: oseltamivir sem benefício e com sinal de dano no paciente crítico com influenza (REMAP-CAP, Lancet), precaução de contato contra precaução padrão para Gram-negativos multirresistentes na UTI (CMI), coqueluche grave concentrada em bebês com menos de 2 meses (MMWR), ceftolozana-tazobactam com metronidazol contra meropenem na infecção intra-abdominal e o desfecho DOOR na aspergilose invasiva (CID). Pesos de tema seguem os mesmos: Resistência antimicrobiana e Arboviroses com ajuste manual, IRAS em alta pelos votos. Nenhuma sugestão ou pulso novo na planilha."
+ }
+}
