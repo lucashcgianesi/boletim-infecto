@@ -1,91 +1,77 @@
 {
- "data": "2026-12-23",
- "dataExtenso": "Quarta, 23 de dezembro de 2026",
+ "data": "2026-12-24",
+ "dataExtenso": "Quinta, 24 de dezembro de 2026",
  "se": 51,
  "destaques": [
   {
-   "nivel": "a",
-   "titulo": "MERS na China: três casos em Urumqi, com uma morte e origem desconhecida (OMS, 20/12).",
-   "texto": "Nenhum dos três viajou nem teve contato relatado com camelos, e não há ligação conhecida entre eles. Sem casos secundários até agora entre 367 contatos, 81 deles profissionais de saúde. Risco baixo para o Brasil, mas vale perguntar viagem em pneumonia grave sem causa definida."
+   "nivel": "r",
+   "titulo": "Injetáveis: conferir no estoque dexametasona 4 mg/mL (Teuto, lote 5198859) e glicose 50% (Samtec, lote GQX), recolhidos pela Anvisa em 23/12.",
+   "texto": "A dexametasona tinha material particulado e a glicose, sedimento preto no líquido. Uso, venda e distribuição dos dois lotes estão suspensos."
   },
   {
    "nivel": "a",
-   "titulo": "Mpox: Brasil chega a 3.379 casos em 2026, com 1.024 no estado de SP e 628 na capital (Ministério da Saúde, 22/12).",
-   "texto": "São 5 mortes, 2 em SP. Os casos caem em SP e nos outros estados mais afetados, mas as internações seguem estáveis: 65 na última semana, 6 em UTI. O ministério reforça a prevenção para as festas."
+   "titulo": "Arboviroses: Ministério da Saúde renova o alerta para o verão com El Niño e cita DENV-3 em aumento em SP.",
+   "texto": "No estado, a dengue da SE 27 à 49 ficou 48,9% abaixo de 2025, mas Campinas aparece com sinal inicial de expansão. A nota lembra que óbito suspeito é de notificação em até 24 horas."
   },
   {
    "nivel": "i",
-   "titulo": "Conitec recomenda PCR multiplex rápido no SUS para paciente de UTI com hemocultura positiva e suspeita de sepse.",
-   "texto": "A decisão é de 4/12 e falta o Ministério da Saúde formalizar. Contraponto: a meta-análise de testes rápidos de ontem não viu efeito na mortalidade. Correção sobre ela: a versão final tem 26.068 pacientes, e não 26.628, número que era do preprint; o resultado não muda."
+   "titulo": "Enterobacterales resistentes a carbapenêmico: meta-análise liga os antimicrobianos mais novos a menor mortalidade (RR 0,62) e menos lesão renal (RR 0,42).",
+   "texto": "São 11 estudos e 1.172 pacientes, juntando ensaios randomizados e observacionais, então parte do efeito pode ser viés de seleção."
   }
  ],
  "artigos": [
   {
-   "id": "a1223-1",
-   "tema": "IRAS",
-   "fonte": "Can J Anaesth (via PubMed)",
+   "id": "a1224-1",
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Cureus (via PubMed)",
    "tipo": "Revisão sistemática e meta-análise",
-   "titulo": "Descontaminação intestinal no paciente em ventilação mecânica: menos bacteremia, menos PAV e menor mortalidade hospitalar",
-   "resumo": "39 ensaios randomizados (37.449 pacientes) e 24 coortes. Mortalidade hospitalar menor (RR 0,92; IC 95% 0,86 a 0,97; certeza moderada), com o benefício puxado pelos esquemas que incluem antibiótico venoso, e não só tópico. Infecção de corrente sanguínea: RR 0,68 (0,57 a 0,80; certeza alta). PAV: RR 0,44 (0,35 a 0,54; moderada). Ventilação 0,91 dia mais curta. Provavelmente sem aumento de resistência no paciente ou na unidade, mas com certeza baixa a moderada. Antes de aplicar, vale checar no texto quanto dos dados vem de UTIs com muita resistência, como as nossas. Publicada em 16/12.",
+   "titulo": "Infecção por Enterobacterales resistente a carbapenêmico: esquemas mais novos com menor mortalidade e menos lesão renal",
+   "resumo": "11 estudos comparativos, randomizados e observacionais, com 1.172 adultos; busca até junho de 2026. Com os esquemas novos, mortalidade por todas as causas menor (RR 0,62; IC 95% 0,48 a 0,80), mais cura clínica (RR 1,60; 1,38 a 1,86), mais erradicação microbiológica (RR 1,37; 1,05 a 1,79) e menos lesão renal aguda (RR 0,42; 0,30 a 0,61). Sem diferença em recorrência, diálise, duração do tratamento e tempo de internação. Cautela: autor único, estudos observacionais no conjunto, e o resumo não separa por droga nem por tipo de carbapenemase, o que pesa onde há NDM. Publicada em 19/11 e indexada agora no PubMed.",
    "relevancia": 3,
-   "url": "https://doi.org/10.1007/s12630-026-03245-w",
-   "porque": "tema IRAS, que você marcou como útil; conduta discutida em UTI e CCIH, com muitos ensaios randomizados",
+   "url": "https://doi.org/10.7759/cureus.119971",
+   "porque": "tema resistência, que você marcou como útil e com ajuste manual seu; toca na escolha do tratamento de CRE na UTI",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1223-2",
+   "id": "a1224-2",
    "tema": "Resistência antimicrobiana",
-   "fonte": "BMC Infect Dis (via PubMed)",
+   "fonte": "J Int Med Res (via PubMed)",
    "tipo": "Revisão sistemática e meta-análise",
-   "titulo": "Infecção urinária no idoso: 44% com bactéria multirresistente, e morar em instituição ou ter usado antibiótico quase triplica a chance",
-   "resumo": "19 estudos de 11 países, publicados de 2016 a 2026. Prevalência conjunta de multirresistência de 44,3%. Fatores associados: residir em instituição de longa permanência (OR 2,82) e antibiótico prévio (OR 2,72). E. coli foi 24,2% dos isolados multirresistentes e K. pneumoniae, 8,1%. A variação entre estudos é enorme (intervalo de predição de 9,1% a 86,3%), então o número não substitui o antibiograma local. Dados conforme a matéria do CIDRAP, porque o artigo não abriu na consulta de hoje.",
+   "titulo": "E. coli urinária na China: 61% de resistência a ciprofloxacino, contra 5% ou menos a nitrofurantoína e fosfomicina",
+   "resumo": "72 estudos observacionais (2002 a 2024) e 49.371 isolados. Na China continental, resistência de 86% a ampicilina, 65% a cefazolina, 61% a cefuroxima e 61% a ciprofloxacino; carbapenêmicos, nitrofurantoína e fosfomicina em 5% ou menos, piperacilina-tazobactam perto de 5%. Em Taiwan os números são menores: 30% para levofloxacino e 28% para cefuroxima. Os dados cobrem mais de 20 anos e não valem para o Brasil: a escolha empírica depende do antibiograma local. Publicada em 22/12.",
    "relevancia": 2,
-   "url": "https://doi.org/10.1186/s12879-026-14764-8",
-   "porque": "tema resistência, com ajuste manual seu; ajuda na escolha empírica no pronto-socorro e na enfermaria",
+   "url": "https://doi.org/10.1177/03000605261517884",
+   "porque": "tema resistência, com ajuste manual seu; complementa a revisão de ontem sobre infecção urinária no idoso",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1223-3",
-   "tema": "Resistência antimicrobiana",
-   "fonte": "Antimicrob Resist Infect Control (via PubMed)",
-   "tipo": "Revisão de literatura",
-   "titulo": "Quanto custa um surto hospitalar por multirresistente: de 57 mil a mais de 1,2 milhão de euros",
-   "resumo": "Oito estudos (Holanda, Reino Unido, Dinamarca, França e Austrália) de surtos relatados entre 2014 e 2024. Custo por paciente de 3.437 a 89.869 euros, maior com Gram-negativos resistentes a carbapenêmico e Candida auris, e em UTI e neurocirurgia. Entre os custos diretos pesam mais os exames (cerca de 41%) e a equipe (34%). Leito bloqueado e internação perdida somam perto de 47% do gasto total. Limites: poucos estudos, métodos diferentes, só países ricos, sem ajuste pela inflação. Publicada em 16/12.",
+   "id": "a1224-3",
+   "tema": "Vacinas",
+   "fonte": "Int J Infect Dis (via PubMed)",
+   "tipo": "Revisão sistemática (sem meta-análise)",
+   "titulo": "Vacina pneumocócica na doença respiratória crônica: evidência direta ainda é fraca",
+   "resumo": "31 estudos: 5 ensaios randomizados, 25 observacionais e 1 de custo-efetividade; 19 só com DPOC. Os três observacionais de PCV13 na DPOC viram menos internações; na PPV23, só 1 de 5 viu menos exacerbações, e um ensaio não mostrou diferença na mortalidade (19,1% contra 19,5%). Nenhum dos 3 estudos com desfecho específico de pneumococo foi significativo. Certeza baixa a muito baixa, com asma e bronquiectasia pouco estudadas; vários autores têm vínculo com fabricantes. Falta de prova não é prova de ineficácia: o risco de pneumonia nesses pacientes é de 1,3 a 13,5 vezes maior. Publicada em 9/12; dados conforme a matéria do Pharmacy Times, porque o artigo não abriu hoje.",
    "relevancia": 2,
-   "url": "https://doi.org/10.1186/s13756-026-01885-7",
-   "porque": "tema resistência, com ajuste manual seu; dá argumento para defender vigilância e contenção precoce junto à gestão",
+   "url": "https://doi.org/10.1016/j.ijid.2026.109321",
+   "porque": "ajuda na conversa sobre vacina no ambulatório e na alta do paciente com DPOC",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1223-4",
+   "id": "a1224-4",
    "tema": "Tuberculose",
    "fonte": "Clin Infect Dis",
-   "tipo": "Coorte (investigação de contatos)",
-   "titulo": "Tuberculose assintomática: contato domiciliar só tem mais infecção quando o escarro do caso índice é positivo",
-   "resumo": "Japão, 2021 a 2023: 3.200 casos índice de TB pulmonar e 7.117 contatos domiciliares. IGRA positivo em 6,1% dos contatos de casos assintomáticos e em 13,2% dos contatos de casos com sintoma respiratório. Frente a um grupo de baixa exposição, o caso assintomático com baciloscopia positiva teve razão de prevalência de 2,23 (IC 95% 1,34 a 3,77); com baciloscopia negativa, 0,86 (0,48 a 1,56), intervalo largo que não exclui um aumento pequeno. O contexto é de baixa incidência, diferente do Brasil. Publicada em 22/12.",
-   "relevancia": 2,
-   "url": "https://doi.org/10.1093/cid/ciag749",
-   "porque": "tema tuberculose, que você marcou como útil; ajuda a priorizar a investigação de contatos",
-   "preprint": false,
-   "dia": true,
-   "semana": false
-  },
-  {
-   "id": "a1223-5",
-   "tema": "Vírus respiratórios",
-   "fonte": "The Lancet",
-   "tipo": "Coorte populacional (registros do NHS)",
-   "titulo": "Inglaterra: 1.381 doenças de base ligadas a maior risco de morte por COVID-19",
-   "resumo": "Registros de 57 milhões de pessoas, 5.249 doenças e 109.580 mortes por COVID-19. Em 153 doenças o risco foi mais de cinco vezes o da média da população, ajustado por idade e sexo. Doenças neurológicas e pulmonares tiveram ligação mais forte que as cardíacas. Limites: observacional, seguimento da fase inicial da pandemia (até 2021), e uma em cada cinco pessoas não tinha registro hospitalar. Publicada on-line em 16/12.",
+   "tipo": "Estudo epidemiológico (comunicação breve)",
+   "titulo": "Tuberculose e HIV em centros de detenção de imigrantes nos EUA sobem mais de 20% ao ano",
+   "resumo": "18 unidades administradas pela agência de imigração dos EUA, de 2019 a 2023. A taxa de casos de tuberculose subiu 22% ao ano e a de HIV, 21% ao ano, com grande variação entre as unidades. Os autores pedem triagem padronizada de TB e teste de HIV oferecido a todos, com opção de recusar. O resumo não traz as taxas absolutas. Publicado em 22/12.",
    "relevancia": 1,
-   "url": "https://doi.org/10.1016/S0140-6736(26)01478-9",
-   "porque": "COVID-19 em alta em SP; lembra que doença neurológica e pulmonar também define grupo de risco para vacina e antiviral",
+   "url": "https://doi.org/10.1093/cid/ciag719",
+   "porque": "tema tuberculose, que você marcou como útil; reforça triagem de TB e HIV em quem passou por privação de liberdade",
    "preprint": false,
    "dia": true,
    "semana": false
@@ -162,6 +148,51 @@
   }
  ],
  "diretrizes": [
+  {
+   "id": "d1224-1",
+   "orgao": "ANVISA",
+   "status": "Nova",
+   "classe": "red",
+   "data": "23 dez",
+   "titulo": "RE 4.980/2026: recolhimento de lotes de dexametasona injetável, glicose 50% e Softol",
+   "mudancas": [
+    "Fosfato dissódico de dexametasona 4 mg/mL injetável (Teuto): lote 5198859, por material particulado",
+    "Glicose 50% injetável, caixa com 200 ampolas (Samtec): lote GQX, por sedimento preto no líquido, com laudo da Secretaria de Saúde da Bahia",
+    "Softol (Arese Pharma): lote 123924, por problema de rotulagem. Também suspende todos os manipulados da Bentivenha & Cia"
+   ],
+   "impacto": "Farmácia hospitalar, pronto-socorro e UTI: conferir e segregar os lotes de dexametasona e glicose",
+   "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-tres-medicamentos-e-veda-comercializacao-de-formulas-manipuladas"
+  },
+  {
+   "id": "d1224-2",
+   "orgao": "Ministério da Saúde",
+   "status": "Atualizada",
+   "classe": "red",
+   "data": "16 dez",
+   "titulo": "Nota Informativa nº 15/2026-CGARB: alerta para aumento de arboviroses em 2026/2027 com o El Niño",
+   "mudancas": [
+    "Vigiar sorotipo e positividade: o DENV-2 ainda predomina no país, mas o DENV-3 cresce no Centro-Oeste e em outros estados, SP entre eles",
+    "Coletar amostra no primeiro atendimento e fazer hemograma para estadiar; óbito suspeito ou confirmado se notifica em até 24 horas",
+    "Atenção especial a menores de 2 anos, gestantes, maiores de 65 anos e pessoas com comorbidades; preparar a rede para horário estendido"
+   ],
+   "impacto": "Pronto-socorro, laboratório e vigilância: revisar o fluxo de dengue antes do pico. Campinas está entre as áreas com sinal inicial de expansão",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-15-2026-cgarb-dedt-svsa-ms.pdf"
+  },
+  {
+   "id": "d1224-3",
+   "orgao": "CDC",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "22 dez",
+   "titulo": "Plano do CDC para recuperar a eliminação do sarampo nos EUA",
+   "mudancas": [
+    "Cinco frentes: resposta a surtos, confiança da comunidade, cobertura vacinal, detecção e prevenção global",
+    "Prevê avaliar as recomendações de controle de infecção em serviços de saúde e atualizar as de gestantes e recém-nascidos; pede checar a vacina em toda consulta",
+    "Ainda sem metas nem orçamento; o plano detalhado sai entre janeiro e março de 2027"
+   ],
+   "impacto": "Sem mudança imediata; a CCIH deve acompanhar a revisão das medidas de controle de infecção",
+   "url": "https://www.cdc.gov/measles-elimination/index.html"
+  },
   {
    "id": "d1223-1",
    "orgao": "SBI / Conitec",
@@ -367,9 +398,9 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP. Dengue e chikungunya na SE 50 (13 a 19 dez), InfoDengue, sem mudança desde ontem (consulta em 23/12). Mpox atualizada pelo Ministério da Saúde em 22/12. Vírus respiratórios na SE 49: informe do Ministério da Saúde e InfoGripe. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Dengue segue em verde na SE 50, com casos estimados estáveis; COVID-19 continua subindo no estado",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 31 a 50 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49; verde na SE 50, com Rt estimado de 0,98. A SE 50 é estimativa (nowcast, IC 920 a 6.404 casos) e o nível pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 23/12.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 50 (13 a 19 dez), InfoDengue, sem mudança desde ontem (consulta em 24/12). Dados do estado na nota do Ministério da Saúde de 16/12. Mpox de 22/12. Vírus respiratórios na SE 49: informe do Ministério da Saúde e InfoGripe; a SE 50 ainda não estava disponível. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue segue em verde na SE 50 na capital; no estado, 79.330 casos e 45 mortes em 2026",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 31 a 50 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49; verde na SE 50, com Rt estimado de 0,98. A SE 50 é estimativa (nowcast, IC 920 a 6.404 casos) e o nível pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 24/12.",
   "serie": {
    "inicioSE": 31,
    "limiar": null,
@@ -403,7 +434,7 @@
     "unidade": "/100 mil",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "SE 50 estimada, cerca de 2.140 casos (IC 920 a 6.404); 471 notificados até agora. Era laranja na SE 49; a incidência não caiu · InfoDengue"
+    "nota": "Capital: SE 50 estimada, cerca de 2.140 casos (IC 920 a 6.404); era laranja na SE 49, e a incidência quase não caiu · InfoDengue. Estado: 79.330 casos e 45 mortes até a SE 49, com DENV-3 em aumento · MS"
    },
    {
     "nome": "Chikungunya",
@@ -411,7 +442,7 @@
     "unidade": "/100 mil",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "8 casos estimados na SE 50 (IC 2 a 24); sem transmissão sustentada · InfoDengue"
+    "nota": "Capital: 8 casos estimados na SE 50 (IC 2 a 24) · InfoDengue. Estado: 2.296 casos prováveis até a SE 49 · MS"
    },
    {
     "nome": "Mpox",
@@ -505,8 +536,8 @@
    "risco": "Médio",
    "classe": "amb",
    "titulo": "Arboviroses: OMS vê risco global moderado e alerta para o El Niño",
-   "fontes": "OMS",
-   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. Chuva e calor do El Niño podem aumentar o Aedes no verão. Em SP o InfoDengue passou de laranja para verde na SE 50, mas a incidência estimada não caiu e o pico do verão ainda não chegou.",
+   "fontes": "OMS, Ministério da Saúde",
+   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. No Brasil, 544.358 casos prováveis de dengue até a SE 49, 66% abaixo de 2025, mas da SE 27 à 49 a dengue subiu 11% e a chikungunya, 19% (MS, dados de 14/12). Em SP o InfoDengue passou de laranja para verde na SE 50, mas a incidência estimada quase não caiu e o pico do verão ainda não chegou.",
    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
   },
   {
@@ -524,7 +555,7 @@
    "classe": "amb",
    "titulo": "Sarampo nos EUA passa de 9 mil casos em 2026, com 22 mortes",
    "fontes": "CDC, Ministério da Saúde",
-   "motivo": "Dados do CDC até 17/12: 9.210 casos, 44 surtos em 47 jurisdições, 96% ligados a surto; 1.382 casos novos na última semana, Wisconsin à frente (2.725). 41% dos casos em adultos. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP.",
+   "motivo": "Dados do CDC até 17/12: 9.210 casos, 44 surtos em 47 jurisdições, 96% ligados a surto; 1.382 casos novos na última semana, Wisconsin à frente (2.725). 41% dos casos em adultos. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP. Em 22/12 o CDC lançou um plano para recuperar a eliminação, ainda sem metas.",
    "url": "https://www.cdc.gov/measles/data-research/index.html"
   },
   {
@@ -551,7 +582,7 @@
    "classe": "ok",
    "titulo": "Ebola (vírus Bundibugyo) na RDC e outros países: 13.668 casos confirmados e 6.847 mortes",
    "fontes": "CDC",
-   "motivo": "Dados do CDC até 19/12: segundo maior surto de ebola da história, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos em Uganda e França). Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "motivo": "Dados do CDC até 19/12: segundo maior surto de ebola da história, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos em Uganda e França). Ainda não há vacina específica: os primeiros resultados de eficácia são esperados para o início de 2027. Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
    "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
   },
   {
