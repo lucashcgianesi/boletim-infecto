@@ -1,77 +1,77 @@
 {
- "data": "2026-12-24",
- "dataExtenso": "Quinta, 24 de dezembro de 2026",
+ "data": "2026-12-25",
+ "dataExtenso": "Sexta, 25 de dezembro de 2026",
  "se": 51,
  "destaques": [
   {
-   "nivel": "r",
-   "titulo": "Injetáveis: conferir no estoque dexametasona 4 mg/mL (Teuto, lote 5198859) e glicose 50% (Samtec, lote GQX), recolhidos pela Anvisa em 23/12.",
-   "texto": "A dexametasona tinha material particulado e a glicose, sedimento preto no líquido. Uso, venda e distribuição dos dois lotes estão suspensos."
+   "nivel": "a",
+   "titulo": "COVID-19 grave segue em alta em SP: no país, já é 42% dos casos e 66% das mortes por SRAG com vírus identificado.",
+   "texto": "InfoGripe da SE 50, com dados das últimas quatro semanas. São Paulo está entre os 13 estados com aumento, mas fora da lista dos que têm incidência moderada a muito alta."
   },
   {
    "nivel": "a",
-   "titulo": "Arboviroses: Ministério da Saúde renova o alerta para o verão com El Niño e cita DENV-3 em aumento em SP.",
-   "texto": "No estado, a dengue da SE 27 à 49 ficou 48,9% abaixo de 2025, mas Campinas aparece com sinal inicial de expansão. A nota lembra que óbito suspeito é de notificação em até 24 horas."
+   "titulo": "Febre amarela: 11 dos 15 casos do Brasil em 2026 foram em SP, com 6 mortes, e nenhum dos 15 tinha registro de vacina.",
+   "texto": "Está no alerta da OPAS de 10/12, que só entrou no boletim hoje. Os casos foram entre março e junho; o verão reabre o período de maior risco, então vale checar a vacina de quem vai a área de mata."
   },
   {
    "nivel": "i",
-   "titulo": "Enterobacterales resistentes a carbapenêmico: meta-análise liga os antimicrobianos mais novos a menor mortalidade (RR 0,62) e menos lesão renal (RR 0,42).",
-   "texto": "São 11 estudos e 1.172 pacientes, juntando ensaios randomizados e observacionais, então parte do efeito pode ser viés de seleção."
+   "titulo": "Febre até 72 horas depois da vacina, em bebês de 42 a 90 dias: infecção bacteriana invasiva foi rara (0,07%), mas infecção urinária apareceu em 3%.",
+   "texto": "Meta-análise de 30 estudos na Pediatrics. Só 1.067 bebês eram recém-vacinados e o intervalo de confiança é muito largo."
   }
  ],
  "artigos": [
   {
-   "id": "a1224-1",
-   "tema": "Resistência antimicrobiana",
-   "fonte": "Cureus (via PubMed)",
-   "tipo": "Revisão sistemática e meta-análise",
-   "titulo": "Infecção por Enterobacterales resistente a carbapenêmico: esquemas mais novos com menor mortalidade e menos lesão renal",
-   "resumo": "11 estudos comparativos, randomizados e observacionais, com 1.172 adultos; busca até junho de 2026. Com os esquemas novos, mortalidade por todas as causas menor (RR 0,62; IC 95% 0,48 a 0,80), mais cura clínica (RR 1,60; 1,38 a 1,86), mais erradicação microbiológica (RR 1,37; 1,05 a 1,79) e menos lesão renal aguda (RR 0,42; 0,30 a 0,61). Sem diferença em recorrência, diálise, duração do tratamento e tempo de internação. Cautela: autor único, estudos observacionais no conjunto, e o resumo não separa por droga nem por tipo de carbapenemase, o que pesa onde há NDM. Publicada em 19/11 e indexada agora no PubMed.",
-   "relevancia": 3,
-   "url": "https://doi.org/10.7759/cureus.119971",
-   "porque": "tema resistência, que você marcou como útil e com ajuste manual seu; toca na escolha do tratamento de CRE na UTI",
-   "preprint": false,
-   "dia": true,
-   "semana": false
-  },
-  {
-   "id": "a1224-2",
-   "tema": "Resistência antimicrobiana",
-   "fonte": "J Int Med Res (via PubMed)",
-   "tipo": "Revisão sistemática e meta-análise",
-   "titulo": "E. coli urinária na China: 61% de resistência a ciprofloxacino, contra 5% ou menos a nitrofurantoína e fosfomicina",
-   "resumo": "72 estudos observacionais (2002 a 2024) e 49.371 isolados. Na China continental, resistência de 86% a ampicilina, 65% a cefazolina, 61% a cefuroxima e 61% a ciprofloxacino; carbapenêmicos, nitrofurantoína e fosfomicina em 5% ou menos, piperacilina-tazobactam perto de 5%. Em Taiwan os números são menores: 30% para levofloxacino e 28% para cefuroxima. Os dados cobrem mais de 20 anos e não valem para o Brasil: a escolha empírica depende do antibiograma local. Publicada em 22/12.",
-   "relevancia": 2,
-   "url": "https://doi.org/10.1177/03000605261517884",
-   "porque": "tema resistência, com ajuste manual seu; complementa a revisão de ontem sobre infecção urinária no idoso",
-   "preprint": false,
-   "dia": true,
-   "semana": false
-  },
-  {
-   "id": "a1224-3",
+   "id": "a1225-1",
    "tema": "Vacinas",
-   "fonte": "Int J Infect Dis (via PubMed)",
-   "tipo": "Revisão sistemática (sem meta-análise)",
-   "titulo": "Vacina pneumocócica na doença respiratória crônica: evidência direta ainda é fraca",
-   "resumo": "31 estudos: 5 ensaios randomizados, 25 observacionais e 1 de custo-efetividade; 19 só com DPOC. Os três observacionais de PCV13 na DPOC viram menos internações; na PPV23, só 1 de 5 viu menos exacerbações, e um ensaio não mostrou diferença na mortalidade (19,1% contra 19,5%). Nenhum dos 3 estudos com desfecho específico de pneumococo foi significativo. Certeza baixa a muito baixa, com asma e bronquiectasia pouco estudadas; vários autores têm vínculo com fabricantes. Falta de prova não é prova de ineficácia: o risco de pneumonia nesses pacientes é de 1,3 a 13,5 vezes maior. Publicada em 9/12; dados conforme a matéria do Pharmacy Times, porque o artigo não abriu hoje.",
-   "relevancia": 2,
-   "url": "https://doi.org/10.1016/j.ijid.2026.109321",
-   "porque": "ajuda na conversa sobre vacina no ambulatório e na alta do paciente com DPOC",
+   "fonte": "Pediatrics (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise",
+   "titulo": "Bebê de 42 a 90 dias com febre logo após a vacina: infecção invasiva é rara, infecção urinária nem tanto",
+   "resumo": "30 estudos e 6.917 bebês febris, 1.067 deles vacinados nas 72 horas anteriores. Bacteremia ou meningite em 0,07% dos recém-vacinados (IC 95% 0,00 a 6,81) contra 1,43% dos demais (1,07 a 1,95): uma bacteremia e nenhuma meningite. Infecção urinária em 3,18% (1,84 a 5,45) contra 9,76% (7,12 a 13,24). Nos vacinados, a infecção urinária foi de 2,41% nas primeiras 24 horas e de 10,09% entre 24 e 72 horas. Cautela: grupo vacinado pequeno, intervalo muito largo para doença invasiva e muitos estudos sem dado de vacinação. Publicada em 14/12; números do resumo.",
+   "relevancia": 3,
+   "url": "https://doi.org/10.1542/peds.2026-077844",
+   "porque": "decisão comum no pronto-socorro infantil; ajuda a discutir quem precisa de urina, sangue e líquor",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1224-4",
-   "tema": "Tuberculose",
-   "fonte": "Clin Infect Dis",
-   "tipo": "Estudo epidemiológico (comunicação breve)",
-   "titulo": "Tuberculose e HIV em centros de detenção de imigrantes nos EUA sobem mais de 20% ao ano",
-   "resumo": "18 unidades administradas pela agência de imigração dos EUA, de 2019 a 2023. A taxa de casos de tuberculose subiu 22% ao ano e a de HIV, 21% ao ano, com grande variação entre as unidades. Os autores pedem triagem padronizada de TB e teste de HIV oferecido a todos, com opção de recusar. O resumo não traz as taxas absolutas. Publicado em 22/12.",
+   "id": "a1225-2",
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Diseases (via PubMed)",
+   "tipo": "Revisão sistemática com meta-análise exploratória",
+   "titulo": "Doxi-PEP e gonococo com alta resistência à tetraciclina: os dados ainda não permitem concluir",
+   "resumo": "21 estudos, 9 na análise. Só dois ensaios randomizados (DoxyPEP, nos EUA, e DOXYVAC) puderam ser somados: RR 2,22 (IC 95% 0,91 a 5,43), sem significância e com intervalo enorme no método mais conservador. Nos observacionais, King County achou RR ajustado de 1,16 (0,93 a 1,46) e Milão, OR ajustado de 1,87 (1,01 a 3,47), que perdeu significância após correção para comparações múltiplas. Limites: poucos isolados resistentes, pouca cultura com antibiograma e revisão sem registro prévio. Ausência de prova não é prova de segurança. Publicada em 1/12 e indexada agora no PubMed.",
+   "relevancia": 2,
+   "url": "https://doi.org/10.3390/diseases14120467",
+   "porque": "tema resistência, que você marcou como útil e com ajuste manual seu; completa o estudo de 16/12 sobre doxi-PEP e cultura de gonococo",
+   "preprint": false,
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1225-3",
+   "tema": "Micoses",
+   "fonte": "Mycopathologia (via PubMed)",
+   "tipo": "Revisão narrativa estruturada",
+   "titulo": "Trichophyton indotineae na América Latina: três casos confirmados, dois no Brasil, e provável subdiagnóstico",
+   "resumo": "Revisão de autores brasileiros com 43 estudos. Um dos casos do Brasil, em São Paulo (2024), não tinha viagem à Ásia. Microscopia e cultura não separam a espécie: é preciso sequenciar ITS ou usar MALDI-TOF com biblioteca própria. Em uma meta-análise de casos selecionados, 85,3% dos isolados eram resistentes à terbinafina e 21,9% ao itraconazol. Os autores sugerem investigar a tinha que falha com terbinafina, sobretudo extensa, e propõem itraconazol 200 mg/dia por 4 a 12 semanas; recorrência relatada de 19,7%. A proposta é opinião de especialistas, sem validação na região e sem avaliação formal de viés. Publicada em 10/12.",
+   "relevancia": 2,
+   "url": "https://doi.org/10.1007/s11046-026-01131-z",
+   "porque": "tema micoses, que você marcou como útil; há caso em São Paulo sem viagem à Ásia",
+   "preprint": false,
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1225-4",
+   "tema": "Sepse",
+   "fonte": "BMC Infect Dis (via PubMed)",
+   "tipo": "Revisão de escopo",
+   "titulo": "Inteligência artificial para detectar sepse no pronto-socorro: 77 estudos, poucos testados na vida real",
+   "resumo": "De 9.403 registros, 77 estudos entraram, com busca até setembro de 2024. A maioria é retrospectiva: só 13% testaram o método de forma prospectiva em novos pacientes e 14% fizeram validação externa. Apenas dois usaram dados do pré-hospitalar. Os autores dizem que não está claro se o desempenho relatado se mantém na prática. Publicada em 17/12.",
    "relevancia": 1,
-   "url": "https://doi.org/10.1093/cid/ciag719",
-   "porque": "tema tuberculose, que você marcou como útil; reforça triagem de TB e HIV em quem passou por privação de liberdade",
+   "url": "https://doi.org/10.1186/s12879-026-14857-4",
+   "porque": "útil antes de avaliar alerta automático de sepse no hospital: pedir validação externa e prospectiva",
    "preprint": false,
    "dia": true,
    "semana": false
@@ -398,9 +398,9 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP. Dengue e chikungunya na SE 50 (13 a 19 dez), InfoDengue, sem mudança desde ontem (consulta em 24/12). Dados do estado na nota do Ministério da Saúde de 16/12. Mpox de 22/12. Vírus respiratórios na SE 49: informe do Ministério da Saúde e InfoGripe; a SE 50 ainda não estava disponível. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Dengue segue em verde na SE 50 na capital; no estado, 79.330 casos e 45 mortes em 2026",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 31 a 50 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49; verde na SE 50, com Rt estimado de 0,98. A SE 50 é estimativa (nowcast, IC 920 a 6.404 casos) e o nível pode mudar. Fonte: InfoDengue (Fiocruz/FGV), consulta em 24/12.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 50 (13 a 19 dez), InfoDengue, consulta em 25/12. Vírus respiratórios: InfoGripe da SE 50, divulgado em 24/12, com percentuais do país nas quatro últimas semanas; o informe do Ministério da Saúde da SE 50 ainda não estava disponível. Dados do estado para arboviroses na nota do Ministério da Saúde de 16/12. Mpox de 22/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "COVID-19 grave em alta em SP; dengue segue em verde na capital na SE 50",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 31 a 50 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49; verde na SE 50, com Rt estimado de 0,98. A SE 50 é estimativa (nowcast, IC 920 a 6.404 casos) e o nível pode mudar. As semanas recentes são revisadas a cada consulta. Fonte: InfoDengue (Fiocruz/FGV), consulta em 25/12.",
   "serie": {
    "inicioSE": 31,
    "limiar": null,
@@ -411,19 +411,19 @@
     8.9,
     8.5,
     7.9,
-    8.3,
+    8.4,
     9.8,
     10.8,
     10.4,
     11.6,
-    12.2,
+    12.1,
     10.9,
     15.4,
     13.8,
-    17.5,
-    17.6,
-    17.5,
-    16.7,
+    17.2,
+    17.9,
+    18.3,
+    18.1,
     17.5
    ]
   },
@@ -434,7 +434,7 @@
     "unidade": "/100 mil",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "Capital: SE 50 estimada, cerca de 2.140 casos (IC 920 a 6.404); era laranja na SE 49, e a incidência quase não caiu · InfoDengue. Estado: 79.330 casos e 45 mortes até a SE 49, com DENV-3 em aumento · MS"
+    "nota": "Capital: SE 50 estimada, cerca de 2.140 casos (IC 920 a 6.404); era laranja na SE 49 (18,1/100 mil), e a queda ainda é pequena · InfoDengue. Estado: 79.330 casos e 45 mortes até a SE 49, com DENV-3 em aumento · MS"
    },
    {
     "nome": "Chikungunya",
@@ -458,7 +458,7 @@
     "unidade": "",
     "nivel": "Atenção",
     "classe": "amb",
-    "nota": "36% dos casos e 63% dos óbitos de SRAG com vírus no país nas SE 46 a 49; InfoGripe lista SP entre os estados com SRAG por COVID-19 em alta · MS e InfoGripe, SE 49"
+    "nota": "42,1% dos casos e 65,8% dos óbitos de SRAG com vírus no país nas quatro semanas até a SE 50 (39,4% e 62,2% no boletim anterior); SP entre os 13 estados em alta, sem número próprio no boletim · InfoGripe, SE 50"
    },
    {
     "nome": "SRAG por influenza",
@@ -466,7 +466,7 @@
     "unidade": "",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "9% dos casos e 14% dos óbitos de SRAG com vírus nas SE 46 a 49; influenza A em leve alta fora de época, puxada pelo RJ; influenza B em queda · MS, SE 49"
+    "nota": "influenza A: 8,5% dos casos e 10,8% dos óbitos de SRAG com vírus no país nas quatro semanas até a SE 50; leve alta nacional puxada pelo RJ. Influenza B em nível muito baixo · InfoGripe, SE 50"
    },
    {
     "nome": "SRAG por VSR",
@@ -474,15 +474,15 @@
     "unidade": "",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "positividade nos níveis mínimos, dentro do esperado · MS, SE 49"
+    "nota": "5,2% dos casos de SRAG com vírus no país; estável ou em queda, em nível muito baixo · InfoGripe, SE 50"
    },
    {
     "nome": "Rinovírus",
-    "valor": "29%",
+    "valor": "31%",
     "unidade": "dos positivos",
-    "nivel": "Predomina",
+    "nivel": "Segundo lugar",
     "classe": "ok",
-    "nota": "segundo vírus mais frequente em SRAG nas SE 46 a 49 · MS, SE 49"
+    "nota": "segundo vírus mais frequente em SRAG no país, atrás da COVID-19; estável ou em queda · InfoGripe, SE 50"
    },
    {
     "nome": "Sarampo",
@@ -495,6 +495,15 @@
   ]
  },
  "surtos": [
+  {
+   "id": "s1225-1",
+   "risco": "Alto",
+   "classe": "red",
+   "titulo": "Febre amarela: 15 casos e 8 mortes no Brasil em 2026, com 11 casos e 6 mortes em SP",
+   "fontes": "OPAS (alerta de 10/12)",
+   "motivo": "Dados até a SE 47. Locais prováveis de infecção em SP: Lagoinha (6), Cruzeiro (2), Araçariguama, Cunha e Lençóis Paulista (1 cada). Os casos brasileiros começaram entre 19/3 e 12/6, e nenhum tinha registro de vacina. Nas Américas são 111 casos e 51 mortes, com Colômbia à frente (60) e transmissão em áreas antes sem risco. Vacinar pelo menos 10 dias antes de viagem; internar todo caso suspeito e notificar de imediato.",
+   "url": "https://www.paho.org/en/documents/epidemiological-alert-yellow-fever-americas-region-10-december-2026"
+  },
   {
    "id": "s1208-1",
    "risco": "Alto",
@@ -523,6 +532,15 @@
    "url": "https://www.cdc.gov/han/php/notices/han00535.html"
   },
   {
+   "id": "s1225-2",
+   "risco": "Médio",
+   "classe": "amb",
+   "titulo": "Hantavírus nas Américas: 265 casos e 76 mortes em 2026; Brasil com 26 casos, 4 em SP",
+   "fontes": "OPAS (alerta de 11/12)",
+   "motivo": "No Brasil, 8 mortes até a SE 48 (letalidade de 31%), abaixo dos 39 casos de 2025. Argentina tem 69 casos e Chile, 60, com 23 mortes em cada. A transmissão entre pessoas é ligada ao vírus Andes, em contato próximo. Pensar em hantavírus com febre, mialgia e plaquetas baixas após exposição a roedores nas 6 semanas anteriores: quarto individual, N95 e proteção ocular antes da confirmação, volume restrito e UTI cedo.",
+   "url": "https://www.paho.org/en/documents/epidemiological-alert-hantavirus-americas-region-11-december-2026"
+  },
+  {
    "id": "s1216-1",
    "risco": "Médio",
    "classe": "amb",
@@ -544,10 +562,10 @@
    "id": "s3",
    "risco": "Médio",
    "classe": "amb",
-   "titulo": "COVID-19: OMS monitora a variante PJ.2.1, em alta nos EUA e Canadá",
-   "fontes": "OMS",
-   "motivo": "SRAG por COVID-19 já sobe em SP. A PJ.2.1 (linhagem JN.1) liga melhor ao receptor ACE2 mas não parece escapar mais da imunidade; OMS classifica o risco adicional como baixo.",
-   "url": "https://www.who.int/publications/m/item/risk-evaluation-for-sars-cov-2-variant-under-monitoring--pj.2.1"
+   "titulo": "COVID-19: variante PJ.2.1 já é dois terços das amostras sequenciadas no Brasil",
+   "fontes": "OMS, Fiocruz (via Metrópoles)",
+   "motivo": "273 de 411 amostras de 15/11 a 12/12 (66%), em 17 unidades da federação, segundo a Fiocruz. SRAG por COVID-19 sobe em 13 estados, SP entre eles. A Fiocruz não vê sinal de escape à proteção da vacina e diz que ainda não dá para atribuir a alta à variante nem afirmar que ela seja mais grave; a OMS classifica o risco adicional como baixo.",
+   "url": "https://www.metropoles.com/saude/covid-casos-graves-sobem-em-13-estados-e-nova-pj-2-1-chega-a-66-do-total"
   },
   {
    "id": "s1208-2",
@@ -582,7 +600,7 @@
    "classe": "ok",
    "titulo": "Ebola (vírus Bundibugyo) na RDC e outros países: 13.668 casos confirmados e 6.847 mortes",
    "fontes": "CDC",
-   "motivo": "Dados do CDC até 19/12: segundo maior surto de ebola da história, com casos também em Uganda, Quênia, Nigéria e França (sem casos ativos em Uganda e França). Ainda não há vacina específica: os primeiros resultados de eficácia são esperados para o início de 2027. Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "motivo": "Dados do CDC até 19/12: segundo maior surto de ebola da história, com 13.637 casos na RDC e casos também em Uganda, Quênia, Nigéria e França. O Quênia declarou o fim do seu surto em 23/12 (9 casos, 2 mortes), segundo a OMS. Ainda não há vacina específica: os primeiros resultados de eficácia são esperados para o início de 2027. Os EUA barram a entrada de quem esteve na RDC nos últimos 21 dias. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
    "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
   },
   {
