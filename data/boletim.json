@@ -1,91 +1,105 @@
 {
- "data": "2026-12-29",
- "dataExtenso": "Terça, 29 de dezembro de 2026",
+ "data": "2026-12-30",
+ "dataExtenso": "Quarta, 30 de dezembro de 2026",
  "se": 52,
  "destaques": [
   {
    "nivel": "r",
-   "titulo": "Cateteres e portas implantáveis: Anvisa recolhe e suspende o uso de SmartPort, SmartPort+, UNI*FUSE, ACCU-VU e SOFT-VU.",
-   "texto": "Vale para lotes fabricados a partir de 5/2/2026 (VR Medical, RE 5.054, publicada em 28/12). Conferir estoque no centro cirúrgico, na hemodinâmica e na oncologia."
+   "titulo": "Água mineral Indaiá sem gás: Anvisa suspende e recolhe o lote 260718 por Pseudomonas aeruginosa.",
+   "texto": "RE 5.058, publicada em 29/12. Conferir copa, nutrição e quartos, com prioridade para imunossuprimidos, UTI e neonatologia."
   },
   {
    "nivel": "a",
-   "titulo": "COVID-19: cerca de 95% dos idosos e gestantes estão com a vacina atrasada, segundo o Ministério da Saúde.",
-   "texto": "E 90% dos menores de 2 anos não receberam nenhuma dose. O vírus responde por 65,8% das mortes por SRAG com vírus identificado no país."
+   "titulo": "Portador retal de CRE com sinais de infecção: cobrir cedo a bactéria colonizante se associou a menos mortes.",
+   "texto": "Coorte de 1.040 adultos em Pisa (CMI): 9 pontos a menos de mortalidade em 30 dias. É estudo observacional, e os autores insistem no descalonamento rápido."
   },
   {
    "nivel": "i",
-   "titulo": "HIV após falha de esquema com efavirenz ou nevirapina: dolutegravir suprime mais, e manter o tenofovir é melhor que trocar por zidovudina.",
-   "texto": "Meta-análise em rede no Lancet HIV: OR de 1,64 a 2,45 para o dolutegravir e de 2,01 para manter o tenofovir, em 96 semanas."
+   "titulo": "Pneumonia comunitária internada e estável: 5 dias de antibiótico não foram inferiores a 7 ou mais.",
+   "texto": "Ensaio randomizado no CMI, com 395 adultos: mortalidade em 90 dias de 3,1% contra 2,0%, dentro da margem de 6 pontos."
   }
  ],
  "artigos": [
   {
-   "id": "a1229-1",
-   "tema": "HIV",
-   "fonte": "Lancet HIV (via PubMed)",
-   "tipo": "Revisão sistemática e meta-análise em rede",
-   "titulo": "Falha do primeiro esquema de HIV: dolutegravir suprime mais, e vale manter o tenofovir",
-   "resumo": "20 estudos em pessoas com resposta virológica inadequada a esquema inicial com inibidor não nucleosídeo; a rede principal tem 10 ensaios. Em 96 semanas, o dolutegravir teve mais supressão (menos de 50 cópias/mL) que os comparadores, com OR de 1,64 (IC 95% 1,22 a 2,24) a 2,45 (1,65 a 3,64). Manter o tenofovir foi melhor que trocar por zidovudina (OR 2,01; 1,11 a 3,63). Em crianças, manter o abacavir reduziu a falha (RR 0,55; 0,40 a 0,75). Darunavir teve menos eventos graves que atazanavir, ambos potencializados. Certeza de moderada a alta. Limites: a revisão não foi registrada e dois ensaios têm alto risco de viés. Publicada em 21/12; números do resumo.",
+   "id": "a1230-1",
+   "tema": "Resistência antimicrobiana",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Coorte prospectiva com emulação de ensaio-alvo",
+   "titulo": "Portador retal de CRE com infecção: tratar cedo mirando a bactéria colonizante se associou a menor mortalidade",
+   "resumo": "1.040 adultos internados no Hospital Universitário de Pisa (2023 a 2025), colonizados por Enterobacterales resistente a carbapenêmico (CRE) e com sinais de infecção; em 312 a infecção era mesmo pela bactéria colonizante. Mortalidade em 30 dias de 20,6% com terapia dirigida precoce contra 28,2% sem ela. Após ajuste, diferença de -9 pontos (IC 95% -12,8 a -5,3). É preciso tratar 11 para evitar uma morte (8 a 19), ou 6 no choque séptico (3 a 18). O resultado não se repetiu em pneumonia e infecção intra-abdominal. Cautela: centro único e observacional, e 70% não tinham infecção pela CRE, daí o peso do descalonamento. Números do resumo.",
    "relevancia": 3,
-   "url": "https://doi.org/10.1016/S2352-3018(26)00256-0",
-   "porque": "ensaios randomizados com certeza de moderada a alta; pesa na escolha do segundo esquema no ambulatório de HIV",
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.023",
+   "porque": "tema resistência, que você marcou como útil e com ajuste manual seu; toca na escolha do empírico na UTI, onde a colonização por CRE é frequente",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1229-2",
-   "tema": "Vacinas",
-   "fonte": "Lancet Reg Health Eur (via PubMed)",
-   "tipo": "Revisão sistemática e meta-análise",
-   "titulo": "Vacina contra VSR na gestante: 74% menos internação do bebê na vida real, sem sinal de prematuridade",
-   "resumo": "21 estudos de mundo real. Efetividade de 73,6% (IC 95% 66,3 a 81,0) contra internação por infecção respiratória baixa por VSR em menores de 6 meses, com quatro estudos e 2.478 bebês. Vacinar entre 32 e 35 semanas não se associou a parto prematuro (OR 0,99; 0,87 a 1,10; três estudos, 16.394 gestações). A adesão média foi de só 27,1% (19,1 a 37,0), com enorme variação entre os estudos. Limite importante para nós: faltam dados de vacinação antes de 32 semanas, e o Brasil vacina a partir de 28. Publicada em 7/10 e indexada agora no PubMed.",
+   "id": "a1230-2",
+   "tema": "Stewardship",
+   "fonte": "Clin Microbiol Infect",
+   "tipo": "Ensaio randomizado de não inferioridade",
+   "titulo": "Pneumonia comunitária em internados: 5 dias de antibiótico não foram inferiores a 7 ou mais",
+   "resumo": "Ensaio multicêntrico e aberto (NCT04089787) com 395 adultos internados, idade mediana de 75 anos, estáveis entre o 3º e o 5º dia de tratamento. Mortalidade em 90 dias: 3,1% (6/196) com 5 dias e 2,0% (4/197) com 7 ou mais; diferença de 1,1 ponto (IC 95% -2,0 a 4,1), abaixo da margem de 6 pontos. Por protocolo, -0,1 ponto (-3,0 a 2,8). Ficaram de fora imunossuprimidos, pneumonia complicada e pacientes com necessidade de UTI. Limites: só 10 mortes no total, estudo aberto e mais desvio do protocolo no grupo de 5 dias (22% contra 7%). Números do resumo.",
    "relevancia": 3,
-   "url": "https://doi.org/10.1016/j.lanepe.2026.101847",
-   "porque": "ajuda a orientar gestantes e a equipe do pré-natal antes da próxima temporada de VSR",
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.024",
+   "porque": "ensaio randomizado que ajuda a encurtar tratamento na enfermaria, com critério simples de estabilidade clínica",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1229-3",
+   "id": "a1230-3",
    "tema": "Sepse",
-   "fonte": "Cureus (via PubMed)",
-   "tipo": "Revisão sistemática e meta-análise em rede de ensaios randomizados",
-   "titulo": "Choque séptico com disfunção do miocárdio: levosimendana melhora a hemodinâmica, mas não a mortalidade",
-   "resumo": "Oito ensaios e apenas 314 pacientes, sete deles comparando levosimendana com dobutamina, sempre somadas à noradrenalina. Mortalidade em 28 a 30 dias sem diferença: RR 0,86 (IC 95% 0,65 a 1,13) com levosimendana e 1,07 (0,65 a 1,74) com adrenalina. Em 24 horas, a levosimendana teve índice cardíaco maior (0,36 L/min/m²) e lactato menor (1,18 mmol/L). Certeza muito baixa em todas as comparações; o dado da adrenalina vem de um único ensaio. Os autores dizem que não dá para guiar a prática. Publicada em 23/11; números do resumo.",
+   "fonte": "Emerg Med J (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise de ensaios randomizados",
+   "titulo": "Cristaloide balanceado ou soro fisiológico na sepse: menos mortes em 30 dias, sem diferença em 90 dias nem no rim",
+   "resumo": "Nove estudos e 7.232 pacientes. A mortalidade em 30 dias foi menor com solução balanceada (RR 0,85; IC 95% 0,78 a 0,92; I² de 0%), com certeza classificada como alta pelos autores. Não houve diferença em mortalidade hospitalar, mortalidade em 90 dias, lesão renal aguda ou eventos renais maiores em 28 a 30 dias; o resumo não traz os números desses desfechos. O benefício que aparece em 30 dias e some em 90 pede leitura cautelosa. Publicada em 29/12; números do resumo.",
    "relevancia": 2,
-   "url": "https://doi.org/10.7759/cureus.120115",
-   "porque": "dúvida comum na UTI; mostra que a melhora hemodinâmica ainda não virou sobrevida",
+   "url": "https://doi.org/10.1136/emermed-2026-216409",
+   "porque": "dúvida diária no pronto-socorro e na UTI, com dados só de ensaios randomizados",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1229-4",
+   "id": "a1230-4",
    "tema": "IRAS",
-   "fonte": "BMC Infect Dis (via PubMed)",
-   "tipo": "Revisão sistemática",
-   "titulo": "Infecção hospitalar pesa mais em quem é mais pobre: 21 estudos dos EUA",
-   "resumo": "Revisão de estudos de 2014 a 2024 sobre MRSA, C. difficile, infecção urinária por cateter, infecção de corrente sanguínea por cateter central, pneumonia associada à ventilação e infecção de sítio cirúrgico. O seguro público para baixa renda se associou a mais C. difficile e infecção de sítio cirúrgico; bairros de baixa renda, a mais infecção por cateter central em crianças; áreas mais vulneráveis, a mais MRSA. O resumo não traz medidas de efeito. Limites: um só revisor fez quase todo o trabalho e todos os estudos são dos EUA, então transportar para o SUS exige cautela. Publicada em 3/10 e indexada agora no PubMed.",
-   "relevancia": 1,
-   "url": "https://doi.org/10.1186/s12879-026-14562-2",
-   "porque": "tema IRAS, que você marcou como útil; sugere olhar vulnerabilidade social na vigilância da CCIH",
+   "fonte": "J Visc Surg (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise",
+   "titulo": "C. difficile após fechamento de estoma: cerca de 3% em 30 dias, e o quadro pode confundir com fístula",
+   "resumo": "23 estudos, com 490 casos em 20.776 cirurgias. Incidência em 30 dias de 2,84% (IC 95% 2,04 a 3,95; dez estudos). Entre os pacientes testados, 25% foram positivos (16,9 a 36,4). Quem teve C. difficile nos seis meses anteriores teve mais infecção: 10 de 42, contra 27 de 403. Febre e leucocitose foram mais comuns nos infectados, mas o número de evacuações foi parecido. Os autores sugerem lembrar do diagnóstico na recuperação atípica, sobretudo nas duas primeiras semanas, sem deixar de investigar fístula ou sepse abdominal. Não apoiam triagem de rotina nem profilaxia. Publicada em 21/12; números do resumo.",
+   "relevancia": 2,
+   "url": "https://doi.org/10.1016/j.jviscsurg.2026.11.001",
+   "porque": "tema IRAS, que você marcou como útil; bom assunto para conversar com a cirurgia",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1229-5",
-   "tema": "Hepatites",
-   "fonte": "JAMA",
-   "tipo": "Estudo de disponibilidade de serviços",
-   "titulo": "Hepatite C nos serviços de tratamento de dependência química dos EUA: quanto se oferece de teste e tratamento",
-   "resumo": "O estudo mede a oferta de teste e tratamento de hepatite C em serviços ambulatoriais para uso de substâncias, inclusive os que não usam medicação. A introdução lembra que cerca de 4 milhões de pessoas têm hepatite C crônica nos EUA e que a prescrição de antivirais cai todo ano desde 2015, apesar da cura acima de 95%. O texto é fechado e os resultados não estavam acessíveis hoje, por isso não citamos números do estudo. Publicado em 28/12.",
+   "id": "a1230-5",
+   "tema": "Vacinas",
+   "fonte": "Hum Vaccin Immunother (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise de ensaios de fase 3",
+   "titulo": "Pneumocócica 20-valente no bebê: cobre mais sorotipos, com anticorpos um pouco menores para os da 13-valente",
+   "resumo": "Três ensaios e 3.641 lactentes. Após a série primária, a razão de anticorpos (20-valente sobre 13-valente) foi de 0,54 (sorotipo 6B) a 0,82 (sorotipo 14) e cumpriu não inferioridade em 12 dos 13 sorotipos comuns; após o reforço, em 11. No critério de soropositividade, sete sorotipos falharam em ao menos um ensaio. Segurança parecida. O que isso significa em doença evitada ainda não se sabe: faltam estudos de efetividade. Publicada em 29/12; números do resumo, que não traz intervalos de confiança.",
+   "relevancia": 2,
+   "url": "https://doi.org/10.1080/21645515.2026.2773806",
+   "porque": "ajuda a responder pais e pediatras sobre a troca de vacina",
+   "preprint": false,
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1230-6",
+   "tema": "Arboviroses",
+   "fonte": "Trop Med Infect Dis (via PubMed)",
+   "tipo": "Revisão sistemática",
+   "titulo": "Genética e dengue grave: poucos marcadores se repetem, e nenhum está pronto para uso",
+   "resumo": "78 estudos de 19 países, sem meta-análise. As variantes com melhor sustentação são MICB (rs3132468) e PLCE1, com descoberta em genoma completo e replicação independente. Um escore poligênico separou dengue grave da não grave (OR 3,94; IC 95% 2,84 a 5,45), em um único estudo de 7.460 pessoas. Mas 59 das 70 variantes vêm de um só estudo, e a mediana de participantes foi de 229. Os autores tratam tudo como candidato, não como biomarcador validado. Publicada em 17/12.",
    "relevancia": 1,
-   "url": "https://doi.org/10.1001/jama.2026.26599",
-   "porque": "único artigo novo de infectologia que achamos hoje nas revistas da lista",
+   "url": "https://doi.org/10.3390/tropicalmed11120374",
+   "porque": "tema Arboviroses, com ajuste manual seu; é informativo e não muda conduta",
    "preprint": false,
    "dia": true,
    "semana": false
@@ -162,6 +176,36 @@
   }
  ],
  "diretrizes": [
+  {
+   "id": "d1230-1",
+   "orgao": "ANVISA",
+   "status": "Nova",
+   "classe": "red",
+   "data": "29 dez",
+   "titulo": "RE 5.058/2026: recolhimento e suspensão de um lote de água mineral Indaiá por Pseudomonas aeruginosa",
+   "mudancas": [
+    "Água mineral natural sem gás Indaiá, 500 mL, lote 260718 (Carmo Mineração, Água Salute): suspensos venda, distribuição, propaganda e uso",
+    "Motivo: Pseudomonas aeruginosa em amostra de 250 mL, em laudo definitivo do Lacen do Distrito Federal",
+    "A medida vale só para esse lote, não para toda a marca"
+   ],
+   "impacto": "Nutrição, copa e quartos: conferir e retirar o lote. O risco é maior para recém-nascidos, idosos, internados e imunossuprimidos. Dados lidos na imprensa (Francês News e Tribuna do Sertão)",
+   "url": "https://francesnews.com.br/post/2026/12/29/51265-anvisa-manda-recolher-lote-de-agua-indaia-apos-detectar-bacteria"
+  },
+  {
+   "id": "d1230-2",
+   "orgao": "IDSA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "22 dez",
+   "titulo": "IDSA 2026: risco de infecção com imunomoduladores de alvo específico (parte 1: vírus, fungos e micobactérias)",
+   "mudancas": [
+    "Avalia 234 agentes aprovados pela FDA, sobretudo anticorpos monoclonais e inibidores de quinase, em quatro categorias: sem risco conhecido, possível, provável ou definido, e teórico",
+    "A categoria orienta a conduta: observar sintomas, fazer vigilância laboratorial ou triagem, ou considerar profilaxia. Drogas da mesma classe não têm, necessariamente, o mesmo risco",
+    "Não inclui corticoide, quimioterapia citotóxica nem CAR-T. A parte de bactérias e parasitas é esperada para o início de 2027"
+   ],
+   "impacto": "Interconsulta de reumatologia, hematologia e oncologia: há painel interativo para consulta por droga. É orientação clínica, sem graduação GRADE formal",
+   "url": "https://www.idsociety.org/practice-guideline/immunomodulators/"
+  },
   {
    "id": "d1229-1",
    "orgao": "ANVISA",
@@ -456,59 +500,59 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP. Dengue e chikungunya na SE 50 (13 a 19 dez), InfoDengue, nova consulta em 29/12: a SE 51 ainda não foi publicada e os números são os mesmos de ontem. Vírus respiratórios: InfoGripe da SE 50, divulgado em 24/12, com percentuais do país nas quatro últimas semanas. Dados do estado para arboviroses na nota do Ministério da Saúde de 16/12. Mpox até 23/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Sem dado novo de dengue desde a SE 50, em verde na capital; COVID-19 segue em alta no estado",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 31 a 50 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49; verde na SE 50, com Rt estimado de 0,98. A SE 50 é estimativa (nowcast, IC 920 a 6.404 casos) e o nível pode mudar. As semanas recentes são revisadas a cada consulta. Fonte: InfoDengue (Fiocruz/FGV), consulta em 29/12.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 51 (20 a 26 dez), InfoDengue, consulta em 30/12: semana nova, com revisão das anteriores. Mpox até 29/12, segundo o governo do estado. Vírus respiratórios: InfoGripe da SE 50, divulgado em 24/12, com percentuais do país nas quatro últimas semanas. Dados do estado para arboviroses na nota do Ministério da Saúde de 16/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Dengue em queda na estimativa, mas o nível vai a amarelo na capital; mpox passa de 1.100 casos no estado",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 32 a 51 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49, verde na SE 50 e amarelo na SE 51, com Rt estimado de 0,75. A SE 51 é estimativa (nowcast, IC 519 a 5.249 casos), feita com só 187 casos já notificados e em semana de Natal, quando a notificação costuma atrasar: a queda ainda precisa de confirmação. A SE 50 foi revisada de 17,5 para 14,5. Fonte: InfoDengue (Fiocruz/FGV), consulta em 30/12.",
   "serie": {
-   "inicioSE": 31,
+   "inicioSE": 32,
    "limiar": null,
    "valores": [
-    9.8,
     9.0,
     10.4,
     8.9,
+    8.6,
+    8.1,
     8.5,
-    7.9,
-    8.4,
-    9.8,
+    9.9,
     10.8,
     10.4,
-    11.6,
+    11.5,
     12.1,
-    10.9,
+    10.8,
     15.4,
     13.8,
-    17.2,
-    17.9,
-    18.3,
-    18.1,
-    17.5
+    17.1,
+    17.6,
+    18.6,
+    17.8,
+    14.5,
+    12.7
    ]
   },
   "cards": [
    {
     "nome": "Dengue",
-    "valor": "17,5",
+    "valor": "12,7",
     "unidade": "/100 mil",
-    "nivel": "Verde",
-    "classe": "ok",
-    "nota": "Capital: SE 50 estimada, cerca de 2.140 casos (IC 920 a 6.404); era laranja na SE 49 (18,1/100 mil), e a queda ainda é pequena · InfoDengue. Estado: 79.330 casos e 45 mortes até a SE 49, com DENV-3 em aumento · MS"
+    "nivel": "Amarelo",
+    "classe": "amb",
+    "nota": "Capital: SE 51 estimada, cerca de 1.550 casos (IC 519 a 5.249); era 14,5/100 mil na SE 50, em verde, e 17,8 na SE 49, em laranja · InfoDengue. Estado: 79.330 casos e 45 mortes até a SE 49, com DENV-3 em aumento · MS"
    },
    {
     "nome": "Chikungunya",
     "valor": "0,07",
     "unidade": "/100 mil",
-    "nivel": "Verde",
-    "classe": "ok",
-    "nota": "Capital: 8 casos estimados na SE 50 (IC 2 a 24) · InfoDengue. Estado: 2.296 casos prováveis até a SE 49 · MS"
+    "nivel": "Amarelo",
+    "classe": "amb",
+    "nota": "Capital: 9 casos estimados na SE 51 (IC 4 a 24), contra 7 na SE 50; o nível subiu, mas os números são muito baixos · InfoDengue. Estado: 2.296 casos prováveis até a SE 49 · MS"
    },
    {
     "nome": "Mpox",
-    "valor": "1.029",
+    "valor": "1.106",
     "unidade": "casos no estado em 2026",
     "nivel": "Atenção",
     "classe": "amb",
-    "nota": "2 mortes no estado; dados até 23/12 · MS, via InfoMoney/Bloomberg. Capital: 628 casos em 22/12 · MS. A cidade recebeu 3.700 frascos de vacina desde 25/11 · Secretaria Municipal da Saúde"
+    "nota": "2 mortes no estado; 683 casos na capital; dados até 29/12 · Agência SP, via Diário de Suzano. Eram 1.029 no estado até 23/12. A capital retirou mais 200 frascos de vacina em 29/12, e o estado pediu outros 3 mil ao ministério para primeiras doses"
    },
    {
     "nome": "SRAG por COVID-19",
@@ -566,10 +610,10 @@
    "id": "s1208-1",
    "risco": "Alto",
    "classe": "red",
-   "titulo": "Mpox: cerca de 3.400 casos no Brasil em 2026 e seis mortes; SP tem 1.029 casos",
-   "fontes": "Ministério da Saúde, SES de Goiás e Secretaria Municipal da Saúde de SP (via imprensa, 22 a 26/12)",
-   "motivo": "Dados até 23/12. A sexta morte foi confirmada em Goiás em 22/12: homem de 32 anos, com HIV e imunossupressão, sem vacina; as outras foram no RJ (3) e em SP (2). Em cinco estados, SP entre eles, os casos semanais caíram de 441 (22 a 28/11) para 226 (6 a 12/12), mas o ministro da Saúde alertou que as festas podem reverter a queda. A capital recebeu 3.700 frascos de vacina desde 25/11, e o ministério negocia mais 127 mil a partir de janeiro. Pedir PCR em lesão suspeita, oferecer teste de HIV e garantir a segunda dose, com intervalo mínimo de 28 dias.",
-   "url": "https://www.tribunadosertao.com.br/vida-e-saude/2026/12/24/1052548-mpox-ministerio-da-saude-articula-acoes-com-anvisa-aeroportos-e-aplicativo-de-encontros"
+   "titulo": "Mpox: SP chega a 1.106 casos; Brasil tem cerca de 3.400 e seis mortes em 2026",
+   "fontes": "Governo de SP (29/12, via Diário de Suzano) e Ministério da Saúde (22/12, via imprensa)",
+   "motivo": "São 683 casos na capital e duas mortes no estado até 29/12. No país, o último balanço é de 22/12: 3.379 casos e seis mortes (3 no RJ, 2 em SP e 1 em GO). Nos cinco estados mais atingidos, SP entre eles, os casos semanais caíram de 441 (22 a 28/11) para 226 (6 a 12/12), mas subiram na Paraíba, no Maranhão, na Bahia, em Pernambuco e no RS. As festas podem reverter a queda. Na capital, a vacina está nos SAEs e no CRIE do Emílio Ribas. Pedir PCR em lesão suspeita, oferecer teste de HIV e garantir a segunda dose, com intervalo mínimo de 28 dias.",
+   "url": "https://www.diariodesuzano.com.br/regiao/2026/12/29/estado-libera-mais-200-frascos-de-vacina-contra-a-mpox-para-a-capital-paulista.html"
   },
   {
    "id": "s2",
@@ -613,7 +657,7 @@
    "classe": "amb",
    "titulo": "Arboviroses: OMS vê risco global moderado e alerta para o El Niño",
    "fontes": "OMS, Ministério da Saúde",
-   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. No Brasil, 544.358 casos prováveis de dengue até a SE 49, 66% abaixo de 2025, mas da SE 27 à 49 a dengue subiu 11% e a chikungunya, 19% (MS, dados de 14/12). Em SP o InfoDengue passou de laranja para verde na SE 50, mas a incidência estimada quase não caiu e o pico do verão ainda não chegou.",
+   "motivo": "Cerca de 2,5 milhões de casos de dengue e 1.503 mortes no mundo até setembro; chikungunya em 38 países. No Brasil, 544.358 casos prováveis de dengue até a SE 49, 66% abaixo de 2025, mas da SE 27 à 49 a dengue subiu 11% e a chikungunya, 19% (MS, dados de 14/12). Na capital paulista, a estimativa do InfoDengue cai desde a SE 48, mas o nível foi a amarelo na SE 51 e o pico do verão ainda não chegou.",
    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
   },
   {
@@ -629,19 +673,19 @@
    "id": "s1208-2",
    "risco": "Médio",
    "classe": "amb",
-   "titulo": "Sarampo nos EUA passa de 9 mil casos em 2026, com 22 mortes",
-   "fontes": "CDC, Ministério da Saúde",
-   "motivo": "Dados do CDC até 17/12: 9.210 casos, 44 surtos em 47 jurisdições, 96% ligados a surto; 1.382 casos novos na última semana, Wisconsin à frente (2.725). 41% dos casos em adultos. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP. Em 22/12 o CDC lançou um plano para recuperar a eliminação, ainda sem metas.",
+   "titulo": "Sarampo nos EUA se aproxima de 10 mil casos em 2026, com 23 mortes",
+   "fontes": "CDC",
+   "motivo": "Dados do CDC até 28/12: 9.934 casos em 47 jurisdições, contra 9.210 até 17/12 e 2.289 em todo o ano de 2025. São 44 surtos novos no ano, e 96% dos casos têm ligação com surto. Viagens de fim de ano e cobertura vacinal irregular aumentam o risco de importação para SP. Perguntar viagem e situação vacinal em febre com exantema, e isolar na suspeita.",
    "url": "https://www.cdc.gov/measles/data-research/index.html"
   },
   {
    "id": "s1209-1",
    "risco": "Médio",
    "classe": "amb",
-   "titulo": "Gripe sazonal nos EUA segue alta: 31 jurisdições com atividade alta ou muito alta e 25 mortes de crianças",
+   "titulo": "Gripe sazonal nos EUA volta a subir: 35 jurisdições com atividade alta ou muito alta e 27 mortes de crianças",
    "fontes": "CDC (FluView)",
-   "motivo": "Dados do CDC da semana encerrada em 12/12: internações caíram de 22.607 para 20.340, mas houve 10 mortes de crianças na semana. O CDC estima 10 milhões de casos e 7.800 mortes na temporada. Viajantes voltando do hemisfério norte nas festas podem trazer influenza fora da nossa sazonalidade.",
-   "url": "https://www.cdc.gov/fluview/surveillance/index.html"
+   "motivo": "Dados do CDC da semana encerrada em 19/12: 22.489 internações, contra 20.340 na semana anterior, e 35 jurisdições em nível alto ou muito alto (eram 31). O CDC estima ao menos 12 milhões de casos, 170 mil internações e 9.700 mortes na temporada. Viajantes voltando do hemisfério norte nas festas podem trazer influenza fora da nossa sazonalidade.",
+   "url": "https://www.cdc.gov/fluview/surveillance/2026-week-50.html"
   },
   {
    "id": "s1229-1",
@@ -665,10 +709,10 @@
    "id": "s1207-3",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC passa de 14 mil casos confirmados e 7 mil mortes",
-   "fontes": "Ministério da Saúde da RDC (via Al Jazeera/AP, 27/12) e CDC",
-   "motivo": "São 14.001 casos e 7.066 mortes desde maio, com 8 das 26 províncias atingidas; em 19/12 o CDC contava 13.637 casos e 6.843 mortes no país. Conflito armado e mais de 130 ataques a serviços de saúde atrapalham a resposta. Fora da RDC houve casos em Uganda (20 confirmados), Quênia (9), Nigéria (1) e França (1); Nigéria e Quênia já declararam o fim dos seus surtos. Ainda não há vacina específica aprovada. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+   "titulo": "Ebola (vírus Bundibugyo) na RDC passa de 14 mil casos confirmados e 7.100 mortes",
+   "fontes": "CDC (dados até 27/12, via ContagionLive)",
+   "motivo": "São 14.141 casos e 7.139 mortes na RDC, com 8 províncias atingidas; em 19/12 eram 13.637 e 6.843. A média segue em cerca de 63 casos novos por dia. Violência contra profissionais de saúde e falta de EPI atrapalham a resposta. Fora da RDC houve casos em Uganda (20 confirmados), Quênia (9), Nigéria (1) e França (1). Ainda não há vacina específica aprovada; três estão em teste na RDC. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100"
   },
   {
    "id": "s1221-1",
