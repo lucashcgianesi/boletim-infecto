@@ -1,105 +1,119 @@
 {
- "data": "2026-12-30",
- "dataExtenso": "Quarta, 30 de dezembro de 2026",
+ "data": "2026-12-31",
+ "dataExtenso": "Quinta, 31 de dezembro de 2026",
  "se": 52,
  "destaques": [
   {
    "nivel": "r",
-   "titulo": "Água mineral Indaiá sem gás: Anvisa suspende e recolhe o lote 260718 por Pseudomonas aeruginosa.",
-   "texto": "RE 5.058, publicada em 29/12. Conferir copa, nutrição e quartos, com prioridade para imunossuprimidos, UTI e neonatologia."
+   "titulo": "Vacina contra mpox: a capital ficou sem primeira dose nos 17 SAEs em 29/12.",
+   "texto": "O estado liberou cerca de 200 frascos, com oferta prevista a partir de 30/12, e o CRIE do Emílio Ribas suspendeu novos agendamentos. Confirmar estoque no De Olho na Fila antes de encaminhar paciente."
   },
   {
    "nivel": "a",
-   "titulo": "Portador retal de CRE com sinais de infecção: cobrir cedo a bactéria colonizante se associou a menos mortes.",
-   "texto": "Coorte de 1.040 adultos em Pisa (CMI): 9 pontos a menos de mortalidade em 30 dias. É estudo observacional, e os autores insistem no descalonamento rápido."
+   "titulo": "Surtos hospitalares por Enterobacterales produtora de carbapenemase: mediana de 10 pacientes e 12 meses.",
+   "texto": "Revisão de 272 surtos em 41 países: quanto mais instituições envolvidas, maior o surto. Em 39% houve transmissão por elementos genéticos móveis, como plasmídeos."
   },
   {
    "nivel": "i",
-   "titulo": "Pneumonia comunitária internada e estável: 5 dias de antibiótico não foram inferiores a 7 ou mais.",
-   "texto": "Ensaio randomizado no CMI, com 395 adultos: mortalidade em 90 dias de 3,1% contra 2,0%, dentro da margem de 6 pontos."
+   "titulo": "Pneumonia comunitária internada: só 26% tiveram patógeno identificado na prática real.",
+   "texto": "Coorte de 22.268 adultos nos EUA (CID). Nos casos graves, Enterobacterales foi o grupo mais detectado (11,1%)."
   }
  ],
  "artigos": [
   {
-   "id": "a1230-1",
+   "id": "a1231-1",
    "tema": "Resistência antimicrobiana",
-   "fonte": "Clin Microbiol Infect",
-   "tipo": "Coorte prospectiva com emulação de ensaio-alvo",
-   "titulo": "Portador retal de CRE com infecção: tratar cedo mirando a bactéria colonizante se associou a menor mortalidade",
-   "resumo": "1.040 adultos internados no Hospital Universitário de Pisa (2023 a 2025), colonizados por Enterobacterales resistente a carbapenêmico (CRE) e com sinais de infecção; em 312 a infecção era mesmo pela bactéria colonizante. Mortalidade em 30 dias de 20,6% com terapia dirigida precoce contra 28,2% sem ela. Após ajuste, diferença de -9 pontos (IC 95% -12,8 a -5,3). É preciso tratar 11 para evitar uma morte (8 a 19), ou 6 no choque séptico (3 a 18). O resultado não se repetiu em pneumonia e infecção intra-abdominal. Cautela: centro único e observacional, e 70% não tinham infecção pela CRE, daí o peso do descalonamento. Números do resumo.",
+   "fonte": "J Hosp Infect (via PubMed)",
+   "tipo": "Revisão sistemática com modelagem",
+   "titulo": "Surtos hospitalares por Enterobacterales produtora de carbapenemase: mais instituições envolvidas, surto maior",
+   "resumo": "179 estudos, com 272 surtos em 41 países (2004 a 2023). Tamanho mediano de 10 pacientes (intervalo interquartil 5 a 27) e duração mediana de 12 meses (5 a 30). Em 39% houve relato de transmissão por elementos genéticos móveis. Cada instituição a mais se associou a um surto 1,10 vez maior (IC 95% 1,04 a 1,16), e cada tipo de sequência (ST) a mais, a 1,04 vez (1,01 a 1,08). Cautela: a busca parou em janeiro de 2024 e os relatos são incompletos, com mediana de 11 dos 19 itens recomendados. Os autores pedem coleta sistemática e sequenciamento. Publicada em 30/12; números do resumo.",
    "relevancia": 3,
-   "url": "https://doi.org/10.1016/j.cmi.2026.12.023",
-   "porque": "tema resistência, que você marcou como útil e com ajuste manual seu; toca na escolha do empírico na UTI, onde a colonização por CRE é frequente",
+   "url": "https://doi.org/10.1016/j.jhin.2026.12.014",
+   "porque": "tema resistência, que você marcou como útil e com ajuste manual seu; reforça avisar o outro hospital na transferência e investigar plasmídeo, não só clone",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1230-2",
-   "tema": "Stewardship",
-   "fonte": "Clin Microbiol Infect",
-   "tipo": "Ensaio randomizado de não inferioridade",
-   "titulo": "Pneumonia comunitária em internados: 5 dias de antibiótico não foram inferiores a 7 ou mais",
-   "resumo": "Ensaio multicêntrico e aberto (NCT04089787) com 395 adultos internados, idade mediana de 75 anos, estáveis entre o 3º e o 5º dia de tratamento. Mortalidade em 90 dias: 3,1% (6/196) com 5 dias e 2,0% (4/197) com 7 ou mais; diferença de 1,1 ponto (IC 95% -2,0 a 4,1), abaixo da margem de 6 pontos. Por protocolo, -0,1 ponto (-3,0 a 2,8). Ficaram de fora imunossuprimidos, pneumonia complicada e pacientes com necessidade de UTI. Limites: só 10 mortes no total, estudo aberto e mais desvio do protocolo no grupo de 5 dias (22% contra 7%). Números do resumo.",
+   "id": "a1231-2",
+   "tema": "Respiratórios",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Coorte retrospectiva multicêntrica",
+   "titulo": "Pneumonia comunitária em internados: patógeno identificado em só 26%, e Enterobacterales à frente nos casos graves",
+   "resumo": "22.268 adultos em 12 hospitais de Ohio e Flórida (11/2022 a 7/2025); 8% com pneumonia grave. Algum patógeno apareceu em 41% dos graves e 24% dos não graves. Bactérias: 28% contra 12%; vírus: 16% contra 13%. Nos graves, os mais comuns foram Enterobacterales (11,1%), SARS-CoV-2 (7,9%) e pneumococo (6,7%); nos não graves, SARS-CoV-2 (6,8%), Enterobacterales (3,1%) e pneumococo (3,1%). Limites: só exames pedidos na rotina, o que varia com a gravidade (painel respiratório ampliado em 17% e 12%), e detectar não prova causa. Publicado em 30/12; números do resumo.",
    "relevancia": 3,
-   "url": "https://doi.org/10.1016/j.cmi.2026.12.024",
-   "porque": "ensaio randomizado que ajuda a encurtar tratamento na enfermaria, com critério simples de estabilidade clínica",
+   "url": "https://doi.org/10.1093/cid/ciag797",
+   "porque": "muitos pacientes e pergunta diária da enfermaria e da UTI: o que esperar da investigação etiológica; a epidemiologia é dos EUA",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1230-3",
-   "tema": "Sepse",
-   "fonte": "Emerg Med J (via PubMed)",
-   "tipo": "Revisão sistemática e meta-análise de ensaios randomizados",
-   "titulo": "Cristaloide balanceado ou soro fisiológico na sepse: menos mortes em 30 dias, sem diferença em 90 dias nem no rim",
-   "resumo": "Nove estudos e 7.232 pacientes. A mortalidade em 30 dias foi menor com solução balanceada (RR 0,85; IC 95% 0,78 a 0,92; I² de 0%), com certeza classificada como alta pelos autores. Não houve diferença em mortalidade hospitalar, mortalidade em 90 dias, lesão renal aguda ou eventos renais maiores em 28 a 30 dias; o resumo não traz os números desses desfechos. O benefício que aparece em 30 dias e some em 90 pede leitura cautelosa. Publicada em 29/12; números do resumo.",
+   "id": "a1231-3",
+   "tema": "HIV e IST",
+   "fonte": "Curr Opin Infect Dis (via PubMed)",
+   "tipo": "Revisão",
+   "titulo": "Hepatite B em quem usa antirretroviral injetável: quem é HBsAg positivo não pode ficar sem tenofovir ou entecavir",
+   "resumo": "Cabotegravir com rilpivirina não trata hepatite B. Em pessoa HBsAg positiva, os autores só aceitam o injetável se tenofovir ou entecavir continuar. Em quem é HBsAg negativo e anti-HBc positivo, a reativação com repercussão clínica parece incomum, e a troca pode ser discutida caso a caso, com monitoramento. Dosar HBV-DNA de forma programada acha mais eventos subclínicos do que esperar a ALT subir. Antes da troca: HBsAg, anti-HBs e anti-HBc, e vacinar os suscetíveis com checagem da resposta. O resumo não traz números agrupados. Publicada on-line em 16/11 e indexada agora.",
    "relevancia": 2,
-   "url": "https://doi.org/10.1136/emermed-2026-216409",
-   "porque": "dúvida diária no pronto-socorro e na UTI, com dados só de ensaios randomizados",
+   "url": "https://doi.org/10.1097/QCO.0000000000001256",
+   "porque": "lista prática para conferir antes de trocar o esquema oral pelo injetável",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1230-4",
-   "tema": "IRAS",
-   "fonte": "J Visc Surg (via PubMed)",
+   "id": "a1231-4",
+   "tema": "HIV e IST",
+   "fonte": "AIDS Rev (via PubMed)",
    "tipo": "Revisão sistemática e meta-análise",
-   "titulo": "C. difficile após fechamento de estoma: cerca de 3% em 30 dias, e o quadro pode confundir com fístula",
-   "resumo": "23 estudos, com 490 casos em 20.776 cirurgias. Incidência em 30 dias de 2,84% (IC 95% 2,04 a 3,95; dez estudos). Entre os pacientes testados, 25% foram positivos (16,9 a 36,4). Quem teve C. difficile nos seis meses anteriores teve mais infecção: 10 de 42, contra 27 de 403. Febre e leucocitose foram mais comuns nos infectados, mas o número de evacuações foi parecido. Os autores sugerem lembrar do diagnóstico na recuperação atípica, sobretudo nas duas primeiras semanas, sem deixar de investigar fístula ou sepse abdominal. Não apoiam triagem de rotina nem profilaxia. Publicada em 21/12; números do resumo.",
+   "titulo": "Cabotegravir com rilpivirina: falha bem maior em quem começa com vírus detectável",
+   "resumo": "15 estudos, com busca até junho de 2026. Falha virológica agrupada de 65% (IC 95% 46 a 84) em quem começou com viremia e de 19% (15 a 23) em quem já estava suprimido; no total, 27% (17 a 37). Leia os percentuais com muita reserva: a heterogeneidade é alta (I² de 89%), a certeza é baixa, há sinal de viés de estudos pequenos e o resumo não diz como cada estudo definiu falha. O que se aproveita é a direção: a viremia no início pesa. Números do resumo.",
    "relevancia": 2,
-   "url": "https://doi.org/10.1016/j.jviscsurg.2026.11.001",
-   "porque": "tema IRAS, que você marcou como útil; bom assunto para conversar com a cirurgia",
+   "url": "https://doi.org/10.24875/AIDSRev.26000014",
+   "porque": "ajuda na seleção de paciente para o injetável; faz par com a série de gestantes de hoje",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1230-5",
-   "tema": "Vacinas",
-   "fonte": "Hum Vaccin Immunother (via PubMed)",
-   "tipo": "Revisão sistemática e meta-análise de ensaios de fase 3",
-   "titulo": "Pneumocócica 20-valente no bebê: cobre mais sorotipos, com anticorpos um pouco menores para os da 13-valente",
-   "resumo": "Três ensaios e 3.641 lactentes. Após a série primária, a razão de anticorpos (20-valente sobre 13-valente) foi de 0,54 (sorotipo 6B) a 0,82 (sorotipo 14) e cumpriu não inferioridade em 12 dos 13 sorotipos comuns; após o reforço, em 11. No critério de soropositividade, sete sorotipos falharam em ao menos um ensaio. Segurança parecida. O que isso significa em doença evitada ainda não se sabe: faltam estudos de efetividade. Publicada em 29/12; números do resumo, que não traz intervalos de confiança.",
+   "id": "a1231-5",
+   "tema": "Stewardship",
+   "fonte": "Front Cell Infect Microbiol (via PubMed)",
+   "tipo": "Revisão sistemática (síntese narrativa)",
+   "titulo": "Bacteriana ou viral na criança: assinatura TRAIL, IP-10 e PCR não foi sempre melhor que PCR ou procalcitonina",
+   "resumo": "26 estudos, 15 deles de acurácia. Em sete estudos do teste combinado (TRAIL, IP-10 e proteína C reativa; 2.373 crianças), a sensibilidade foi de 51,1% a 96,2% e a especificidade, de 84,2% a 94,2%. O valor preditivo negativo foi mais alto (97,8% a 98,9%) onde havia pouca infecção bacteriana. A sensibilidade caiu mais no único estudo com baixo risco de viés, sobretudo em crianças que já usavam antibiótico. Quatro dos sete tiveram participação do fabricante. A prescrição caiu nos estudos de implantação, mas a segurança não foi avaliada de forma sistemática. Publicada em 15/12.",
    "relevancia": 2,
-   "url": "https://doi.org/10.1080/21645515.2026.2773806",
-   "porque": "ajuda a responder pais e pediatras sobre a troca de vacina",
+   "url": "https://doi.org/10.3389/fcimb.2026.1882787",
+   "porque": "tema stewardship; útil se oferecerem esse teste ao pronto-socorro infantil",
    "preprint": false,
    "dia": true,
    "semana": false
   },
   {
-   "id": "a1230-6",
-   "tema": "Arboviroses",
-   "fonte": "Trop Med Infect Dis (via PubMed)",
-   "tipo": "Revisão sistemática",
-   "titulo": "Genética e dengue grave: poucos marcadores se repetem, e nenhum está pronto para uso",
-   "resumo": "78 estudos de 19 países, sem meta-análise. As variantes com melhor sustentação são MICB (rs3132468) e PLCE1, com descoberta em genoma completo e replicação independente. Um escore poligênico separou dengue grave da não grave (OR 3,94; IC 95% 2,84 a 5,45), em um único estudo de 7.460 pessoas. Mas 59 das 70 variantes vêm de um só estudo, e a mediana de participantes foi de 229. Os autores tratam tudo como candidato, não como biomarcador validado. Publicada em 17/12.",
+   "id": "a1231-6",
+   "tema": "HIV e IST",
+   "fonte": "Clin Infect Dis",
+   "tipo": "Série de casos",
+   "titulo": "Antirretroviral injetável de longa ação na gestação: oito mulheres, todas com supressão e nenhuma transmissão ao bebê",
+   "resumo": "Centro único em Atlanta, com mulheres que tinham dificuldade antiga de manter a supressão. Cinco começaram cabotegravir com rilpivirina, com ou sem lenacapavir, já grávidas, com carga viral mediana de 22.660 cópias/mL, e três mantiveram o que usavam. Seguimento mediano de 530 dias; 98% das 122 injeções de cabotegravir com rilpivirina foram no prazo. Houve distúrbio hipertensivo em cinco e um bebê com encefalopatia hipóxico-isquêmica. É prova de conceito: poucos casos, sem comparação e sem dosagem do medicamento no sangue. Publicado em 30/12; dados do resumo.",
    "relevancia": 1,
-   "url": "https://doi.org/10.3390/tropicalmed11120374",
-   "porque": "tema Arboviroses, com ajuste manual seu; é informativo e não muda conduta",
+   "url": "https://doi.org/10.1093/cid/ciag618",
+   "porque": "caso difícil de ambulatório; informa, mas não muda conduta",
+   "preprint": false,
+   "dia": true,
+   "semana": false
+  },
+  {
+   "id": "a1231-7",
+   "tema": "Sepse",
+   "fonte": "CHEST Crit Care (via PubMed)",
+   "tipo": "Revisão sistemática e meta-análise de ensaios randomizados",
+   "titulo": "Ressuscitação guiada por ecocardiograma na sepse: sinal de menos mortes, com certeza muito baixa",
+   "resumo": "Seis ensaios e só 439 pacientes. Mortalidade em 28 ou 30 dias com RR de 0,72 (IC 95% 0,52 a 0,99; I² de 39%). Os protocolos com eco usaram menos volume nas primeiras 24 horas e mais inotrópico, também com certeza baixa. O intervalo encosta em 1 e os autores dizem que o efeito na mortalidade segue muito incerto. Publicada on-line em setembro, agora no fascículo de dezembro.",
+   "relevancia": 1,
+   "url": "https://doi.org/10.1016/j.chstcc.2026.100328",
+   "porque": "complementa a revisão sobre cristaloides de ontem; ainda não sustenta mudança de protocolo",
    "preprint": false,
    "dia": true,
    "semana": false
@@ -176,6 +190,21 @@
   }
  ],
  "diretrizes": [
+  {
+   "id": "d1231-1",
+   "orgao": "ANVISA",
+   "status": "Nova",
+   "classe": "amb",
+   "data": "31 dez",
+   "titulo": "RE 5.081/2026: recolhimento e proibição de equipamentos odontológicos da marca PRO, sem registro",
+   "mudancas": [
+    "Todos os lotes, da Pro Performance Products: raio X odontológico portátil, alta rotação, micromotor, contra-ângulo, peça reta, kit acadêmico e bráquetes metálicos",
+    "Suspensas venda, distribuição, importação, propaganda e uso",
+    "Motivo: produtos sem registro ou notificação na Anvisa, achados em inspeção de 25/11"
+   ],
+   "impacto": "Odontologia hospitalar e CME: conferir se há peças dessa marca em uso. Dados lidos em uma única notícia (Atlas Público), porque o Diário Oficial não abre para nós",
+   "url": "https://atlaspublico.com.br/noticias/anvisa-manda-recolher-e-proibe-venda-e-uso-de-dispositivos-116434"
+  },
   {
    "id": "d1230-1",
    "orgao": "ANVISA",
@@ -352,7 +381,7 @@
     "Duas doses com 28 dias de intervalo. Intradérmica (0,1 mL) para HIV com CD4 acima de 200, PrEP e técnicos; subcutânea (0,5 mL) para CD4 abaixo de 200 ou outra imunodepressão. Vias intercambiáveis; atraso não reinicia o esquema",
     "Pós-exposição de 18 a 49 anos após contato de alto risco, de preferência em até 4 dias e no máximo 14, sem sintomas. Frasco aberto para uso intradérmico vale 8 h em geladeira; não aplicar junto com vacina de COVID-19"
    ],
-   "impacto": "Ambulatório de HIV e PrEP e saúde ocupacional do laboratório. SP recebeu 3 mil frascos em 18/12 (cada um rende até 4 doses intradérmicas); mais doses previstas para janeiro, para a segunda dose",
+   "impacto": "Ambulatório de HIV e PrEP e saúde ocupacional do laboratório. SP recebeu 3 mil frascos em 18/12 (cada um rende até 4 doses intradérmicas); mais doses previstas para janeiro, para a segunda dose. Em 29/12 a capital estava sem primeira dose; ver a aba Surtos",
    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf/view"
   },
   {
@@ -459,19 +488,6 @@
    "url": "https://www.cdc.gov/han/php/notices/han00534.html"
   },
   {
-   "id": "d2",
-   "orgao": "IDSA",
-   "status": "Nova",
-   "classe": "amb",
-   "data": "30 nov",
-   "titulo": "Consenso IDSA 2026: tratamento antifúngico inicial da histoplasmose grave em adultos, crianças e gestantes",
-   "mudancas": [
-    "Documento de consenso publicado no Clin Infect Dis; doses e duração da indução estão no texto"
-   ],
-   "impacto": "Histoplasmose disseminada no HIV avançado e no imunossuprimido",
-   "url": "https://doi.org/10.1093/cid/ciag632"
-  },
-  {
    "id": "d7",
    "orgao": "Ministério da Saúde",
    "status": "Nova",
@@ -500,9 +516,9 @@
   }
  ],
  "painel": {
-  "lead": "Município e estado de SP. Dengue e chikungunya na SE 51 (20 a 26 dez), InfoDengue, consulta em 30/12: semana nova, com revisão das anteriores. Mpox até 29/12, segundo o governo do estado. Vírus respiratórios: InfoGripe da SE 50, divulgado em 24/12, com percentuais do país nas quatro últimas semanas. Dados do estado para arboviroses na nota do Ministério da Saúde de 16/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
-  "titulo": "Dengue em queda na estimativa, mas o nível vai a amarelo na capital; mpox passa de 1.100 casos no estado",
-  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 32 a 51 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49, verde na SE 50 e amarelo na SE 51, com Rt estimado de 0,75. A SE 51 é estimativa (nowcast, IC 519 a 5.249 casos), feita com só 187 casos já notificados e em semana de Natal, quando a notificação costuma atrasar: a queda ainda precisa de confirmação. A SE 50 foi revisada de 17,5 para 14,5. Fonte: InfoDengue (Fiocruz/FGV), consulta em 30/12.",
+  "lead": "Município e estado de SP. Dengue e chikungunya na SE 51 (20 a 26 dez), InfoDengue, consulta em 31/12, sem mudança desde ontem. Mpox até 29/12, segundo o governo do estado. Vírus respiratórios: InfoGripe da SE 50, divulgado em 24/12, com percentuais do país nas quatro últimas semanas, e informe do Ministério da Saúde da SE 50; o InfoGripe da SE 51 ainda não estava disponível nesta manhã. Dados do estado para arboviroses na nota do Ministério da Saúde de 16/12. Níveis no padrão InfoDengue: verde, amarelo, laranja, vermelho.",
+  "titulo": "Capital fica sem primeira dose contra mpox e recebe cerca de 200 frascos; dengue segue em amarelo, com queda na estimativa",
+  "fonteNota": "Incidência semanal estimada por 100 mil hab., município de SP, SE 32 a 51 (20 semanas). Nível laranja do InfoDengue nas SE 39 a 43 e 45 a 49, verde na SE 50 e amarelo na SE 51, com Rt estimado de 0,75. A SE 51 é estimativa (nowcast, IC 519 a 5.249 casos), feita com só 187 casos já notificados e em semana de Natal, quando a notificação costuma atrasar: a queda ainda precisa de confirmação. A SE 50 foi revisada de 17,5 para 14,5. Fonte: InfoDengue (Fiocruz/FGV), consulta em 31/12.",
   "serie": {
    "inicioSE": 32,
    "limiar": null,
@@ -552,7 +568,7 @@
     "unidade": "casos no estado em 2026",
     "nivel": "Atenção",
     "classe": "amb",
-    "nota": "2 mortes no estado; 683 casos na capital; dados até 29/12 · Agência SP, via Diário de Suzano. Eram 1.029 no estado até 23/12. A capital retirou mais 200 frascos de vacina em 29/12, e o estado pediu outros 3 mil ao ministério para primeiras doses"
+    "nota": "2 mortes no estado; 683 casos na capital; dados até 29/12 · SES-SP, via imprensa. Em 29/12 os 17 SAEs da capital estavam sem primeira dose. O estado liberou cerca de 200 frascos, com oferta prevista a partir de 30/12, e aguarda do ministério 3 mil para primeiras doses e 3 mil para segundas, sem data"
    },
    {
     "nome": "SRAG por COVID-19",
@@ -568,7 +584,7 @@
     "unidade": "",
     "nivel": "Verde",
     "classe": "ok",
-    "nota": "influenza A: 8,5% dos casos e 10,8% dos óbitos de SRAG com vírus no país nas quatro semanas até a SE 50; leve alta nacional puxada pelo RJ. Influenza B em nível muito baixo · InfoGripe, SE 50"
+    "nota": "influenza A: 8,5% dos casos e 10,8% dos óbitos de SRAG com vírus no país nas quatro semanas até a SE 50; leve alta nacional puxada pelo RJ. Influenza B em nível muito baixo · InfoGripe, SE 50. O Ministério da Saúde vê a positividade para influenza subir no Sudeste, fora de época · informe da SE 50"
    },
    {
     "nome": "SRAG por VSR",
@@ -610,10 +626,10 @@
    "id": "s1208-1",
    "risco": "Alto",
    "classe": "red",
-   "titulo": "Mpox: SP chega a 1.106 casos; Brasil tem cerca de 3.400 e seis mortes em 2026",
-   "fontes": "Governo de SP (29/12, via Diário de Suzano) e Ministério da Saúde (22/12, via imprensa)",
-   "motivo": "São 683 casos na capital e duas mortes no estado até 29/12. No país, o último balanço é de 22/12: 3.379 casos e seis mortes (3 no RJ, 2 em SP e 1 em GO). Nos cinco estados mais atingidos, SP entre eles, os casos semanais caíram de 441 (22 a 28/11) para 226 (6 a 12/12), mas subiram na Paraíba, no Maranhão, na Bahia, em Pernambuco e no RS. As festas podem reverter a queda. Na capital, a vacina está nos SAEs e no CRIE do Emílio Ribas. Pedir PCR em lesão suspeita, oferecer teste de HIV e garantir a segunda dose, com intervalo mínimo de 28 dias.",
-   "url": "https://www.diariodesuzano.com.br/regiao/2026/12/29/estado-libera-mais-200-frascos-de-vacina-contra-a-mpox-para-a-capital-paulista.html"
+   "titulo": "Mpox: SP tem 1.106 casos e a capital ficou sem primeira dose da vacina",
+   "fontes": "Governo de SP e Prefeitura (29/12, via TV Sim, Portal JT e Brasil em Folhas) e Ministério da Saúde (22/12, via imprensa)",
+   "motivo": "São 683 casos na capital e duas mortes no estado até 29/12. Naquele dia, os 17 SAEs estavam sem primeira dose, e parte deles também sem a segunda. Cerca de 200 frascos foram liberados, com oferta prevista a partir de 30/12; não há data para novas remessas. O CRIE do Emílio Ribas suspendeu novos agendamentos, e os do HC e do Hospital São Paulo não estão aplicando. Confirmar no De Olho na Fila antes de encaminhar e priorizar CD4 abaixo de 200. No país, 3.379 casos no balanço de 22/12. Nos cinco estados mais atingidos, os casos semanais caíram de 441 (22 a 28/11) para 226 (6 a 12/12), mas as festas podem reverter a queda. Pedir PCR em lesão suspeita e oferecer teste de HIV.",
+   "url": "https://tvsimbrasil.com.br/sp/sao-paulo/saude/noticia/2026/12/29/sp-libera-200-frascos-vacina-mpox-falta-capital"
   },
   {
    "id": "s2",
@@ -664,9 +680,9 @@
    "id": "s3",
    "risco": "Médio",
    "classe": "amb",
-   "titulo": "COVID-19: variante PJ.2.1 já é dois terços das amostras sequenciadas no Brasil",
-   "fontes": "OMS, Fiocruz (via Metrópoles)",
-   "motivo": "273 de 411 amostras de 15/11 a 12/12 (66%), em 17 unidades da federação, segundo a Fiocruz. SRAG por COVID-19 sobe em 13 estados, SP entre eles. A Fiocruz não vê sinal de escape à proteção da vacina e diz que ainda não dá para atribuir a alta à variante nem afirmar que ela seja mais grave; a OMS classifica o risco adicional como baixo.",
+   "titulo": "COVID-19: variante PJ.2.1 já é dois terços das amostras recentes sequenciadas no Brasil",
+   "fontes": "Fiocruz (via Metrópoles), Ministério da Saúde (informe da SE 50) e OMS",
+   "motivo": "273 de 411 amostras de 15/11 a 12/12 (66%), em 17 unidades da federação, segundo a Fiocruz. No acumulado do ano, o informe do ministério dá cerca de 10% para a PJ.2.1 e 66% para a XFG: são períodos diferentes, e a PJ.2.1 cresce sobretudo no Sudeste. SRAG por COVID-19 sobe em 13 estados, SP entre eles. A Fiocruz não vê sinal de escape à proteção da vacina e diz que ainda não dá para atribuir a alta à variante nem afirmar que ela seja mais grave; a OMS classifica o risco adicional como baixo.",
    "url": "https://www.metropoles.com/saude/covid-casos-graves-sobem-em-13-estados-e-nova-pj-2-1-chega-a-66-do-total"
   },
   {
@@ -709,10 +725,10 @@
    "id": "s1207-3",
    "risco": "Baixo",
    "classe": "ok",
-   "titulo": "Ebola (vírus Bundibugyo) na RDC passa de 14 mil casos confirmados e 7.100 mortes",
-   "fontes": "CDC (dados até 27/12, via ContagionLive)",
-   "motivo": "São 14.141 casos e 7.139 mortes na RDC, com 8 províncias atingidas; em 19/12 eram 13.637 e 6.843. A média segue em cerca de 63 casos novos por dia. Violência contra profissionais de saúde e falta de EPI atrapalham a resposta. Fora da RDC houve casos em Uganda (20 confirmados), Quênia (9), Nigéria (1) e França (1). Ainda não há vacina específica aprovada; três estão em teste na RDC. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
-   "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100"
+   "titulo": "Ebola (vírus Bundibugyo): RDC passa de 14 mil casos; Quênia declarou o fim do seu surto",
+   "fontes": "CDC (atualizado em 29/12, dados até 27/12) e CIDRAP",
+   "motivo": "São 14.141 casos e 7.139 mortes na RDC, sem dado novo desde ontem. O Quênia (9 casos e 2 mortes) declarou o fim do surto em 23/12, após 42 dias sem caso novo. Uganda soma 20 confirmados; Nigéria e França, 1 cada. Combates entre rebeldes e forças da RDC atrapalham a resposta. Ainda não há vacina específica aprovada; três estão em teste na RDC. Risco baixo para o Brasil; perguntar viagem à RDC e vizinhos em febre hemorrágica.",
+   "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
   },
   {
    "id": "s1221-1",
